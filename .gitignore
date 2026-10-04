@@ -1,0 +1,10 @@
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.map
+__pycache__/
+*.pyc
+.venv/
+dist/

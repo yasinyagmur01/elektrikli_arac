@@ -1,0 +1,341 @@
+     ULUSLARARASI
+ELEKTRİKLİ ARAÇ YARIŞLARI
+
+
+           BÖLÜM 7
+    Yarış Haftası Programı
+
+
+
+
+             2026
+
+
+
+
+                             1
+                             VERSİYONLAR
+Versiyon     Tarih      Açıklama               Değişiklikler
+                                             TEKNOFEST 2026
+Y22.V1.0   17.07.2026   İlk Yayın
+                                           Elektrikli Araç Yarışları
+
+
+
+
+                                                                       2
+ETKİNLİK HAFTASI
+   a) Bu yıl düzenlenecek yarışmaya ilişkin etkinlik haftası taslak faaliyet planı Tablo
+      1’de yer almaktadır.
+
+   b) TÜBİTAK, gerekli gördüğü hâllerde faaliyet tarihleri ile etkinlik takviminde
+      düzenleme ve değişiklik yapma hakkını saklı tutar.
+
+
+BİRİNCİ GÜN
+Pazartesi
+   a) Takımlar, araçlarını 08.00-17.00 saatleri arasında etkinlik alanındaki stantlarına
+      yerleştirecektir. Belirtilen gün ve saatler dışında, mücbir sebepler haricinde
+      etkinlik alanına araç kabul edilmeyecektir.
+
+   b) Takım kayıtları, etkinliğin ilk günü iletişim sorumlusu tarafından 09.00-14.00
+      saatleri arasında gerçekleştirilecektir. Diğer günlerde takım kaydı
+      yapılmayacaktır.
+
+   c) Kayıt işlemlerinin tamamlanmasının ardından araçların; şasi, kaporta, tekerler ve
+      diğer tüm aksamları dâhil olmak üzere etkinlik haftası sonuna kadar her gün 18.45-
+      09.00 saatleri arasında takım stantlarında bulunması zorunludur. Takım stantları
+      belirtilen saat aralığında kontrol edilecektir. Aracı stantta bulunmayan veya
+      aracını bu saatler arasında etkinlik alanı dışındaki bir yerde bulundurduğu tespit
+      edilen takımlar diskalifiye edilir.
+
+   d) Kayıt sırasında iletişim sorumlusunun Alan Evrak Klasörünü teslim etmesi
+      gerekmektedir. Alan Evrak Klasörünün içeriğine ilişkin ayrıntılı bilgiler yarışmanın
+      ilgili internet sayfasında paylaşılmaktadır. Güncel bilgiler için yarışma internet
+      sayfası takip edilmelidir.
+
+   e) Yarışma alanında; çadır alanı, pist alanı, parkur alanı ve benzeri bölümlerde
+      bulunan takım üyelerinin, Alan Evrak Klasöründe beyan edilen kişiler arasında yer
+      alması zorunludur. Bu hususun takibi ve sağlanmasından iletişim sorumlusu
+      sorumludur.
+
+   f) Etkinlik haftası boyunca alanda bulunan tüm takım üyelerinin resmî kimlik
+      kartlarını ve öğrenci kimlik kartlarını yanlarında bulundurmaları zorunludur.
+
+   g) Etkinliğe katılan takımların iletişim sorumluları ve sürücüleri için ayrı bilgilendirme
+      toplantıları düzenlenecektir.
+
+
+
+
+                                                                                           3
+İKİNCİ GÜN
+Salı
+   a) Takımların Teknik Kontrol ve Dinamik Sürüş Testini başarıyla tamamlayabilmeleri
+      için toplam üç hakkı bulunmaktadır.
+
+   b) Takımların birinci Teknik Kontrol ve Dinamik Sürüş Testi haklarını kullanacakları
+      randevu saatleri, Birinci Günün sonunda takımlara bildirilir.
+
+   c) Tahsis edilen randevu saatinde Teknik Kontrol ve Dinamik Sürüş Testi hakkını
+      kullanmayan takımın ilgili hakkı kullanılmış sayılır.
+
+   d) Birinci Teknik Kontrol ve Dinamik Sürüş Testinde başarısız olan takımlar, ikinci
+      haklarını Üçüncü Gün ceza puanı uygulanarak kullanabilir. (bkz. Bölüm 2, Ek 1:
+      Ceza Listesi)
+
+   e) Dinamik Sürüş ve Fren Testlerini başarıyla tamamlayamayan takımlar; mekanik,
+      araç güvenliği, batarya paketleme, batarya yönetim sistemi, araç kontrol sistemi,
+      telemetri, motor, hidrojen sistemi, enerji yönetim sistemi, yerleşik şarj birimi,
+      izolasyon izleme cihazı, motor sürücüsü ve benzeri ayrıntılı teknik kontrollerin
+      hiçbirine katılamaz. (bkz. Şekil 1: Yarışma Haftası İşleyiş Süreci)
+
+   f) Dinamik Sürüş ve Fren Testlerini başarıyla tamamlayan takımlar, ayrıntılı Teknik
+      Kontrol için teknik kontrol alanına alınır.
+
+   g) Dinamik Sürüş Testi ile Teknik Kontrol bir bütün olarak değerlendirilir. Dinamik
+      Sürüş Testini başarıyla tamamlayan ancak Teknik Kontrol aşamasına katılmayan
+      takımlar, ilgili günkü Teknik Kontrol ve Dinamik Sürüş Testinden başarısız olmuş ve
+      haklarını kullanmış sayılır.
+
+   h) Dinamik Sürüş Testini başarıyla tamamlayamayan takımlar, ayrıntılı Teknik
+      Kontrole katılamayacaklarından Final Etkinliğine iştirak edemezler.
+
+   i) Dinamik Sürüş Testi ve Teknik Kontrol için Teknik Kontrol Alanına alınan araca,
+      Teknik Kontrol Süreci tamamlanıncaya kadar takım tarafından hiçbir şekilde
+      müdahale edilemez. Bu kurala aykırı hareket edilmesi hâlinde Teknik Kontrol
+      Süreci sonlandırılır ve takım, ilgili günkü Teknik Kontrol ve Dinamik Sürüş
+      Testinden başarısız olmuş ve hakkını kullanmış sayılır.
+
+   j) Teknik Kontrol Sürecini başarıyla tamamlayan araçlara, Final Etkinliğine katılmaya
+      uygun olduğunu gösteren bir etiket yapıştırılır.
+
+   k) Teknik Kontrol Sürecini başarıyla tamamlayarak etiket alan takımlar, programda
+      belirtilen saatlerde Antrenman Turu-I’i gerçekleştirmeye hak kazanır.
+
+
+
+                                                                                       4
+ÜÇÜNCÜ GÜN
+Çarşamba
+  a) Birinci Teknik Kontrol ve Dinamik Sürüş Testinde başarısız olan takımların ikinci
+     haklarını kullanacakları randevu saatleri, İkinci Günün sonunda bildirilir.
+
+  b) Tahsis edilen randevu saatinde Teknik Kontrol ve Dinamik Sürüş Testi hakkını
+     kullanmayan takımın ilgili hakkı kullanılmış sayılır.
+
+  c) İkinci Gün için belirlenen Teknik Kontrol ve Dinamik Sürüş Testi prosedürleri,
+     Üçüncü Gün için de aynen geçerlidir.
+
+  d) Teknik Kontrol Sürecini başarıyla tamamlayarak etiket alan takımlar, programda
+     belirtilen saatlerde Antrenman Turu-II’i gerçekleştirmeye hak kazanır.
+
+
+DÖRDÜNCÜ GÜN
+Perşembe
+  a) İkinci Teknik Kontrol ve Dinamik Sürüş Testinde başarısız olan takımların üçüncü
+     haklarını kullanacakları randevu saatleri, Üçüncü Günün sonunda bildirilir.
+
+  b) Tahsis edilen randevu saatinde Teknik Kontrol ve Dinamik Sürüş Testi hakkını
+     kullanmayan takımın ilgili hakkı kullanılmış sayılır ve Final Etkinliğine katılamaz.
+
+  c) İkinci Gün için belirlenen Teknik Kontrol ve Dinamik Sürüş Testi prosedürleri,
+     Dördüncü Gün için de aynen geçerlidir.
+
+  d) Teknik Kontrol Sürecini başarıyla tamamlayarak etiket alan takımlar, programda
+     belirtilen saatlerde Antrenman Turu-III’ü gerçekleştirmeye hak kazanır.
+
+
+BEŞİNCİ GÜN
+Cuma
+  a) Teknik Kontrol ve Dinamik Sürüş Testini başarıyla tamamlayarak etiket alan
+     takımların iki Final Etkinliği hakkı bulunmaktadır.
+
+  b) Takımlar, Final Etkinlik Günü-I hakkını Beşinci Gün kullanmak zorundadır.
+
+  c) Takımların Final Etkinlik Günü-I haklarını kullanacakları randevu saatleri,
+     Dördüncü Günün sonunda bildirilir.
+
+  d) Tahsis edilen randevu saatinde Final Etkinlik Günü-I hakkını kullanmayan takımın
+     ilgili hakkı kullanılmış sayılır.
+
+
+
+
+                                                                                       5
+ALTINCI GÜN
+Cumartesi
+  a) Takımlar, Final Etkinlik Günü-II hakkını Altıncı Gün kullanmak zorundadır.
+
+  b) Takımların Final Etkinlik Günü-II haklarını kullanacakları randevu saatleri, Beşinci
+     Günün sonunda bildirilir.
+
+  c) Tahsis edilen randevu saatinde Final Etkinlik Günü-II hakkını kullanmayan takımın
+     ilgili hakkı kullanılmış sayılır.
+
+
+YEDİNCİ GÜN
+Pazar
+  a) Ödül töreni ve kapanış programı, etkinlik haftası takviminde belirtilen saatlerde
+     gerçekleştirilir.
+
+  b) Ödül törenine ilişkin saat, yer ve diğer organizasyon bilgileri etkinlik haftası
+     içerisinde duyurulacaktır. TÜBİTAK, gerekli gördüğü hallerde ödül töreni
+     programında değişiklik yapma hakkını saklı tutar.
+
+
+
+
+                                                                                       6
+GENEL KURALLAR
+  a) Takımlar, etkinliğe kayıt yaptırmakla; TÜBİTAK ve TEKNOFEST tarafından
+     yayımlanan Türkiye Bilimsel ve Teknolojik Araştırma Kurumu Bilim ve Toplum
+     Etkinliklerine İlişkin Yönerge, Elektrikli Araç Yarışları Kural Kitapçıkları, Teknik
+     Kontrol ve Final Etkinlikleri Kuralları Kitapçığında yer alan tüm kural ve hükümleri
+     okuduklarını, anladıklarını ve uygulayacaklarını kabul etmiş sayılır.
+
+  b) Yarışma haftası süresince, her takım yarışma alanında en fazla 15 kişi ile yer
+     alabilir. Bu sayının üzerinde takım üyesinin yarışma alanına girişine izin
+     verilmeyecektir.
+
+  c) Teknik Kontrol alanında herhangi bir teknik çalışma yapılması yasaktır. Bu
+     durumun tespit edilmesi hâlinde Teknik Kontrol Süreci sonlandırılır ve takım ilgili
+     Teknik Kontrolden başarısız sayılır.
+
+  d) Takımlar, Teknik Tasarım Raporlarının birer kopyasını elektronik ve basılı ortamda
+     Teknik Kontrol Alanına getirmekle yükümlüdür. Teknik Kontrol, Teknik Tasarım
+     Raporu dikkate alınarak gerçekleştirilecektir. Takımların teknik kontrol garajına
+     alınan üyelerinden, araçla ilgili ayrıntılı bilgi vermeleri istenecektir.
+
+  e) Birinci Teknik Kontrolde etiket almaya hak kazanan takımlar ödüllendirilecektir.
+     (bkz. Bölüm 2, Ek 2: Ödül Listesi)
+
+  f) Final Etkinliği öncesinde, teknik kontroller sonucunda etiketlenen parçaların
+     etiketlerinin sökülmesi veya bu parçaların değiştirilmesi yasaktır.
+
+  g) Etkinlik haftasında takımların iki Final Etkinliğine katılım hakkı bulunmaktadır.
+     Teknik Kontrol ve Dinamik Sürüş Süreçlerini başarıyla tamamlayan takımlar
+     etkinlik pistine çıkabileceklerdir.
+
+  h) Takımlar aynı anda değil, belirlenen zaman aralıklarıyla piste çıkabilir.
+     Değerlendirme amacıyla süre ölçümü TÜBİTAK tarafından yapılır. Güvenlik ve
+     organizasyon düzeni kapsamında pistte aynı anda bulunabilecek araç sayısı, yarış
+     organizasyonu tarafından belirlenir.
+
+  i) Takımların kendi performanslarını değerlendirebilmeleri amacıyla antrenman
+     turlarında süre ölçümü yapabilirler. Bu ölçümler, yarışma değerlendirmesinde
+     dikkate alınmaz.
+
+  j) Üç turun tamamlanmadığı Final Etkinliği sürüşleri geçersiz sayılır. Final sıralaması,
+     takımların etkinlik haftası boyunca kullandıkları iki Final Etkinliği hakkı içerisinden
+     elde ettikleri en iyi süre esas alınarak belirlenir.
+
+  k) Araçlar, ara sıra yağmur, hafif yağmur veya çiseleme gibi hava koşullarında Teknik
+
+
+                                                                                          7
+   Kontrol ve Final Etkinliğine katılabilecek şekilde tasarlanmalıdır.
+
+l) TÜBİTAK tarafından aksi yönde bir duyuru yapılmadığı sürece, ara sıra yağmur,
+   hafif yağmur veya çiseleme gibi hava koşullarında Teknik Kontrol ve Final Etkinliği
+   randevuları iptal edilmez.
+
+m) Takım yerleşkesinin bulunduğu ortak alanlarda araçların, güvenliğin sağlanması
+   amacıyla motor çalıştırılmadan ve itilerek hareket ettirilmesi zorunludur.
+
+n) Etkinlik haftasında idari, sportmenlik veya etik kuralları ihlal ettiği tespit edilen
+   takımlara ya da takım üyelerine, TÜBİTAK tarafından ceza puanı, etkinlikten ihraç
+   edilme ve benzeri yaptırımlar uygulanır.
+
+o) TÜBİTAK tarafından belirlenen güvenlik ve sürüş kurallarına uymayan; etkinlik
+   güvenliğini tehlikeye düşürecek önlemleri ihmal eden veya kasten almayan
+   takımlar hakkında uyarı, etkinlik puanının geçersiz sayılması ya da etkinliklerden
+   elenme yaptırımları uygulanır.
+
+p) İletişim sorumlusu, takım standının yönetiminden, stantta yürütülen
+   çalışmalardan ve standa teslim edilen tüm malzemelerden sorumludur.
+   Stantlarda iş sağlığı ve güvenliği kurallarına uygun olmayan üretim, tamirat ve
+   benzeri çalışmaların yapılmasına izin verilmez.
+
+q) Takımların araçları etkinliğe hazır durumda getirilmelidir. Takım stantlarında
+   yürütülecek çalışmalar, yalnızca teknik kontroller sırasında tespit edilen veya
+   sonradan ortaya çıkan eksikliklerin giderilmesi amacıyla yapılabilir.
+
+r) TÜBİTAK, etkinlik ve sürücü güvenliğini korumak amacıyla gerekli gördüğü
+   herhangi bir zamanda araçlarda önceden duyurulmaksızın teknik kontrol
+   gerçekleştirebilir.
+
+s) Takımların Final Etkinliği dışındaki test amaçlı pist kullanımlarında da Teknik
+   Kontrol Sürecini başarıyla tamamlamış ve TÜBİTAK tarafından belirlenen etiketleri
+   almış olmaları gerekmektedir.
+
+t) TÜBİTAK, gerekli gördüğü hâllerde hesaplama formüllerini, tur sayısını, tur süresini
+   ve etkinlik haftası takvimini güncelleme hakkını saklı tutar.
+
+
+
+
+                                                                                      8
+                       Tablo 1. Etkinlik haftası takvimi (2026)
+
+                         Yarış Haftası Programı 2026
+Tarih - Gün   Saat Aralığı                       Etkinlik Programı
+              08.30-17.00    Takımların Alana Yerleşimi
+              09.00-12.00    Kayıt İşlemleri
+              12.00-13.00    Öğle Yemeği
+
+    1. Gün    13.15-14.15    Kayıt İşlemleri
+              14.30-15.15    Bilgilendirme Toplantısı-I (Takım Sorumlusu)
+              15.30-16.15    Bilgilendirme Toplantısı-II (Sürücü)
+              16.30-18.00    Takımların Alandan Ayrılması
+              09.00-11.50    TK-I + AT-I
+
+
+
+
+                                                                            Teknik Kontrol ve Antrenman Turu Günleri
+              12.00-13.00    Öğle Yemeği
+    2. Gün
+              13.15-17.45    TK-I + AT-I
+              18.00-19.00    Takımların Alandan Ayrılması
+              09.00-11.50    TK-II + AT-II
+
+              12.00-13.00    Öğle Yemeği
+    3. Gün
+              13.15-17.45    TK-II + AT-II
+              18.00-19.00    Takımların Alandan Ayrılması
+              09.00-11.50    TK-III + AT-III
+              12.00-13.00    Öğle Yemeği
+    4. Gün
+              13.15-17.45    TK-III + AT-III
+              18.00-19.00    Takımların Alandan Ayrılması
+              09.00-11.50    Final Yarışı - I
+              12.00-13.00    Öğle Yemeği
+    5. Gün
+              13.15-17.45    Final Yarışı - I
+
+
+
+                                                                            Yarış Günleri
+              18.00-19.00    Takımların Alandan Ayrılması
+              09.00-11.45    Final Yarışı - II
+              12.00-13.00    Öğle Yemeği
+    6. Gün
+              13.30-15.00    Final Yarışı - II
+              15.30-18.00    Takımların Alandan Ayrılması
+
+                             Ödül Töreni
+    7. Gün
+                             Takımların Alandan Ayrılması
+
+
+
+
+                                                                                                                       9
+Şekil 1. Yarışma Haftası İşleyiş Süreci
+
+
+
+                                          10
+11
+

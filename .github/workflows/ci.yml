@@ -1,0 +1,106 @@
+# ============================================================================
+#  CI — mimari planı §6.7.
+#
+#  Amaç: "kuralı yazdık ama kimse uygulamıyor" durumunu imkânsızlaştırmak.
+#  Her iş, planda yazılı bir kuralın makineye çevrilmiş hâlidir.
+#
+#  Şu an kapsam dışı (donanım kararı bekleyen): çapraz derleme (arm-none-eabi),
+#  HIL gecelik koşusu, yer istasyonu paketleme. Kararlar verilince eklenecek.
+# ============================================================================
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  # --- Mimarinin bekçisi. En hızlı iş, en önce koşar: kırmızıysa gerisi boşa gider.
+  mimari:
+    name: katman sınırı + tek doğru kaynak
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml
+      - name: Katman sınırı (altın kural)
+        run: python3 tools/check_layers.py
+      - name: Denetleyicinin kendi testi
+        run: python3 tools/selftest_check_layers.py
+      - name: Üretilmiş dosyalar güncel mi
+        run: python3 tools/gen_signals.py --check
+      - name: DBC denetimi + signals.yaml ölçek tutarlılığı
+        run: python3 tools/dbc_lint.py
+
+  # --- Uygulama katmanı donanım olmadan derlenip koşuyor mu.  [R-D3]
+  test:
+    name: birim testler (PC)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml
+      - name: Derle ve koş (ASan + UBSan, -Werror)
+        run: make test
+
+  # --- Model sessizce bozulursa yanlış motor sipariş edilir.  (plan §6.7 `sim` işi)
+  sim:
+    name: simülasyon regresyonu
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml numpy pillow
+      - name: Fizik + kural + regresyon testleri
+        run: python3 tests/test_sim.py
+      - name: Pist profili şartname PDF'inden yeniden üretilebiliyor mu
+        run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils
+          python3 tools/extract_track_profile.py --check
+      - name: Boyutlandırma raporu güncel mi
+        run: |
+          python3 sim/sizing.py
+          python3 sim/sensitivity.py
+          python3 sim/veri_degeri.py
+          git diff --exit-code docs/generated/boyutlandirma_raporu.md \
+                                docs/generated/duyarlilik_tablosu.md \
+                                docs/generated/veri_degeri_tablosu.md \
+            || { echo "raporlar güncel değil: make report ve commit'leyin"; exit 1; }
+
+  # --- §6.3: uyarı = hata.
+  statik:
+    name: statik analiz ve biçim
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y cppcheck clang-format
+      - name: cppcheck
+        run: make static
+      - name: clang-format (yalnızca kontrol, düzeltme yok)
+        run: |
+          files=$(find common firmware tests -name '*.c' -o -name '*.h' | grep -v generated)
+          clang-format --dry-run --Werror $files
+
+  # --- Kod kapsama: hangi güvenlik dalı test edilmemiş?
+  kapsama:
+    name: kapsama raporu
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml && sudo apt-get update && sudo apt-get install -y gcovr
+      - name: Kapsamayla derle ve koş
+        run: |
+          make clean
+          make test CFLAGS="-std=c11 -O0 -g -Wall -Wextra -Werror -Wconversion --coverage" \
+                    LDFLAGS="--coverage"
+      - name: Rapor
+        run: gcovr --root . --filter 'firmware/vcu/app/.*' --print-summary --txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kapsama
+          path: build/

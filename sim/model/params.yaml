@@ -1,0 +1,78 @@
+# ============================================================================
+#  ARAÇ PARAMETRELERİ — hiçbiri ölçülmüş değil, hepsi ARALIK
+# ============================================================================
+#  Mekanik ve EE ekipleri henüz veri vermedi. Bu yüzden her parametre tek bir
+#  sayı değil, bir [min, nominal, maks] üçlüsüdür. Model bu aralıkları tarar
+#  ve "hangi aralıkta ne gerekiyor" tablosunu üretir.
+#
+#  Bir sayı kesinleştiğinde buraya tek değer olarak yazılır ve tarama daralır.
+#  Dosyanın amacı budur: belirsizliği gizlemek değil, GÖRÜNÜR ve HESAPLANABİLİR
+#  kılmak.
+# ============================================================================
+
+mass_kg:
+  min: 180
+  nominal: 250
+  max: 320
+  note: "Araç + sürücü (~75 kg) + yolcu (75 kg, B1 md. 4.1.2-b yarışın bir turunda)."
+
+crr:
+  min: 0.008
+  nominal: 0.013
+  max: 0.018
+  note: "Yuvarlanma direnci katsayısı. Eko-maraton lastiği 0,005; şehir lastiği 0,015."
+
+cda_m2:
+  min: 0.25
+  nominal: 0.38
+  max: 0.55
+  note: "Cd x A. Kabuk tasarımı belli değil; kapalı kabin varsayımıyla aralık geniş."
+
+wheel_radius_m:
+  min: 0.22
+  nominal: 0.26
+  max: 0.30
+  note: "Lastik seçimi [K-MEK]. 16-20 inç arası jant varsayımı."
+
+eta_drivetrain:
+  min: 0.88
+  nominal: 0.93
+  max: 0.96
+  note: "Zincir/kayış/dişli verimi."
+
+eta_motor:
+  min: 0.80
+  nominal: 0.88
+  max: 0.93
+  note: "Motor + sürücü birleşik verimi. Gerçek verim haritası gelince değişir."
+
+eta_regen:
+  min: 0.0
+  nominal: 0.55
+  max: 0.70
+  note: "Rejen ile geri kazanım verimi. 0 = rejen yok senaryosu.  [R-C4]"
+
+aux_power_w:
+  min: 15
+  nominal: 25
+  max: 65
+  note: "Yardımcı tüketim. Mimari plan §9.3 güç bütçesi taslağı."
+
+gear_ratio:
+  min: 3.0
+  nominal: 5.5
+  max: 9.0
+  note: "Redüksiyon oranı — taranacak TASARIM DEĞİŞKENİ, ölçüm değil.  [K-AKTARMA]"
+
+pack_voltage_v:
+  min: 48
+  nominal: 72
+  max: 96
+  note: "Nominal paket gerilimi. 150 V alarm sınırının çok altında kalmalı (B3 md. 9)."
+
+# Kural sınırları — tartışmaya kapalı
+limits:
+  power_w: 5000          # B2: elektriksel güç sınırı
+  power_target_w: 4500   # yazılım hedefi; ölçüm gecikmesi ve salınım payı  [R-A7]
+  speed_kph: 50
+  lap_time_budget_s: 1200  # 3 tur 20 dakika

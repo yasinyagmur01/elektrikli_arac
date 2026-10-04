@@ -1,0 +1,197 @@
+     ULUSLARARASI
+ELEKTRİKLİ ARAÇ YARIŞLARI
+
+
+           BÖLÜM 4
+  Görsel Tasarım Ödül Kılavuzu
+
+
+              2026
+                             VERSİYONLAR
+Versiyon     Tarih      Açıklama                 Değişiklikler
+Y22.V1.0   10.04.2026   İlk Yayın   22. Uluslararası Elektrikli Araç Yarışları
+
+
+
+
+                                                                                 1
+İÇİNDEKİLER
+KISALTMALAR ...................................................................................................... 3
+TANIMLAR ........................................................................................................... 4
+1. İLGİLİ MEVZUAT ............................................................................................... 5
+2. GİRİŞ ............................................................................................................... 6
+3. TAKIMLARDAN İSTENİLEN ÖĞELER ................................................................... 7
+  3.1. Arabanın Tasarım Dosyası .............................................................................................7
+  3.2. Tasarım Eskizleri ve Çizimler ..........................................................................................7
+  3.3. 3D Modelleri veya CAD Dosyaları ...................................................................................7
+  3.4. Tasarım Konsepti ve İlham Kaynakları ............................................................................7
+  3.5. Endüstriyel Üretim ve Kullanılabilirlik Raporu .................................................................7
+  3.6. Fonksiyonel ve Aerodinamik Özellikler ...........................................................................8
+
+
+
+
+                                                                                                                              2
+KISALTMALAR
+
+
+DDK       :   Danışma ve Değerlendirme Kurulu
+KYS       :   Kurumsal Yönetim Sistemi
+RUTE      :   Raylı Ulaşım Teknolojileri Enstitüsü
+T3        :   Türkiye Teknoloji Takımı
+TCDD      :   Türkiye Cumhuriyeti Devlet Demiryolları
+TTR       :   Teknik Tasarım Raporu
+TÜBİTAK   :   Türkiye Bilimsel ve Teknolojik Araştırma Kurumu
+
+
+
+
+                                                                3
+TANIMLAR
+Danışma ve Değerlendirme Kurulu (DDK): Elektrikli Araç Yarışları ile ilgili konularda
+görüşlerinden yararlanılmak üzere TÜBİTAK tarafından görevlendirilen kurulu,
+Danışman: Ulusal ve uluslararası düzeyde ön lisans ve lisans öğrencilerinden oluşan
+takımlara danışmanlık yapan, elektrikli araçlar alanında bilgi ve tecrübeye sahip
+akademik personel ile; yarışma kapsamında takıma danışmanlık yapan ve takımın idari
+ve mali süreçlerinden sorumlu olan lise ve dengi okullarda görev yapan öğretmenler ile
+Türkiye’deki BİLSEM’lerde görevli öğretmenler, Deneyap Teknoloji Atölyeleri, Gençlik
+Merkezleri, Bilim Merkezleri ve Bilim Atölyelerinde görev yapan eğitmenlerini,
+Duyuru: TÜBİTAK ve TEKNOFEST tarafından belirlenen yarışma konusu, kapsamı,
+başvuru koşulları ve yarışma takvimleri ile yarışmalara ilişkin özel hususları tanımlayan
+ilan metinlerini,
+Etik İhlali: Kopyalama, intihal vb. gibi etiğe aykırı durumları (örneğin başka bir takımın
+raporundan/videosundan alıntı yapılması veya raporun/videonun aynı/çok benzer
+olması),
+İletişim Sorumlusu: Takım kaptanı; 18 yaşını doldurduğu takdirde takım kaptanını, 18
+yaşını doldurmadığı takdirde danışmanını,
+KYS: Başvuru dâhil tüm süreçlerin yönetildiği Kurumsal Yönetim Sistemini,
+Müdürlük: TÜBİTAK Raylı Ulaşım Teknolojileri Enstitüsünü,
+Muvafakatname: 18 yaşını doldurmamış tüm takım üyelerinin yarışmalara katılımları için
+veli/vasileri tarafından imzalanan izin ve kurallar kabul belgesi,
+Taahhütname: Destek aktarımı yapılabilmesi için takım kaptanı tarafından imzalanan
+şartname ve eklerini,
+Takım Kaptanı: Takımın tüm sorumluluğunu alan kişiyi,
+Takım Üyesi: Takımı oluşturan her bir kişiyi,
+Takım: Takım Kaptanı, Danışman ve üyelerden oluşan grubu,
+Taşınır İşlem Fişi: Yarışmada satın alınan taşınırların hibe edilmesi (devredilmesi)
+aşamasında; taşınır mal yönetmeliği gereğince taşınırın hibe edildiği kamu kurumu
+tarafından düzenlenen belgeyi,
+TEKNOFEST: Ülkemizin millî teknoloji geliştirme süreçlerinde kritik rol oynayan kurum ve
+kuruluşları tarafından düzenlenen Türkiye’nin ilk ve tek havacılık, uzay ve teknoloji
+festivalini,
+TÜBİTAK: Türkiye Bilimsel ve Teknolojik Araştırma Kurumu’nu ifade eder.
+
+
+
+
+                                                                                        4
+1. İLGİLİ MEVZUAT
+2026 Elektrikli Araç Yarışması, yedi (7) ayrı resmi kural kitapçığı çerçevesinde
+yürütülecektir. Yarışmacılar, yarışma süresince kural kitapçıklarının güncel versiyonlarını
+takip etmek ve belirtilen tüm kural ve gereksinimlere uymakla yükümlüdür. Başvuru
+işlemini tamamlayan tüm yarışmacılar, bu şartları kabul etmiş sayılacaktır.
+  • BÖLÜM 1 – İdari ve Mali Kurallar
+  • BÖLÜM 2 – Teknik Kurallar
+  • BÖLÜM 3 – Teknik Tasarım Kuralları
+  • BÖLÜM 4 – Görsel Tasarım Ödül Kılavuzu
+  • BÖLÜM 5 – Teknik Kontrol ve Final Etkinlik Kuralları
+  • BÖLÜM 6 – Rapor Yazım Kılavuzu
+  • BÖLÜM 7 – Yarış Haftası Programı
+TÜBİTAK Elektrikli Araç Yarışması Komitesi, yarışmanın resmi kural kitapçıklarında
+değişiklik yapma hakkını saklı tutar.
+
+
+
+
+                                                                                         5
+2. GİRİŞ
+a) Görsel tasarım ödülü, araç iç ve dış görünümü (kabuk, konsol, kokpit vb.), endüstriyel
+   üretim açısından özgün ve estetik bulunan ve/veya günlük hayatta kullanıma elverişli
+   değerlendirilen tasarıma sahip takıma/takımlara verilen ödüldür.
+b) Ödül değerlendirmesinde, takımların sunduğu teknik tasarım raporu, görsel tasarım
+   ödülü başvuru raporu ve yarışma haftasında yapılan incelemeler göz önünde
+   bulundurulur.
+c) TÜBİTAK tarafından uygun görülmesi halinde, etiket alıp yarış pistine çıkan
+   takımlardan birden fazla takıma Görsel Tasarım Ödülü verilebilir. Bu durumda,
+   tabloda belirtilen ödül tutarı her bir takıma aktarılır.
+d) Görsel tasarım ödülüne başvuruda bulunacak takımlar, Teknik Onay Videolarına ek
+   olarak Görsel Tasarım Ödül Başvuru dosyası da göndermeleri gerekmektedir.
+e) Görsel Tasarım Ödülü Başvuru Raporu, Bölüm 6 Rapor Yazım Kılavuzunda belirtilen
+   örnek kurallara göre hazırlanmalı ve yazılmalıdır. İfade edilen kurallara uygun
+   hazırlanmamış ve yazılmamış görsel tasarım ödülü başvuru raporları kabul edilmez.
+f) Raporun uzunluğu en fazla 20 sayfa olmalıdır.
+g) Rapor, (varsa) kapak sayfası, içindekiler kısmı ve kaynakça dâhil en fazla 20 MB
+   boyutunda ve PDF formatında olmalıdır.
+h) Rapor, en geç Teknik Onay Videosu Teslim Edilmesi için belirtilen tarihte sisteme
+   yüklenir. Raporun belirtilen tarihe kadar sisteme yüklenmemesi veya eksik, yanlış
+   yüklenmesi durumunda takımın Görsel Tasarım Ödülü Başvurusu geçersiz sayılır.
+i) Elektromobil kategorisinde yarışan takımların, ilgili ödüle aday olabilmeleri için teknik
+   kontrol sürecini başarıyla tamamlamış olmaları, gerekli teknik kontrol etiketlerini
+   almaları ve Final Yarışına fiilen katılmaları zorunludur. Bu şartları sağlamayan
+   takımlar ödül değerlendirmesine alınmaz.
+j) Hidromobil kategorisinde yarışan takımlar için ödül adaylığı şartı: Final Yarışı
+   haftasında yarışma alanında hazır bulunmaları ve kendilerine tanımlanan tüm teknik
+   kontrol haklarını kullanarak teknik kontrol sürecine girmeleridir. Teknik kontrollerin
+   başarılı veya başarısız tamamlanması ödül adaylığı açısından belirleyici olmayıp,
+   teknik kontrol sürecine katılım sağlanması yeterlidir.
+k) Kriterlerin sağlanmaması durumunda ödül verilmez.
+
+
+
+
+                                                                                          6
+3. TAKIMLARDAN İSTENİLEN ÖĞELER
+a) Görsel Tasarım Ödülü kategorisinde yer almak üzere başvurunuzu hazırlarken, jüri
+   üyelerimizin projelerinizi en iyi şekilde değerlendirebilmeleri için belirli belgeleri ve
+   materyalleri sağlamanız gerekmektedir.
+b) Aşağıda, başvurunuzda yer alması gereken öğeleri ve her bir öğenin önemini
+   açıklamaktayız. Bu bilgiler, projenizin hem estetik hem de fonksiyonel açıdan
+   değerlendirilmesini sağlamak amacıyla hazırlanmıştır.
+3.1. Aracın Tasarım Dosyası
+Aracınızın iç ve dış görünümünü detaylı olarak gösteren yüksek çözünürlüklü fotoğraflar
+ve çizimler sunmalısınız. Bu görseller, aracınızın tasarımının her açıdan
+incelenebilmesine olanak tanıyacaktır.
+a) Aracın iç ve dış görünümünü gösteren yüksek çözünürlüklü fotoğraflar.
+b) Farklı açılardan çekilmiş fotoğraflar (ön, arka, yan, üst).
+c) Kabuk, konsol, kokpit gibi detayları gösteren görseller.
+3.2. Tasarım Eskizleri ve Çizimler
+Aracınızın ilk taslakları ve teknik çizimleri, tasarım sürecinizin anlaşılması açısından
+büyük önem taşır. Renk şemaları, desenler ve grafik unsurların çizimlerini de ekleyerek
+tasarımınızın görsel bütünlüğünü gösteriniz.
+a) Araç tasarımının ilk eskizleri ve detaylı teknik çizimler.
+b) Renk şemaları, desenler ve grafik unsurların çizimleri.
+3.3. 3D Modelleri veya CAD Dosyaları
+Varsa, aracınızın 3D modelleri veya CAD dosyalarını sunmanız, tasarımınızın teknik
+detaylarının daha iyi anlaşılmasını sağlar. Bu modeller, aracınızın endüstriyel üretime
+uygunluğunu değerlendirmemize yardımcı olur.
+a) Varsa, arabanın 3D modelleri veya CAD dosyaları.
+3.4. Tasarım Konsepti ve İlham Kaynakları
+Tasarımınızın arkasındaki hikayeyi ve ilham kaynaklarını açıklayan bir metin ekleyiniz.
+Konseptinizin ne olduğunu ve bu konsepti nasıl uyguladığınızı anlatınız.
+a) Tasarımın arkasındaki hikaye veya ilham kaynakları.
+b) Konseptin açıklaması ve kullanılan tema.
+3.5. Endüstriyel Üretim ve Kullanılabilirlik Raporu
+Tasarımınızın üretilebilirliği ve günlük kullanıma uygunluğu hakkında bir rapor hazırlayınız.
+Kullanılan malzemeler ve üretim süreçleri hakkında bilgi vererek tasarımınızın pratikliğini
+ortaya koyunuz.
+
+                                                                                           7
+a) Tasarımın üretilebilirliği ve günlük kullanıma uygunluğu ile ilgili rapor.
+b) Kullanılan malzemelerin ve üretim süreçlerinin açıklaması.
+3.6. Fonksiyonel ve Aerodinamik Özellikler
+Görsel tasarımınızın fonksiyonel ve aerodinamik özelliklere nasıl entegre edildiğini
+açıklayınız. Bu bilgiler, tasarımınızın performans ve kullanım kolaylığı açısından
+değerlendirilmesini sağlayacaktır.
+a) Görsel tasarımın aerodinamik ve fonksiyonel özelliklere etkisi.
+
+
+Bu öğeleri içeren başvurularınız, jüri üyelerimizin projelerinizi kapsamlı bir şekilde
+değerlendirmesine olanak tanıyacak ve tasarımınızın estetik ve işlevsellik açısından ne
+kadar başarılı olduğunu gösterecektir.
+
+
+
+
+                                                                                     8
+9
+

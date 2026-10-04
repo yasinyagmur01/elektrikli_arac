@@ -1,0 +1,84 @@
+# ============================================================================
+#  TÜBİTAK GEBZE YARIŞ PİSTİ — pist tanımı
+# ============================================================================
+#  Her alan "kaynak" etiketiyle gelir. Üç değer mümkün:
+#    sartname : Bölüm 1 §4.1.1'de yazılı/ölçülü — tartışmaya kapalı
+#    sekil4   : Şekil 4 grafiğinden sayısallaştırıldı (tools/extract_track_profile.py)
+#    varsayim : ELİMİZDE VERİ YOK, tahmin. Karar kapısına girer, taranarak kullanılır.
+#
+#  [A-S1] AÇIK SORU: Şartname md. 4.1.1-e — "GPS koordinat bilgileri, talep eden
+#  takımların kullanımına sunulacaktır." Bu talep YAPILMALIDIR. GPS geldiğinde
+#  aşağıdaki bütün `varsayim` alanları gerçek veriyle değişir ve model yeniden koşar.
+#  Talep edilene kadar viraj yarıçapları senaryo olarak taranır (bkz. senaryolar).
+# ============================================================================
+
+name: TÜBİTAK Gebze Yerleşkesi
+cycle: 2026            # 2026 şartnamesi; 2027 çıkınca sartname_diff ile karşılaştır
+
+length_m:
+  value: 1370
+  kaynak: sekil4       # Şekil 4 başlığı: "Uzaklık: 1.37 km"
+
+laps_required:
+  value: 3
+  kaynak: sartname     # B1 md. 4.1.3-a
+
+direction:
+  value: saat_yonunun_tersi
+  kaynak: sartname     # B1 md. 4.1.1-d
+
+speed_limit_kph:
+  value: 50
+  kaynak: sartname     # B1 md. 4.1.3-c (antrenman); yarışta da tavan kabul ediliyor
+
+road_width_m:
+  dar: 5.5
+  genis: 6.8
+  kaynak: sekil3       # uydu görüntüsü üzerindeki ölçü notları
+
+elevation:
+  profile_csv: gebze_elevation.csv
+  kaynak: sekil4
+  min_m: 174
+  mean_m: 177
+  max_m: 179
+  ascent_per_lap_m: 11.8
+  note: "Grafikten sayısallaştırıldı, GPS ölçümü değil. Tur başına ±11,8 m."
+
+# --- Virajlar ---------------------------------------------------------------
+# ŞARTNAMEDEN BİLİNEN: toplam 9 viraj, 3'ü sağ 6'sı sol (B1 md. 4.1.1-b).
+# BİLİNMEYEN: konumları ve yarıçapları. Aşağıdaki konum/yarıçaplar VARSAYIMDIR;
+# uydu görüntüsündeki (Şekil 3) kabaca yerleşimle tutarlı tutulmuştur.
+corners:
+  kaynak: varsayim
+  count_check: {total: 9, right: 3, left: 6, kaynak: sartname}
+  list:
+    - {s_m:  210, radius_m: 22, yon: sol}
+    - {s_m:  330, radius_m: 14, yon: sol}     # uydu görüntüsündeki keskin dönüş
+    - {s_m:  470, radius_m: 30, yon: sag}
+    - {s_m:  610, radius_m: 18, yon: sol}
+    - {s_m:  760, radius_m: 12, yon: sol}     # en dar viraj varsayımı
+    - {s_m:  880, radius_m: 26, yon: sag}
+    - {s_m: 1010, radius_m: 20, yon: sol}
+    - {s_m: 1150, radius_m: 35, yon: sag}
+    - {s_m: 1270, radius_m: 16, yon: sol}
+
+# --- Kasisler ---------------------------------------------------------------
+# B1 md. 4.1.1-c: "kasis, zemin farklılıkları veya benzeri fiziksel engeller
+# BULUNABİLİR. Bu unsurların sayısı, konumu ve teknik özellikleri organizasyon
+# tarafından belirlenir ve gerekli görülmesi halinde DEĞİŞTİRİLEBİLİR."
+# Yani sayı/konum yarıştan önce bilinemez. Model bunu senaryo olarak tarar.
+bumps:
+  kaynak: varsayim
+  pass_speed_kph: 15          # kasis üzerinden geçiş hızı varsayımı
+  list:
+    - {s_m: 400}
+    - {s_m: 900}
+
+# --- Senaryolar -------------------------------------------------------------
+# Viraj yarıçapı bilinmediği için tek bir sayı yerine ÜÇ dünya hesaplanır.
+# Karar verirken "kötü dünyada da yetiyor mu" sorusuna bakılır.
+scenarios:
+  iyimser:   {corner_radius_scale: 1.35, grip_mu: 0.90, bump_count: 0}
+  nominal:   {corner_radius_scale: 1.00, grip_mu: 0.80, bump_count: 2}
+  kotumser:  {corner_radius_scale: 0.75, grip_mu: 0.70, bump_count: 4}

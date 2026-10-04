@@ -1,0 +1,923 @@
+# ============================================================================
+#  SİNYAL SÖZLÜĞÜ — TEK DOĞRU KAYNAK
+# ============================================================================
+#  Aracın içinde dolaşan her bilgi parçasının tek tanımı. Mimari plan §9.2'deki
+#  27 maddelik sinyal listesinin işlenebilir hâli.
+#
+#  Buradan ÜRETİLİR (elle yazılmaz):
+#     firmware/*/generated/signals_gen.{h,c}   — C kimlikleri + zaman aşımı tablosu
+#     docs/generated/icd_sinyal_tablosu.md     — EE/MEK ekibiyle paylaşılan ICD
+#  Üretmek için:  make generate
+#
+#  ALANLAR
+#    unit        : fiziksel birim
+#    type        : i32 | u32 | bool
+#    scale       : ham × scale = fiziksel        (sabit noktalı ölçek)
+#    min / max   : fiziksel sınırlar
+#    source      : sinyali ÜRETEN düğüm — sahiplik TEK olmalı
+#    dest        : tüketen düğümler
+#    acquisition : değerin düğüme NASIL girdiği —
+#                  local_analog | local_digital | local_pwm | isospi |
+#                  uart | spi | can | internal
+#    period_ms   : yayın/güncelleme periyodu (0 = olay tetiklemeli)
+#    timeout_ms  : bu süre gelmezse GEÇERSİZ. Kural: 2-5 × period (önerilen 3×).
+#    safety      : none | warn | critical — critical olanlar güvenli varsayıma düşer
+#    can         : taşındığı CAN mesajı (yoksa alan yazılmaz: yalnızca yerel sinyal)
+#    telemetry   : merkeze yayınlanıyor mu
+#    fallback    : zaman aşımında uygulanacak GÜVENLİ varsayım (insan için not)
+# ============================================================================
+
+version: 0.2
+date: 2026-10-05
+
+# ---------------------------------------------------------------------------
+#  YAZILIMIN DOKUNMADIĞI UNSURLAR — bilerek sinyal DEĞİLLER
+#  Buraya yazılmalarının sebebi, ileride "bunu da yazılımla yapalım" denmesini
+#  engellemektir. Şartname bunların yazılımdan bağımsız olmasını istiyor.
+# ---------------------------------------------------------------------------
+non_signals:
+  - what: "Fren lambası"
+    why: "B3 md. K31 — mekanik normalde kapalı kontaktan beslenir. Yazılım yok."
+  - what: "CAN_H / CAN_L"
+    why: "Fiziksel katman, sinyal değil. STP + 2×120 Ω terminasyon."
+  - what: "RF modülü SPI / SD kart SPI"
+    why: "Taşıyıcı arayüz, sinyal değil. Üzerinde taşınan veri ayrı tanımlıdır."
+  - what: "Acil durdurma güç kesme zinciri"
+    why: "Donanımsal zincir. Yazılım yalnızca GÖZLEMLER (estop sinyali), kesmez."
+
+signals:
+
+  # ===================== BATARYA YÖNETİM SİSTEMİ (BYS) =====================
+  - name: pack_voltage
+    unit: V
+    type: u32
+    scale: 0.1
+    min: 0
+    max: 200
+    source: bms
+    dest: [vcu, telemetry, hmi]
+    acquisition: isospi
+    period_ms: 100
+    timeout_ms: 300
+    safety: critical
+    can: BMS_Pack
+    telemetry: true
+    fallback: "geçersiz -> sürüş izni yok"
+    note: "150 V alarm eşiği (B3 md. 9). Gerilim bölücü ile ölçüm yasak (K17)."
+
+  - name: pack_current
+    unit: A
+    type: i32
+    scale: 0.1
+    min: -400
+    max: 400
+    source: bms
+    dest: [vcu, telemetry, hmi]
+    acquisition: local_analog
+    period_ms: 100
+    timeout_ms: 300
+    safety: critical
+    can: BMS_Pack
+    telemetry: true
+    fallback: "geçersiz -> SoC entegrasyonu durur, sürüş izni yok"
+    note: "Deşarj pozitif. Hall sensör, çift aralık önerilir."
+
+  - name: soc
+    unit: "%"
+    type: u32
+    scale: 0.5
+    min: 0
+    max: 100
+    source: bms
+    dest: [vcu, telemetry, hmi]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: warn
+    can: BMS_Pack
+    telemetry: true
+
+  - name: bms_state
+    unit: enum
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 255
+    source: bms
+    dest: [vcu, telemetry]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: critical
+    can: BMS_Pack
+    telemetry: true
+    fallback: "geçersiz -> BYS kayıp sayılır, kontaktör açılır"
+
+  - name: bms_dcl
+    unit: W
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 6000
+    source: bms
+    dest: [vcu]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: critical
+    can: BMS_Limits
+    telemetry: true
+    fallback: "0 W — yani tork yok"
+    note: "Tork sınırlayıcının girdisi.  [R-A7]"
+
+  - name: bms_ccl
+    unit: W
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 6000
+    source: bms
+    dest: [vcu, obc]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: critical
+    can: BMS_Limits
+    telemetry: true
+    fallback: "0 W — şarj durur"
+
+  - name: min_cell_voltage
+    unit: V
+    type: u32
+    scale: 0.001
+    min: 0
+    max: 5
+    source: bms
+    dest: [vcu, telemetry]
+    acquisition: isospi
+    period_ms: 200
+    timeout_ms: 600
+    safety: critical
+    can: BMS_CellExtremes
+    telemetry: true
+    note: "Alt kesme eşiği hücre kimyasına bağlı.  [K-BATARYA]"
+
+  - name: max_cell_voltage
+    unit: V
+    type: u32
+    scale: 0.001
+    min: 0
+    max: 5
+    source: bms
+    dest: [vcu, telemetry]
+    acquisition: isospi
+    period_ms: 200
+    timeout_ms: 600
+    safety: critical
+    can: BMS_CellExtremes
+    telemetry: true
+
+  - name: min_cell_temp
+    unit: degC
+    type: i32
+    scale: 0.1
+    min: -20
+    max: 120
+    source: bms
+    dest: [vcu, telemetry, hmi]
+    acquisition: local_analog
+    period_ms: 200
+    timeout_ms: 600
+    safety: warn
+    can: BMS_CellExtremes
+    telemetry: true
+
+  - name: max_cell_temp
+    unit: degC
+    type: i32
+    scale: 0.1
+    min: -20
+    max: 120
+    source: bms
+    dest: [vcu, telemetry, hmi]
+    acquisition: local_analog
+    period_ms: 200
+    timeout_ms: 600
+    safety: critical
+    can: BMS_CellExtremes
+    telemetry: true
+    fallback: "geçersiz -> en kötü sıcaklık varsayılır, güç düşürülür"
+    note: "55 °C uyarı, 70 °C kesme. Kesmenin DONANIMSAL yedeği zorunlu.  [R-A8]"
+
+  - name: bms_fault_flags
+    unit: bitfield
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 65535
+    source: bms
+    dest: [vcu, telemetry, hmi]
+    acquisition: internal
+    period_ms: 500
+    timeout_ms: 1500
+    safety: critical
+    can: BMS_Diag
+    telemetry: true
+
+  - name: contactor_feedback
+    unit: bitfield
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 3
+    source: bms
+    dest: [vcu, telemetry]
+    acquisition: local_digital
+    period_ms: 500
+    timeout_ms: 1500
+    safety: critical
+    can: BMS_Diag
+    telemetry: true
+    note: "Yardımcı kontaktan okunur. Yapışma (weld) tespitinin tek kaynağı."
+
+  - name: balancing_active
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: bms
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 500
+    timeout_ms: 1500
+    safety: none
+    can: BMS_Diag
+    telemetry: true
+
+  - name: charge_permit
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: bms
+    dest: [obc, vcu]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: critical
+    can: BMS_ChargeCmd
+    telemetry: true
+    fallback: "0 — şarj yok"
+    note: "YŞB'nin TEK komut kaynağı (K21). Zaman aşımı ≤1 s olmalı."
+
+  - name: charge_target_voltage
+    unit: V
+    type: u32
+    scale: 0.1
+    min: 0
+    max: 200
+    source: bms
+    dest: [obc]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: critical
+    can: BMS_ChargeCmd
+    telemetry: false
+
+  - name: charge_target_current
+    unit: A
+    type: u32
+    scale: 0.1
+    min: 0
+    max: 100
+    source: bms
+    dest: [obc]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: critical
+    can: BMS_ChargeCmd
+    telemetry: false
+
+  # ===================== ARAÇ KONTROL SİSTEMİ (AKS) =======================
+  - name: apps_a
+    unit: "%"
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 100
+    source: vcu
+    dest: [vcu, telemetry]
+    acquisition: local_analog
+    period_ms: 10
+    timeout_ms: 30
+    safety: critical
+    can: VCU_Pedals
+    telemetry: true
+    fallback: "0 — gaz yok"
+    note: "0-5 V. B kanalıyla makullük: fark >%10, 100 ms -> tork 0.  [R-C3]"
+
+  - name: apps_b
+    unit: "%"
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 100
+    source: vcu
+    dest: [vcu, telemetry]
+    acquisition: local_analog
+    period_ms: 10
+    timeout_ms: 30
+    safety: critical
+    can: VCU_Pedals
+    telemetry: true
+    fallback: "0 — gaz yok"
+    note: "Ters eğimli olması tercih edilir: tek arıza iki kanalı aynı yöne kaydırmasın."
+
+  - name: brake_switch
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: vcu
+    dest: [vcu, telemetry, hmi]
+    acquisition: local_digital
+    period_ms: 10
+    timeout_ms: 30
+    safety: critical
+    can: VCU_Pedals
+    telemetry: true
+    fallback: "1 — fren basılı varsayılır (güvenli taraf)"
+    note: "Fren LAMBASI devresinden BAĞIMSIZ kontak. Lamba yazılımsız (K31)."
+
+  - name: apps_valid
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: vcu
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 10
+    timeout_ms: 30
+    safety: critical
+    can: VCU_Pedals
+    telemetry: true
+
+  - name: estop
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: vcu
+    dest: [vcu]
+    acquisition: local_digital
+    period_ms: 10
+    timeout_ms: 30
+    safety: critical
+    telemetry: false
+    fallback: "1 — basılı varsayılır"
+    note: "Yazılım bunu yalnızca GÖZLEMLER. Güç kesme donanımsal zincirdedir.  [R-A18]"
+
+  - name: wheel_speed
+    unit: km/h
+    type: u32
+    scale: 0.1
+    min: 0
+    max: 60
+    source: vcu
+    dest: [vcu, telemetry, hmi]
+    acquisition: local_digital
+    period_ms: 100
+    timeout_ms: 300
+    safety: warn
+    can: VCU_Motion
+    telemetry: true
+    note: "Hall, ≥24 darbe/tur. Motor devri + GPS ile çapraz doğrulanır, ≤%2.  [R-A19]"
+
+  - name: distance
+    unit: m
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 60000
+    source: vcu
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: none
+    can: VCU_Motion
+    telemetry: true
+
+  - name: lap_count
+    unit: tur
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 255
+    source: vcu
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: warn
+    can: VCU_Motion
+    telemetry: true
+    note: "Tur takibi tamamen takımın sorumluluğunda (B1 md. 4.1.3-a)."
+
+  - name: energy_used
+    unit: Wh
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 65000
+    source: vcu
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 200
+    timeout_ms: 600
+    safety: none
+    can: VCU_Energy
+    telemetry: true
+
+  - name: energy_regen
+    unit: Wh
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 65000
+    source: vcu
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 200
+    timeout_ms: 600
+    safety: none
+    can: VCU_Energy
+    telemetry: true
+
+  - name: power_now
+    unit: W
+    type: i32
+    scale: 1.0
+    min: -6000
+    max: 6000
+    source: vcu
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 200
+    timeout_ms: 600
+    safety: warn
+    can: VCU_Energy
+    telemetry: true
+    note: "5 kW kuralının telemetrideki kanıtı. Ekranda da görünür.  [R-A7]"
+
+  - name: vcu_state
+    unit: enum
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 255
+    source: vcu
+    dest: [telemetry, hmi, bms]
+    acquisition: internal
+    period_ms: 50
+    timeout_ms: 150
+    safety: critical
+    can: VCU_State
+    telemetry: true
+
+  - name: fault_class
+    unit: enum
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 255
+    source: vcu
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 50
+    timeout_ms: 150
+    safety: critical
+    can: VCU_State
+    telemetry: true
+
+  - name: charge_plug_a
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: vcu
+    dest: [vcu, bms]
+    acquisition: local_digital
+    period_ms: 50
+    timeout_ms: 150
+    safety: critical
+    telemetry: false
+    fallback: "1 — fiş takılı varsayılır, sürüş kilitlenir"
+    note: "Çift kanal (K22). A ve B birlikte doğrulanmadan şarj durumuna geçilmez."
+
+  - name: charge_plug_b
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: vcu
+    dest: [vcu, bms]
+    acquisition: local_digital
+    period_ms: 50
+    timeout_ms: 150
+    safety: critical
+    telemetry: false
+    fallback: "1 — fiş takılı varsayılır, sürüş kilitlenir"
+
+  - name: reverse_switch
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: vcu
+    dest: [vcu]
+    acquisition: local_digital
+    period_ms: 50
+    timeout_ms: 150
+    safety: warn
+    telemetry: false
+    fallback: "0 — ileri"
+    note: "Fiziksel anahtar. Dinamik sürüş testinde geri gitme zorunlu.  [R-A15]"
+
+  - name: drive_mode_switch
+    unit: enum
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 3
+    source: vcu
+    dest: [vcu]
+    acquisition: local_digital
+    period_ms: 50
+    timeout_ms: 150
+    safety: warn
+    telemetry: false
+    note: "Laptopsuz mod geçişi. Sahada dizüstü açmak zorunda kalmamak için.  [R-A5]"
+
+  - name: calibration_lock
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: vcu
+    dest: [vcu]
+    acquisition: local_digital
+    period_ms: 500
+    timeout_ms: 1500
+    safety: warn
+    telemetry: false
+    fallback: "0 — kalibrasyon menüsü KAPALI"
+    note: "Anahtarla açılır. Yarış sırasında kazara kalibrasyon değişmesini önler."
+
+  # ===================== MOTOR SÜRÜCÜSÜ ===================================
+  - name: motor_speed
+    unit: rad/s
+    type: i32
+    scale: 0.05
+    min: -1000
+    max: 1000
+    source: mcu
+    dest: [vcu, telemetry]
+    acquisition: can
+    period_ms: 50
+    timeout_ms: 150
+    safety: critical
+    can: MCU_Status
+    telemetry: true
+    fallback: "0 — güç sınırlayıcı en kötü durumu varsayar"
+    note: "Tekerlek hızıyla çapraz doğrulanır.  [R-A19]"
+
+  - name: motor_torque_actual
+    unit: Nm
+    type: i32
+    scale: 0.1
+    min: -200
+    max: 200
+    source: mcu
+    dest: [vcu, telemetry]
+    acquisition: can
+    period_ms: 50
+    timeout_ms: 150
+    safety: warn
+    can: MCU_Status
+    telemetry: true
+
+  - name: motor_temp
+    unit: degC
+    type: i32
+    scale: 1.0
+    min: -40
+    max: 200
+    source: mcu
+    dest: [vcu, telemetry, hmi]
+    acquisition: can
+    period_ms: 50
+    timeout_ms: 150
+    safety: critical
+    can: MCU_Status
+    telemetry: true
+
+  - name: mcu_fault
+    unit: bitfield
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 255
+    source: mcu
+    dest: [vcu, telemetry]
+    acquisition: can
+    period_ms: 50
+    timeout_ms: 150
+    safety: critical
+    can: MCU_Status
+    telemetry: true
+
+  - name: torque_cmd
+    unit: Nm
+    type: i32
+    scale: 0.1
+    min: -200
+    max: 200
+    source: vcu
+    dest: [mcu, telemetry]
+    acquisition: internal
+    period_ms: 50
+    timeout_ms: 150
+    safety: critical
+    can: MCU_Cmd
+    telemetry: true
+    note: "Tork zincirinin çıktısı. Sürücü bunu 150 ms duymazsa kendi kesmeli."
+
+  # ===================== İZOLASYON İZLEME =================================
+  - name: iso_resistance
+    unit: kohm
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 10000
+    source: imd
+    dest: [vcu, telemetry, hmi]
+    acquisition: can
+    period_ms: 1000
+    timeout_ms: 3000
+    safety: critical
+    can: IMD_Status
+    telemetry: true
+    fallback: "0 — izolasyon hatası varsayılır"
+    note: "Eşik altı -> sesli uyarı ≥80 dB @2 m ve sürüş kilidi.  [R-A12]"
+
+  - name: imd_state
+    unit: enum
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 255
+    source: imd
+    dest: [vcu, telemetry]
+    acquisition: can
+    period_ms: 1000
+    timeout_ms: 3000
+    safety: critical
+    can: IMD_Status
+    telemetry: true
+
+  # ===================== YERLEŞİK ŞARJ BİRİMİ (YŞB) =======================
+  - name: obc_voltage
+    unit: V
+    type: u32
+    scale: 0.1
+    min: 0
+    max: 200
+    source: obc
+    dest: [bms, telemetry]
+    acquisition: can
+    period_ms: 500
+    timeout_ms: 1500
+    safety: critical
+    can: OBC_Status
+    telemetry: true
+
+  - name: obc_current
+    unit: A
+    type: u32
+    scale: 0.1
+    min: 0
+    max: 100
+    source: obc
+    dest: [bms, telemetry]
+    acquisition: can
+    period_ms: 500
+    timeout_ms: 1500
+    safety: critical
+    can: OBC_Status
+    telemetry: true
+    note: "CAN kablosu çekilince ≤1 s'de akım sıfır olmalı.  [R-A11]"
+
+  - name: obc_fault
+    unit: bitfield
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 255
+    source: obc
+    dest: [bms, telemetry]
+    acquisition: can
+    period_ms: 500
+    timeout_ms: 1500
+    safety: critical
+    can: OBC_Status
+    telemetry: true
+
+  # ===================== ÇIKIŞLAR (aktüatör komutları) ====================
+  - name: s1_cmd
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: bms
+    dest: [contactor]
+    acquisition: local_digital
+    period_ms: 10
+    timeout_ms: 30
+    safety: critical
+    telemetry: false
+    note: "Fail-safe normalde açık. Donanımsal karşılıklı kilit zorunlu.  [R-A10]"
+
+  - name: s2_cmd
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: bms
+    dest: [contactor]
+    acquisition: local_digital
+    period_ms: 10
+    timeout_ms: 30
+    safety: critical
+    telemetry: false
+
+  - name: precharge_cmd
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: bms
+    dest: [contactor]
+    acquisition: local_digital
+    period_ms: 10
+    timeout_ms: 30
+    safety: critical
+    telemetry: false
+
+  - name: buzzer_cmd
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: bms
+    dest: [buzzer]
+    acquisition: local_digital
+    period_ms: 100
+    timeout_ms: 300
+    safety: critical
+    telemetry: false
+    note: "Yazılım tetiklemesine EK OLARAK doğrudan elektriksel bağlantı var (K15)."
+
+  - name: fan_pwm
+    unit: "%"
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 100
+    source: bms
+    dest: [fan]
+    acquisition: local_pwm
+    period_ms: 500
+    timeout_ms: 1500
+    safety: warn
+    telemetry: true
+
+  - name: imd_relay_cmd
+    unit: bitfield
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 3
+    source: imd
+    dest: [imd]
+    acquisition: local_digital
+    period_ms: 1000
+    timeout_ms: 3000
+    safety: critical
+    telemetry: false
+    note: "İzolasyon ölçüm rölelerinin sürülmesi."
+
+  - name: headlight_cmd
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: vcu
+    dest: [lighting]
+    acquisition: local_digital
+    period_ms: 500
+    timeout_ms: 1500
+    safety: none
+    telemetry: false
+    note: "Kural gereği butonla sürülür."
+
+  - name: horn_cmd
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: vcu
+    dest: [horn]
+    acquisition: local_digital
+    period_ms: 500
+    timeout_ms: 1500
+    safety: none
+    telemetry: false
+
+  # ===================== TELEMETRİ / GPS ==================================
+  - name: gps_speed
+    unit: km/h
+    type: u32
+    scale: 0.1
+    min: 0
+    max: 60
+    source: telemetry
+    dest: [telemetry]
+    acquisition: uart
+    period_ms: 1000
+    timeout_ms: 3000
+    safety: warn
+    telemetry: true
+    note: "Hız kalibrasyonunun üçüncü kaynağı.  [R-A19]"
+
+  - name: gps_fix
+    unit: enum
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 3
+    source: telemetry
+    dest: [telemetry]
+    acquisition: uart
+    period_ms: 1000
+    timeout_ms: 3000
+    safety: none
+    telemetry: true
+
+  - name: link_state
+    unit: enum
+    type: u32
+    scale: 1.0
+    min: 0
+    max: 3
+    source: telemetry
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: warn
+    telemetry: false
+    note: "Merkezden gelen ACK'in DOKUNABİLDİĞİ TEK DEĞİŞKEN. Tork/kontaktör/parametreye asla.  [R-A14]"
+
+  - name: gap_log_active
+    unit: bool
+    type: bool
+    scale: 1.0
+    min: 0
+    max: 1
+    source: telemetry
+    dest: [telemetry, hmi]
+    acquisition: internal
+    period_ms: 100
+    timeout_ms: 300
+    safety: warn
+    telemetry: false
+    note: "Araç yalnızca bağlantı KESİNTİSİNİ kaydedebilir (B3 md. 9.2-e).  [R-A2, A3]"

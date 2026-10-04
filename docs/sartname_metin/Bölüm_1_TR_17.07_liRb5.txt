@@ -1,0 +1,1169 @@
+     ULUSLARARASI
+ELEKTRİKLİ ARAÇ YARIŞLARI
+
+
+           BÖLÜM 1
+     İdari ve Mali Kurallar
+
+
+
+             2026
+
+
+
+
+                              I
+                               VERSİYONLAR
+
+Versiyon     Tarih      Açıklama                     Değişiklikler
+                                                  TEKNOFEST 2026
+Y22.V1.0   25.02.2026    İlk Yayın
+                                          Uluslararası Elektrikli Araç Yarışları
+
+Y22.V1.1   14.03.2026   Güncellendi                 7. Yarış Takvimi
+
+                                                    4.1.3. Final Yarışı
+                                       2.2. Takım Gelişim ve Teknolojik Olgunluk
+Y22.V1.2   03.04.2026   Düzenlendi
+                                                Değerlendirme Videosu
+                                               2.5. Teknik Onay Videoları
+                                               2.4. Rapor Başlık Puanları
+Y22.V1.3   12.05.2026   Düzenlendi               3.1.1. Finansal Destek
+                                                     7. Yarış Takvimi
+
+Y22.V1.4   17.07.2026   Güncellendi                 7. Yarış Takvimi
+
+
+
+
+                                                                                   II
+İÇİNDEKİLER
+
+
+İÇİNDEKİLER .......................................................................................................................................... III
+TABLOLAR............................................................................................................................................... IV
+ŞEKİLLER ................................................................................................................................................. V
+KISALTMALAR ......................................................................................................................................... VI
+TANIMLAR .............................................................................................................................................. VII
+1.    İLGİLİ MEVZUAT ............................................................................................................................... 2
+2.    BAŞVURU SÜRECİ ve AŞAMALARI ................................................................................................... 3
+     2.1. Başvuru Süreci ........................................................................................................................................................... 5
+               2.1.1. Uluslararası Elektrikli Araç Yarışları................................................................................................ 5
+     2.2. Takım Gelişim ve Teknolojik Olgunluk Değerlendirme Videosu ................................................................................. 12
+               2.2.1. Alt Sistem Kontrol Videosu ............................................................................................................12
+     2.3. Teknik Tasarım Raporu ............................................................................................................................................... 12
+     2.4. Rapor Başlık Puanları ................................................................................................................................................. 15
+     2.5. Teknik Onay Videoları ................................................................................................................................................. 16
+               2.5.1. Teknik Onay Videosu .....................................................................................................................16
+               2.5.2. Dinamik Sürüş Testi Videosu .........................................................................................................16
+               2.5.3. Fren Testi Videosu .........................................................................................................................16
+
+3.    İDARİ ve MALİ KURALLAR ............................................................................................................... 16
+     3.1. Destekler .................................................................................................................................................................... 16
+               3.1.1. Finansal Destek ............................................................................................................................16
+               3.1.2. Destek Kullanımı ...........................................................................................................................18
+     3.2. Ödüller ....................................................................................................................................................................... 18
+               3.2.1. Performans Ödülleri ......................................................................................................................19
+               3.2.2. Görsel Tasarım Ödülü ...................................................................................................................20
+               3.2.3. Kurul Özel Ödülü ...........................................................................................................................21
+               3.2.4. Ödül Aktarımı ................................................................................................................................21
+     3.3. Diğer Hükümler .......................................................................................................................................................... 22
+
+4.    YARIŞMA ve SONUÇ SÜRECİ ......................................................................................................... 22
+     4.1. Yarışma ve Etkinlik ..................................................................................................................................................... 22
+               4.1.1. Pist Bilgileri: TÜBİTAK Gebze Yerleşkesi .........................................................................................22
+               4.1.2. Görev Tanımı .................................................................................................................................23
+               4.1.3. Final Yarışı ....................................................................................................................................24
+     4.2. Yarış Haftası ............................................................................................................................................................... 25
+
+5.    GENEL KURALLAR .......................................................................................................................... 26
+6.    ETİK KURALLAR .............................................................................................................................. 26
+7.    YARIŞ TAKVİMİ ............................................................................................................................... 26
+8.    SORUMLULUK BEYANI ................................................................................................................... 27
+9.    İLETİŞİM ......................................................................................................................................... 27
+
+
+
+
+                                                                                                                                                                                       III
+TABLOLAR
+
+Tablo 1. İletişim Sorumlusu (Takım Kaptanı) Değişikliği Belge Süreci ................................ 7
+Tablo 2. İletişim Sorumlusu (Danışman) Değişikliği Belge Süreci ....................................... 8
+Tablo 3. Teknik Tasarım Raporu Değerlendirme Kriteri ...................................................... 15
+Tablo 4. Ödül Tablosu ............................................................................................................ 19
+Tablo 5. Yarış Takvimi ............................................................................................................ 26
+
+
+
+
+                                                                                                                                  IV
+ŞEKİLLER
+
+Şekil 1. Finalist Olma Süreci ................................................................................................... 4
+Şekil 2. Yarış Pistinde Kullanılan Kasis ................................................................................ 22
+Şekil 3. Yarış Pisti Uydu Görüntüsü ...................................................................................... 23
+Şekil 4. Yarış Pisti Eğim Bilgisi ............................................................................................... 23
+
+
+
+
+                                                                                                                                 V
+KISALTMALAR
+
+DDK       :   Danışma ve Değerlendirme Kurulu
+KYS       :   Kurumsal Yönetim Sistemi
+RUTE      :   Raylı Ulaşım Teknolojileri Enstitüsü
+T3        :   Türkiye Teknoloji Takımı
+TENMAK    :   Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu
+TTR       :   Teknik Tasarım Raporu
+TÜBİTAK   :   Türkiye Bilimsel ve Teknolojik Araştırma Kurumu
+
+
+
+
+                                                                  VI
+TANIMLAR
+Danışma ve Değerlendirme Kurulu (DDK): Elektrikli Araç Yarışları ile ilgili konularda
+görüşlerinden yararlanılmak üzere TÜBİTAK tarafından görevlendirilen kurulu,
+Danışman: Ulusal ve uluslararası düzeyde ön lisans ve lisans öğrencilerinden oluşan
+takımlara danışmanlık yapan, elektrikli araçlar alanında bilgi ve tecrübeye sahip
+akademik personel ile; yarışma kapsamında takıma danışmanlık yapan ve takımın idari
+ve mali süreçlerinden sorumlu olan lise ve dengi okullarda görev yapan öğretmenler ile
+Türkiye’deki BİLSEM’lerde görevli öğretmenler, Deneyap Teknoloji Atölyeleri, Gençlik
+Merkezleri, Bilim Merkezleri ve Bilim Atölyelerinde görev yapan eğitmenleri,
+Duyuru: TÜBİTAK ve TEKNOFEST tarafından belirlenen yarışma konusu, kapsamı,
+başvuru koşulları ve yarışma takvimleri ile yarışmalara ilişkin özel hususları tanımlayan
+ilan metinlerini,
+Etik İhlali: Kopyalama, intihal vb. gibi etiğe aykırı durumları (örneğin başka bir takımın
+raporundan/videosundan alıntı yapılması veya raporun/videonun aynı/çok benzer
+olması),
+İletişim Sorumlusu: Takım kaptanı; 18 yaşını doldurduğu takdirde takım kaptanını, 18
+yaşını doldurmadığı takdirde danışmanını,
+KYS: Başvuru dâhil tüm süreçlerin yönetildiği Kurumsal Yönetim Sistemini,
+Müdürlük: TÜBİTAK Raylı Ulaşım Teknolojileri Enstitüsünü,
+Muvafakatname: 18 yaşını doldurmamış tüm takım üyelerinin yarışmalara katılımları için
+veli/vasileri tarafından imzalanan izin ve kurallar kabul belgesini,
+Taahhütname: Destek aktarımı yapılabilmesi için takım kaptanı tarafından imzalanan
+şartname ve eklerini,
+Takım Kaptanı: Takımın tüm sorumluluğunu alan kişiyi,
+Takım Üyesi: Takımı oluşturan her bir kişiyi,
+Takım: Takım Kaptanı, Danışman ve üyelerden oluşan grubu,
+Taşınır İşlem Fişi: Yarışmada satın alınan taşınırların hibe edilmesi (devredilmesi)
+aşamasında; taşınır mal yönetmeliği gereğince taşınırın hibe edildiği kamu kurumu
+tarafından düzenlenen belgeyi,
+TEKNOFEST: Ülkemizin millî teknoloji geliştirme süreçlerinde kritik rol oynayan kurum ve
+kuruluşları tarafından düzenlenen Türkiye’nin ilk ve tek havacılık, uzay ve teknoloji
+festivalini,
+TÜBİTAK: Türkiye Bilimsel ve Teknolojik Araştırma Kurumunu ifade eder.
+
+
+
+
+                                                                                       VII
+YARIŞMANIN AMACI VE KAPSAMI
+Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK) tarafından 2005 yılından bu
+yana, TEKNOFEST kapsamında ise 2019 yılından itibaren düzenlenmekte olan Elektrikli
+Araç Yarışları; lise, ön lisans ve lisans düzeyinde öğrenim gören öğrencilerin elektrikli araç
+teknolojileri alanında mühendislik, tasarım, sistem entegrasyonu ve sürüş performansı
+konularında bilgi ve deneyim kazanmalarını amaçlayan bir öğrenci yarışmasıdır.
+Yarışma; katılımcıların yalnızca teorik bilgi düzeylerini değil aynı zamanda bu bilgileri
+uygulamaya dönüştürebilme, gerçekçi mühendislik problemlerine çözüm üretebilme,
+güvenli ve çalışabilir sistemler tasarlayabilme yetkinliklerini geliştirmeyi
+hedeflemektedir. Bu kapsamda, takımlar araçlarının teknik altyapısını, mekanik ve
+elektriksel bütünlüğünü, kontrol ve sürüş kabiliyetlerini yarışma sürecinde sergileme
+imkânı bulurlar.
+Elektrikli Araç Yarışları; öğrencilere disiplinler arası çalışma kültürü kazandırmayı, takım
+çalışması ve proje yönetimi becerilerini geliştirmeyi, aynı zamanda ülkemizde ve
+uluslararası düzeyde elektrikli araç teknolojilerinin gelişimine katkı sağlayacak nitelikli
+insan kaynağının yetiştirilmesine destek olmayı amaçlamaktadır.
+Yarışma, TÜBİTAK tarafından TEKNOFEST kapsamında düzenlenir. Teknik kuralların
+uygulanması ve denetimi, Danışma ve Değerlendirme Kurulu tarafından yürütülür.
+İşbu Yarışma Resmi Kuralları; yarışmaya ilişkin tüm başvuru, değerlendirme, test,
+puanlama ve yükümlülük esaslarını belirlemektedir. Yarışmaya katılan tüm takımlar, bu
+kuralları kabul etmiş sayılır.
+
+
+
+
+                                                                                            1
+1. İLGİLİ MEVZUAT
+2026 Elektrikli Araç Yarışması, yedi (7) ayrı resmi kural kitapçığı çerçevesinde
+yürütülecektir. Yarışmacılar, yarışma süresince kural kitapçıklarının güncel versiyonlarını
+takip etmek ve belirtilen tüm kural ve gereksinimlere uymakla yükümlüdür. Başvuru
+işlemini tamamlayan tüm yarışmacılar, bu şartları kabul etmiş sayılacaktır.
+  • BÖLÜM 1 – İdari ve Mali Kurallar
+  • BÖLÜM 2 – Teknik Kurallar
+  • BÖLÜM 3 – Teknik Tasarım Kuralları
+  • BÖLÜM 4 – Görsel Tasarım Ödül Kılavuzu
+  • BÖLÜM 5 – Teknik Kontrol ve Final Etkinlik Kuralları
+  • BÖLÜM 6 – Rapor Yazım Kılavuzu
+  • BÖLÜM 7 – Yarış Haftası Programı
+TÜBİTAK Elektrikli Araç Yarışması Komitesi, yarışmanın resmi kural kitapçıklarında
+değişiklik yapma hakkını saklı tutar.
+
+
+
+
+                                                                                         2
+2. BAŞVURU SÜRECİ ve AŞAMALARI
+Takımlar, yarışmada finalist olabilmek için ön başvurunun ardından çeşitli aşamaları
+başarıyla tamamlamalıdır.
+Takımların elektrikli araçlarını, Yarışma Resmi Kurallar Bölüm 2 ve 3’te belirtilen teknik
+gerekliliklere uygun olarak tasarlamaları ve üretmeleri gerekmektedir. Yarışmayla ilgili
+temel bilgiler Yarışma Resmi Kurallar Bölüm 1’de yer almaktadır.
+Takımların araç tasarım ve üretim süreçlerini, gözlemlerini ve sonuçlarını etkin bir şekilde
+değerlendirebilmek için Teknik Tasarım Kuralları oluşturulmuştur. Bu kurallar, DDK
+üyelerinin değerlendirme sürecini daha verimli ve objektif yürütmelerini sağlamak
+amacıyla Yarışma Resmi Kuralları 3’te detaylandırılmıştır.
+İncelemenin ilk aşaması Video Kontrol aşamasıdır. Takımlar, Yarışma Resmi Kurallar
+Bölüm 1, 2 ve 3’teki gerekliliklere uygun Takım Gelişim ve Teknolojik Olgunluk
+Değerlendirme Videolarını hazırlayıp T3KYS’ye yükler. DDK üyeleri videoları değerlendirir,
+belirtilen kriterlere uygun video sunumunu gerçekleştirerek şartnamede tanımlanan
+teknik gereklilikleri karşılayan takımlar başarılı kabul edilir ve bir sonraki aşamaya
+geçerler.
+Video Kontrol aşamasını geçen takımlar, Teknik Tasarım Rapor aşamasına gelir. Teknik
+Tasarım Raporu aşamasında takımlar, Yarışma Resmi Kurallar Bölüm 3’teki gereklilikleri
+karşılayan ve Bölüm 6’daki biçimsel kılavuza uygun bir rapor hazırlar. Rapor T3KYS
+üzerinden gönderildikten sonra inceleme süreci başlar.
+Rapor önce Biçimsel Değerlendirmeden geçer. Yarışma Resmi Kurallar Bölüm 6’daki
+kılavuza ve diğer Yarışma Resmi Kural Kitapçıklarındaki gerekliliklere uygunluğu kontrol
+edilir. Uygun olmayan raporların takımları elenir. Uygun bulunan raporlar Teknik
+Değerlendirmeye alınır. DDK üyeleri, Yarışma Resmi Kurallar Bölüm 3’teki isteriler ve
+Bölüm 1’deki puanlamaya göre değerlendirme yapar. Başarılı takımlar yarışma sürecine
+devam ederken başarısız olan takımlar ise elenir.
+Takımlar final değerlendirme olarak Teknik Onay Videosu aşamasına geçerler. Yarışma
+Resmi Kurallar Bölüm 1, 2 ve 3’teki gerekliliklere uygun bir şekilde Proje Videolarını
+hazırlayıp T3KYS’ye yüklerler. DDK üyeleri videoları değerlendirir ve başarılı takımlar
+finalist olarak yarışma alanına gelmeye hak kazanırlar.
+Tüm çalışmalar, raporlar ve beyanlar, Yarışma Resmi Kurallar Kitapçıkları (Bölüm 1-7)
+dikkate alınarak hazırlanmalıdır. Aksi halde takımların finalist olma şansı
+bulunmamaktadır. Kısaca bir takımın Finalist Olma Süreci aşağıda özetlenmiştir:
+
+
+
+
+                                                                                          3
+I. Video Kontrol Aşaması
+   • Video Hazırlama Gereklilikleri
+         o Takım Gelişim ve Teknolojik Olgunluk Değerlendirme Videosu (Bölüm 1-
+             2’ye Uygun)
+         o https://t3kys.com/’ye yükleme zorunluluğu
+   • Değerlendirme Süreci
+       A. Biçimsel Değerlendirme
+         o DDK üyeleri tarafından yapılır.
+         o Bölüm 2’deki isterler kontrol edilir.
+         o Video uygun olmadığı takdirde takım elenir.
+II. Teknik Tasarım Rapor Aşaması
+   • Rapor Hazırlama Süreci
+         o Yarışma Resmi Kurallar Bölüm 3’teki gerekliliklere uygun hazırlanmalıdır.
+         o Bölüm 6’daki biçimsel kılavuz takip edilmelidir.
+         o T3KYS platformu üzerinden teslim edilmelidir.
+   • Değerlendirme Aşamaları
+       A. Biçimsel Değerlendirme
+         o Bölüm 6’daki kılavuza uygunluk
+         o Yarışma Resmi Kural Kitapçıklarındaki gerekliliklerin kontrolü
+         o Rapor uygun olmadığı takdirde takım elenir.
+       B. Teknik Değerlendirme
+         o DDK üyelerince Bölüm 3’teki isterlere göre inceleme
+         o Bölüm 1’deki puanlama kriterlerine göre değerlendirme
+III. Teknik Onay Video Aşaması
+   • Video Hazırlama Gereklilikleri
+         o Teknik Onay Videosu (Bölüm 1-2’ye uygun)
+         o https://t3kys.com/’ye yükleme zorunluluğu
+   • Değerlendirme Süreci
+       A. Biçimsel Değerlendirme
+         o DDK üyeleri tarafından yapılır.
+         o Bölüm 2’deki isterler kontrol edilir.
+         o Video uygun olmadığı takdirde takım elenir.
+
+
+
+
+                             Şekil 1. Finalist Olma Süreci
+
+
+                                                                                       4
+2.1. Başvuru Süreci
+Elektrikli Araç Yarışları, Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK)
+koordinasyonunda iki kategoride yürütülmektedir:
+       •   Uluslararası Elektromobil Kategorisi,
+       •   Uluslararası Hidromobil Kategorisi.
+Başvurular her iki kategori için de Kurumsal Yönetim Sistemi (KYS) üzerinden çevrim içi
+olarak gerçekleştirilir: https://www.t3kys.com
+2.1.1. Uluslararası Elektrikli Araç Yarışları
+2.1.1.1. Katılım Şartları
+a) Yarışma iki kategori altında yürütülür:
+       •   Elektromobil,
+       •   Hidromobil.
+   i. Her takım, başvuru sırasında yalnızca bir kategori seçebilir.
+   ii. Başvuru tamamlandıktan sonra kategori değiştirilemez.
+   iii. Yurt dışı takımları, lise ve dengi eğitim düzeyinde üye bulunduramaz.
+b) Hidromobil Kategorisi; yurt içi ve yurt dışındaki ön lisans ve lisans düzeyinde öğrenim
+   gören öğrencilerin oluşturduğu takımların katılımına açıktır.
+   i. Ön Lisans ve Lisans öğrencileri görev alabilir.
+   ii. Takımlar belirtilen eğitim düzeyi dışında üye bulunduramaz.
+   iii. Ön lisans ve lisans düzeyinde öğrenim gören öğrenciler, kendi öğrenim
+        seviyelerinde takım kurabilirler. Bununla birlikte, ön lisans ve lisans öğrencilerinin
+        birlikte yer aldığı karma takımların oluşturulması da mümkündür.
+c) Elektromobil Kategorisi; yurt içi ve yurt dışındaki ön lisans ve lisans düzeyinde
+   öğrenim gören öğrenciler ile Türkiye, Azerbaycan ve Kuzey Kıbrıs Türk
+   Cumhuriyeti’nde bulunan lise ve dengi okullarda öğrenim gören öğrencilerin ve
+   Türkiye’de faaliyet gösteren BİLSEM, Deneyap Teknoloji Atölyeleri, Bilim Merkezleri,
+   Bilim Atölyeleri ve Gençlik Merkezleri bünyesinde eğitim alan lise düzeyi öğrencilerin
+   oluşturduğu takımların katılımına açıktır.
+   i. Lise, Ön Lisans ve Lisans öğrencileri görev alabilir.
+   ii. Takımlar belirtilen eğitim düzeyi dışında üye bulunduramaz.
+   iii. Lise dengi, ön lisans ve lisans düzeyinde öğrenim gören öğrenciler, kendi öğrenim
+        seviyelerinde takım kurabilirler. Bununla birlikte, bu öğrenim düzeylerinde yer alan
+        öğrencilerin birlikte yer aldığı karma takımların oluşturulması da mümkündür.
+d) Takım yapısı ve asgari pozisyonlar aşağıdaki gibi olmalıdır;
+
+
+                                                                                            5
+   i. Bir takım; en az beş (5), en fazla yirmi beş (25) kişi ile oluşur. Danışman ve takım
+      kaptanı gibi tüm pozisyonlar bu sayılara dahildir.
+   ii. Bir takımda bulunması zorunlu pozisyonlar:
+       •   Danışman,
+       •   Takım Kaptanı,
+       •   Sürücü,
+       •   Yedek Sürücü,
+       •   Takım Üyesi.
+(Sürücü ve yedek sürücü pozisyonları; KYS üzerinde değil, süreç içerisinde ve rapor
+aşamalarında tanımlanır/belirtilir.)
+e) Danışman; takımın temsil ettiği kurumda görev yapan tam zamanlı akademik
+   personel veya öğretmen/eğitmen olmak zorundadır.
+f) Her takımda en fazla bir danışman görev alabilir.
+   i. İkinci bir danışmanın, takıma üye olarak kaydedilmesi mümkün değildir.
+g) Danışman pozisyonunun doldurulması, takımın başvurusunun geçerliliği için bir ön
+   koşuldur.
+h) Takım kaptanı ve diğer üyeler, sürücü pozisyonunda görev alabilir. Ancak danışman
+   pozisyonundaki kişi sürücü olarak görev alamaz.
+i) Takımlar, farklı eğitim kurumlarından öğrencilerin katılımıyla oluşturulabilir. Bu
+   kapsamda; üniversiteler, lise ve dengi okullar ile BİLSEM, Deneyap Teknoloji
+   Atölyeleri, Bilim Merkezleri, Bilim Atölyeleri ve Gençlik Merkezlerinde öğrenim gören
+   öğrenciler aynı takım bünyesinde yer alabilir.
+j) Takım kaptanı, ekip koordinasyonundan ve iletişimin etkin yönetiminden sorumludur.
+k) Her katılımcı yalnızca bir takımda görev alabilir; aynı kişi farklı takımlarda herhangi bir
+   pozisyonda (kaptan/sürücü/danışman/üye) yer alamaz.
+l) Takım adları benzersiz olmalı ve en fazla 20 karakterden oluşmalıdır.
+   i. TÜBİTAK, uygun görmediği veya mükerrer isim kullanan takımlardan isim
+      değişikliği talep etme hakkını saklı tutar.
+   ii. Bir takım adının, Uluslararası Elektrikli Araç Yarışları içerisinde aynı veya farklı
+       kategorilerde eş zamanlı kullanımına izin verilmemektedir.
+2.1.1.2. Başvuru Süreci
+a) İletişim sorumlusu, başvuru takviminde ilan edilen tarihler dâhilinde KYS üzerinde
+   kayıt oluşturur.
+
+
+
+
+                                                                                            6
+ b) Sorumlu kişi, üyelerin bilgilerini eksiksiz şekilde sisteme girer; sistem aracılığıyla
+    e‑posta davetleri gönderilir.
+ c) Her üye, KYS’de “Takım Bilgilerim” alanından daveti onaylamakla yükümlüdür.
+    Onaylanmayan başvurular tamamlanmış sayılmaz.
+ d) Başvuru sürecinde fiziksel evrak teslimi gerekmemektedir.
+ e) Başvurular tamamlandıktan sonra kategori değiştirilemez; yalnızca yarışma
+    takviminde belirtilen süre sonuna kadar üye ekleme/çıkarma işlemleri yapılabilir.
+ f) Başvuru, belge yükleme, rapor gönderimi ve formların eksiksiz tamamlanmasından
+    iletişim sorumlusu sorumludur.
+ 2.1.1.3. İletişim Sorumlusu Değişikliği (Takım Kaptanı ise)
+ Takımlar, yarışma takviminde belirtilen tarihler ve takım oluşturma şartları/kuralları
+ çerçevesinde üye ekleme/çıkarma yapabilir. Ancak iletişim sorumlusu değişikliği için bazı
+ hususlar vardır.
+ a) İletişim sorumlusu değişikliği gerekçeli olarak yapılabilir.
+ b) Zorunlu belgeler ve iletim usulü aşağıdaki tabloda verilmiştir:
+           Tablo 1. İletişim Sorumlusu (Takım Kaptanı) Değişikliği Belge Süreci
+
+     Belge                 Hazırlayan                   İmzalayan             Gönderim
+                         Mevcut iletişim
+    Dilekçe                                      Mevcut ve yeni sorumlu    E‑posta + kargo
+                          sorumlusu
+
+ Teslim Tutanağı     Mevcut ve yeni sorumlu      Mevcut ve yeni sorumlu    E‑posta + kargo
+
+Yeni Taahhütname     Yeni iletişim sorumlusu     Yeni iletişim sorumlusu   E‑posta + kargo
+
+    i. Yukarıdaki tabloda, “Belge” sütununda bulunan dokümanlar, yarışmanın web
+       sayfasında (www.teknofest.org) bulunmaktadır. İletişim sorumlusu değişikliği için
+       ilgili dokümanların uygun bir şekilde doldurulması zorunludur.
+    ii. Teslim tutanağında; araç, fatura ve destek tutarı gibi ilgili tüm belgeler detaylı
+        şekilde belirtilmelidir. Dilekçe ve tutanak mevcut ve yeni iletişim sorumlusu
+        tarafından, yeni taahhütname ise yeni iletişim sorumlusu tarafından
+        imzalanmalıdır.
+    iii. Destek kullanımına ait tüm faturalar ve kalan tutarın transferini gösteren banka
+         dekontu yeni sorumluya teslim edilmelidir.
+    iv. Belgelerin taranmış versiyonları “eculuslararasi@tubitak.gov.tr” adresine, ıslak
+        imzalı asılları ise kargo yoluyla aşağıdaki adrese gönderilmelidir:
+
+
+
+
+                                                                                        7
+              TÜBİTAK RUTE R1, Barış Mah. Dr. Zeki Acar Cad. No:1, P.K. 5, 41470
+              Gebze/KOCAELİ
+       v. Eksik, hatalı ve uygun bir şekilde doldurulmayan belgeler işleme alınmaz.
+       vi. Değişiklik talebi, tüm belgeler Müdürlük tarafından onaylandıktan sonra sistem
+           üzerinden gerçekleştirilecektir.
+   2.1.1.4. İletişim Sorumlusu Değişikliği (Danışman ise)
+   Takımlar, yarışma takviminde belirtilen tarihler ve takım oluşturma şartları/kuralları
+   çerçevesinde üye ekleme/çıkarma yapabilir. Ancak iletişim sorumlusu değişikliği için bazı
+   hususlar vardır.
+   a) İletişim sorumlusu değişikliği gerekçeli olarak yapılabilir.
+   b) Zorunlu belgeler ve iletim usulü aşağıdaki tabloda verilmiştir:
+               Tablo 2. İletişim Sorumlusu (Danışman) Değişikliği Belge Süreci
+
+     Belge                  Hazırlayan                      İmzalayan              Gönderim
+                                                  Kurum müdürü, mevcut ve
+    Dilekçe             Mevcut danışman                                          E‑posta + kargo
+                                                       yeni danışman
+                          Mevcut ve yeni          Kurum müdürü, mevcut ve
+ Teslim Tutanağı                                                                 E‑posta + kargo
+                           danışman                    yeni danışman
+                                                   Yeni danışman ve kurum
+Yeni Taahhütname          Yeni danışman                                          E‑posta + kargo
+                                                           müdürü
+       i. Yukarıdaki tabloda, “Belge” sütununda bulunan dokümanlar, yarışmanın web
+          sayfasında (www.teknofest.org) bulunmaktadır. Danışman değişikliği için ilgili
+          dokümanların uygun bir şekilde doldurulması zorunludur.
+       ii. Teslim tutanağında; araç, fatura ve destek tutarı gibi ilgili tüm belgeler detaylı
+           şekilde belirtilmelidir. Dilekçe ve tutanak mevcut ve yeni danışman tarafından,
+           yeni taahhütname ise yeni danışman tarafından imzalanmalıdır.
+       iii. Belgelerin taranmış versiyonları “eculuslararasi@tubitak.gov.tr” adresine, ıslak
+            imzalı asılları ise kargo yoluyla aşağıdaki adrese gönderilmelidir:
+              TÜBİTAK RUTE R1, Barış Mah. Dr. Zeki Acar Cad. No:1, P.K. 5, 41470
+              Gebze/KOCAELİ
+       iv. Dilekçe ve tutanak, mevcut ve yeni danışman öğretmenler ile okul/kurum müdürü
+           tarafından; taahhütname ise yeni danışman öğretmen ve okul müdürü tarafından
+           imzalanmalıdır. Çok kurumlu takımlarda, taahhütnameyi tüm okul/kurum
+           müdürlerinin imzalaması zorunludur.
+       v. Eksik, hatalı ve uygun bir şekilde doldurulmayan belgeler işleme alınmaz.
+       vi. Değişiklik talebi, tüm belgeler Müdürlük tarafından onaylandıktan sonra sistem
+           üzerinden gerçekleştirilecektir.
+
+
+                                                                                           8
+2.1.1.5. Belge Yükleme Süreci (18 yaşından büyük üyeler)
+Süreç içerisinde tüm takımların, yarışma takviminde belirtilen tarihler çerçevesinde bazı
+belgeler yüklemesi ve göndermesi gerekmektedir.
+a) Bu belgeler;
+   i. Taahhütname Belgesi
+       •   İlgili belge, yarışmanın web sayfasında (www.teknofest.org) bulunmaktadır.
+       •   Takvimde belirtilen tarihlerde, iletişim sorumlusu tarafından taahhütname
+           belgesi sisteme (KYS) yüklenmelidir.
+       •   Sadece iletişim sorumlusunun doldurmuş olduğu taahhütname belgesi
+           aşağıdaki adrese kargo yoluyla gönderilmelidir.
+           TÜBİTAK RUTE R1, Barış Mah. Dr. Zeki Acar Cad. No:1, P.K. 5, 41470
+           Gebze/KOCAELİ
+   ii. Muvafakatname Belgesi
+       •   İlgili belge, yarışmanın web sayfasında (www.teknofest.org) bulunmaktadır.
+       •   Takvimde belirtilen tarihlerde, iletişim sorumlusu tarafından takımda bulunan
+           18 yaşından küçük tüm üyelerin belgesi sisteme (KYS) yüklenmelidir.
+       •   Bu belgeyi iletişim sorumlusu kendi bünyesinde depolamalıdır. Kargo ile
+           gönderim yapılmasına gerek yoktur.
+   iii. Danışman Belgesi
+       •   Çalıştıkları eğitim/öğretim kurumundan alınan eğitmen/akademisyen kimlik
+           belgesinin resmi onaylı elektronik kopyası (“Aslının Aynıdır” ibareli, yetkili
+           imzalı).
+       •   Kurumları tarafından Elektrikli Araç Yarışmasında danışman             olarak
+           görevlendirildiklerine dair resmi belgenin elektronik kopyası.
+       •   Takvimde belirtilen tarihlerde, iletişim sorumlusu tarafından sisteme (KYS)
+           yüklenmelidir.
+       •   Bu belgeyi iletişim sorumlusu kendi bünyesinde depolamalıdır. Kargo ile
+           gönderim yapılmasına gerek yoktur.
+b) Belgelerin eksik/hatalı yüklenmesi, takımın katılım hakkının sonlandırılmasına veya
+   süreç içerisinde elenmesine neden olur.
+c) Yurt dışı merkezli takımlar için danışman belgeleri zorunlu değildir.
+2.1.1.6. Belge Yükleme Süreci (18 yaşından küçük üyeler)
+Süreç içerisinde tüm takımların, yarışma takviminde belirtilen tarihler çerçevesinde bazı
+belgeler yüklemesi ve göndermesi gerekmektedir.
+
+
+
+                                                                                        9
+a) Bu belgeler;
+   i. Taahhütname Belgesi
+       •   İlgili belge, yarışmanın web sayfasında (www.teknofest.org) bulunmaktadır.
+       •   Takvimde belirtilen tarihlerde, danışman öğretmen tarafından sisteme (KYS)
+           yüklenmelidir.
+       •   Takımlar, farklı okullardan öğrenciler içerebilir. Bu durumda her öğrencinin
+           bağlı olduğu okul/kurum müdürü tarafından imzalanmış ortak taahhütname
+           zorunludur. Çok kurumlu başvurularda taahhütname, ilgili tüm kurum
+           müdürlerince imzalanır.
+       •   Takvimde belirtilen tarihlerde, taahhütname belgesi aşağıdaki adrese kargo
+           yoluyla gönderilmelidir.
+           TÜBİTAK RUTE R1, Barış Mah. Dr. Zeki Acar Cad. No:1, P.K. 5, 41470
+           Gebze/KOCAELİ
+   ii. Muvafakatname Belgesi
+       •   İlgili belge, yarışmanın web sayfasında (www.teknofest.org) bulunmaktadır.
+       •   Takvimde belirtilen tarihlerde, danışman öğretmen tarafından takımda
+           bulunan 18 yaşından küçük tüm üyelerin belgesi sisteme (KYS) yüklenmelidir.
+       •   Bu belgeyi danışman öğretmen kendi bünyesinde depolamalıdır. Kargo ile
+           gönderim yapılmasına gerek yoktur.
+   iii. Danışman Belgesi
+       •   Çalıştıkları eğitim/öğretim kurumundan alınan eğitmen/akademisyen kimlik
+           belgesinin resmi onaylı elektronik kopyası (“Aslının Aynıdır” ibareli, yetkili
+           imzalı).
+       •   Kurumları tarafından Elektrikli Araç Yarışmasında danışman             olarak
+           görevlendirildiklerine dair resmi belgenin elektronik kopyası.
+       •   Takvimde belirtilen tarihlerde, danışman öğretmen tarafından sisteme (KYS)
+           yüklenmelidir.
+       •   Bu belgeyi danışman öğretmen kendi bünyesinde depolamalıdır. Kargo ile
+           gönderim yapılmasına gerek yoktur.
+b) Belgelerin eksik/hatalı yüklenmesi, takımın katılım hakkının sonlandırılmasına veya
+   süreç içerisinde elenmesine neden olur.
+2.1.2. Başvuru Süreci Genel Kuralları
+a) Başvurunun yapılması, takımların tüm kuralları kabul ettiği anlamına gelir.
+b) Tüm belgeler ve talepler Müdürlük tarafından onaylandıktan sonra işleme alınacaktır.
+
+
+
+                                                                                      10
+c) Aynı kişi, Uluslararası Elektrikli Araç Yarışları’nda birden fazla takımda eşzamanlı
+   görev alamaz veya bulunamaz.
+d) Başvurular yalnızca https://www.t3kys.com (KYS) üzerinden çevrim içi bir şekilde ve
+   ilan edilen takvime uygun şekilde yapılır.
+e) Yarışma haftası alanda bulunacak tüm takımların, “Alan Evrakları” doldurması
+   gerekmektedir.
+   i. Her takım üyesi, yarış alanındaki kayıt işlemleri sırasında “Sorumluluk
+      Taahhütnamesi”ni ıslak imzalı olarak teslim edecektir.
+   ii. Taahhütname metni, yarış öncesinde takımlar ile paylaşılacaktır.
+f) Başvuru sürecinde, danışman haricindeki tüm takım üyelerinin öğrenci statüsünde
+   olması zorunludur.
+   i. Bu şartın sağlanmadığının tespiti halinde takım yarışmadan diskalifiye edilecektir.
+   ii. Yarışma haftası içerisinde mezun olan öğrenciler yarışmaya katılım sağlayabilirler.
+g) Başvuru sürecinde yanlış/eksik beyan tespitinde takım diskalifiye edilir.
+h) TEKNOFEST sergi alanı ve ödül törenine davet edilecek katılımcı sayısında kısıtlamaya
+   gidilebilmektedir. Bu durumda gerekli bilgilendirme takımlara resmi kanallar
+   üzerinden iletilecektir.
+i) Her takım için bir sürücü ve bir yedek sürücü belirlenmesi zorunludur. Takım
+   üyelerinin tamamı, (takım kaptanı dahil olmak üzere) sürücü veya yedek sürücü
+   pozisyonunda görev alabilir. Ancak danışman bu pozisyonda yer alamaz.
+j) Yarışma takviminde belirtilen son tarihten sonra üye değişiklikleri yalnızca mücbir
+   sebep durumlarında kabul edilecektir. Bu tarihten sonraki değişiklik taleplerinde, ilgili
+   üyenin konaklama ve ulaşım düzenlemeleri takımın sorumluluğunda olacak ve
+   organizasyon tarafından herhangi bir düzenleme yapılmayacaktır.
+2.1.2.1. İletişim ve Sorumluluk
+a) TÜBİTAK ve TEKNOFEST ile tüm resmî yazışmalar, KYS’de iletişim sorumlusu olarak
+   tanımlı kişi üzerinden yürütülür. İletişim sorumlusu aşağıdaki esaslara göre belirlenir:
+       •   Takım kaptanının 18 yaşında veya daha büyük olması durumunda, iletişim
+           sorumluluğu takım kaptanı tarafından yürütülür.
+       •   Takım kaptanının 18 yaşından küçük olması halinde, iletişim sorumluluğu
+           danışman tarafından üstlenilir.
+b) İletişim sorumlusunun yarışma için birden fazla kez başvuru yapması halinde, bu
+   durum tespit edildiği takdirde tüm başvuruları geçersiz sayılacak ve sistemden
+   kaldırılacaktır.
+
+
+
+
+                                                                                         11
+   i. Herhangi bir hatalı başvuru durumunda düzeltme yapılamıyorsa, konu hakkında
+      iletisim@teknofest.org adresine bilgi verilmesi gerekmektedir.
+c) Tüm bildirimler ve iletişim, iletişim sorumlusunun sistemde kayıtlı e‑posta adresi
+   üzerinden yapılır; bu adrese erişimin sürekliliğinden iletişim sorumlusu sorumludur.
+d) Süreç yönetimi ve takibi (başvuru, rapor yükleme ve form doldurma dahil olmak üzere)
+   iletişim sorumlusunun yetki alanındadır. Bu süreçlerde iletişim sorumlusundan
+   kaynaklanan gecikme veya aksaklıklardan TÜBİTAK ve TEKNOFEST sorumlu
+   tutulamaz.
+e) E-posta iletişimi, idari ve mali konularda yalnızca iletişim sorumlusu tarafından
+   gerçekleştirilecektir. Her e-posta gönderiminde aşağıdaki bilgilerin belirtilmesi
+   zorunludur:
+       • Takım ID Numarası
+       • Takım Adı
+       • Kişi Adı
+f) İletişim sorumlusu, tüm süreç boyunca belirlenmiş tek bir e-posta adresi üzerinden
+   iletişimi sürdürmesi gerekmektedir. Bu e-posta adresine erişilemediği durumlarda
+   tüm sorumluluk iletişim sorumlusuna ait olacaktır.
+g) Öğrencilerin başvuru süreci, hazırlık çalışmaları          ve   yarışma    alanındaki
+   faaliyetlerinden iletişim sorumlusu sorumludur.
+h) İletişim sorumlusu, 18 yaş altındaki tüm üyeler için veli/vasi tarafından imzalanmış
+   muvafakatname temin etmekle yükümlüdür.
+2.2. Takım Gelişim ve Teknolojik Olgunluk Değerlendirme Videosu
+2.2.1. Alt Sistem Kontrol Videosu
+Alt Sistem Kontrol Videosu, aracın temel teknik mimarisinin ve ana alt sistemlerinin
+doğrulanmasını amaçlayan zorunlu bir teknik dokümantasyondur.
+a) Video içeriği, Yarışma Resmi Kurallar Bölüm 2’de belirtilen teknik şartnamelere uygun
+   olarak hazırlanmalı ve teslim edilmelidir.
+b) Belirtilen kriterlere uygun video sunumunu gerçekleştirmeyen veya şartnamede
+   tanımlanan teknik gereklilikleri karşılamayan takımların yarışmaya katılım hakları
+   sona erecektir.
+2.3.   Teknik Tasarım Raporu
+Teknik tasarım raporu, aracın geliştirme sürecini, nihai teknik ve mekanik özelliklerini
+detaylı ve kapsamlı şekilde dokümante eden, fotoğraf ve teknik çizimlerle desteklenen bir
+dokümantasyondur.
+
+
+
+
+                                                                                      12
+a) Raporun değerlendirme sürecinde, belirtilen formata uygunluk ve talep edilen
+   bilgilerin eksiksiz sunulması temel gerekliliktir.
+b) Rapor içeriğinde aracın iç ve dış görünümlerini gösteren fotoğraflar veya teknik
+   çizimler bulunabilir.
+c) İletişim sorumlusu, raporun format gerekliliklerine uygun şekilde teslim edilmesini
+   sağlamakla yükümlüdür.
+d) Teknik Tasarım Raporu, Yarışma Resmi Kurallar Bölüm 6’da belirtilen standartlara
+   uygun olarak hazırlanmalıdır. Raporun yayımlanan formata tam uygunluğu esastır.
+   Belirlenen standartlar dışında hazırlanan raporlar değerlendirme sürecine dahil
+   edilmeyecek ve ilgili takımın yarışma katılımı sonlandırılacaktır.
+e) Yarışma Resmi Kurallar Bölüm 6, yazım                kuralları   ve   format   şablonu
+   www.teknofest.org adresinde yer almaktadır.
+f) Rapor yalnızca Türkçe veya İngilizce dillerinden birinde hazırlanmalıdır.
+   i. Seçilen dilin rapor genelinde tutarlı şekilde kullanılması gerekmektedir.
+   ii. Türkçe yazım dilini kullanan ekipler, alanlarındaki yaygın Türkçe kavramları tercih
+       etmelidir. Farklı Türkçe kullanımların mevcut olduğu durumlarda, ekip kendi
+       tercihini yapabilir. Bu durumda kavramın orijinal dildeki karşılığı, ilk kullanımda
+       parantez içinde belirtilmeli ve sonrasında yalnızca seçilen Türkçe karşılık
+       kullanılmalıdır.
+g) Raporun; kapak sayfası, içindekiler kısmı ve kaynakça dahil olmak üzere PDF
+   formatında ve maksimum 100 MB boyutunda hazırlanması gerekmektedir.
+   i. Rapor, belirlenen tarih aralığında başvuru sistemine hem Word hem de PDF
+      türünden eksiksiz olarak yüklenmelidir.
+   ii. Belirtilen kriterlere uygun olmayan başvurular değerlendirmeye alınmayacaktır.
+h) Raporun, Yarışma Resmi Kurallar Bölüm 6’da belirtilen kriterlere uygun olarak
+   hazırlanması gerekmektedir.
+i) Raporun toplam uzunluğu; kapak sayfası, içindekiler, kaynakça ve ekler dahil olmak
+   üzere, 200 sayfayı aşmamalıdır.
+j) Raporun temel gereklilikleri arasında kapak sayfası, içindekiler bölümü ve kaynakça
+   yer almalıdır.
+k) Rapor; belirtilen şekil şartlarına uygun olarak hazırlanır, değerlendirilir ve
+   puanlandırılır.
+l) Teknik tasarım raporunda, aracın elektrik sisteminin tüm güç devrelerini gösteren A4
+   formatında (21 x 29,7 cm) detaylı bir şema bulunmalıdır.
+
+
+
+
+                                                                                       13
+   i. Şema; akü, sigorta, devre kesiciler, güç ayar düğmeleri, motor kontrol devreleri
+      (sürücüler), motorlar, şarj ünitesi ve bağlantı kablolarını içermelidir.
+m) Tüm analiz dosyaları raporun ilgili bölümlerinde referans linkleri ile sunulmalıdır.
+n) Tasarım görselleri ilgili bölümün altında doğrudan konumlandırılmalı ve harici
+   bağlantılar kullanılmamalıdır.
+o) Teknik tasarım raporu değerlendirmesi, takımların yarışmaya katılım yeterliliğini
+   belirleyen en az puan kriterini sağlaması açısından önem taşımaktadır.
+p) Teknik tasarım raporu değerlendirmesinde, Uluslararası Hidromobil kategorisinde:
+   Tablo 3’te belirtilen teknik tasarım raporu değerlendirme kriterlerinde, Yakıt Hücresi,
+   Yakıt Hücresi Kontrol Sistemi, Hidrojen Hattı ve Metal Hidrür Silindirler başlıkları
+   altında yeterli seviyede bilgi ve belge paylaşmayan takımlar, diğer başlıklardan
+   aldıkları puanlara bakılmaksızın teknik tasarım raporu değerlendirme aşamasından
+   başarısız sayılır ve elenir.
+q) Güvenlik gereksinimlerinin tamamı karşılanmayan hiçbir araç, test sürüşleri dahil
+   olmak üzere piste giriş yapamaz.
+r) Etik ihlallerin (intihal, kopyalama, AI/GPT kullanımı vb.) tespit edilmesi halinde, ilgili
+   rapor değerlendirme dışı bırakılacak ve takım diskalifiye edilecektir. Bu kural,
+   kurumsal bağlantı (üniversite, lise, kulüp, topluluk vb.) ve yarışma kategorisi fark
+   etmeksizin uygulanacaktır.
+s) Raporlar, önceden tanımlanmış bilimsel ve teknik kriterlere göre sistematik bir şekilde
+   değerlendirilmektedir. Her bir değerlendirme başlığından alınan puanlar toplanarak
+   takımın nihai puanı hesaplanır. TÜBİTAK tarafından belirlenen en düşük puan
+   barajının altında kalan takımlar yarışma dışı bırakılır.
+t) Rapor değerlendirmeleri sonucunda, belirlenen alt sınırın en fazla %10 altı puana
+   sahip takımlar itiraz etme hakkına sahiptir.
+u) Elenen takımlar, değerlendirme sonuçlarının ilan edildiği tarihten itibaren 48 saat
+   içerisinde başvuru sistemi üzerinden itiraz başvurusunda bulunabilir.
+   i. İtirazlar DDK tarafından incelenir ve sonuçlar takımlara e-posta ve KYS yoluyla
+      iletilir.
+   ii. İtiraz sonuçları kesin olmakla birlikte Uluslararası Elektrikli Araç Yarışları için
+       belirlenen alt sınırın en fazla %10 altı puana sahip takımlar Yüksek İtiraz başvurusu
+       yapabilmektedir.
+
+
+
+
+                                                                                          14
+2.4. Rapor Başlık Puanları
+a) Teknik tasarım raporu değerlendirmesi, aşağıda belirtilen puan dağılımı kriterleri
+   doğrultusunda gerçekleştirilecektir.
+
+                       Tablo 3. Teknik Tasarım Raporu Değerlendirme Kriteri
+
+                 Teknik Tasarım Raporu Kriterleri                                           Puan
+
+                            Rapor Başlığı                                   Elektromobil             Hidromobil
+
+ 1                          Araç Özellik Tablosu                                  100                    100
+
+ 2                                  Motor                                         300                    300
+
+ 3                            Motor Sürücüsü                                      400                    400
+
+ 4                    Batarya Yönetim Sistemi (BYS)                               200                    200
+
+ 5                           Batarya Paketleme                                    100                    100
+
+ 6                           Yerleşik Şarj Birimi                                 200                    200
+
+ 7                       Araç Kontrol Sistemi (AKS)                               300                    300
+
+ 8                        İzolasyon İzleme Cihazı                                 150                    150
+
+ 9                           Direksiyon Sistemi                                   200                    200
+
+ 10                          Kapı Mekanizması                                     150                    150
+
+ 11                             Fren Sistemi                                      250                    250
+
+ 12                           Mekanik Detaylar                                    150                    150
+
+ 13                             Yolcu Koltuğu                                     150                    150
+
+ 14                     Enerji Yönetim Sistemi (EYS)                              -----                  300
+
+ 15                   Yakıt Hücresi ve Kontrol Sistemi                            -----                  650
+
+ 17              Hidrojen Hattı ve Metal Hidrür Silindirler                      ------                   50
+
+ 18                         Araç Elektrik Şeması                                  50                      50
+
+ 19                             Rapor Düzeni                                      200                    200
+
+ 20                             Takım Bilgisi                                     100                    100
+
+                               TOPLAM                                            3000                   4000
+
+
+      •   Yarışma Resmi Kurallar Bölüm 1, 2 ve 3’te belirtilen gerekliliklerin karşılanması koşuluyla Teknik Tasarım
+          Raporu’nda belirtilen hususlar dikkate alınarak açıklanmalıdır.
+      •   Yarışma Resmi Kurallar Bölüm 6’da belirtilen kurallara uymayan takım raporlarından puan kırılacaktır.
+      •   Mekanik Detaylar başlığı değerlendirmesinde, takımların Yarışma Kuralları BÖLÜM 3 – Teknik Tasarım
+          Kuralları Kitapçığının “10.1. Araç Ölçüleri”, “10.2. Araç Gövdesi ve Şasi” ve “10.3. Roll Bar ve Roll Cage”
+          başlıkları altında belirttikleri hususlar dikkate alınacaktır.
+
+
+
+
+                                                                                                                  15
+2.5. Teknik Onay Videoları
+2.5.1. Teknik Onay Videosu
+Teknik Onay Videosu, aracın yarışma alanına ve yarışma pistine uygunluğunu gösteren
+final değerlendirme aşamasıdır.
+a) Video içeriği, Yarışma Resmi Kurallar Bölüm 2’de belirtilen teknik şartnamelere uygun
+   olarak hazırlanmalı ve teslim edilmelidir.
+b) Belirtilen kriterlere uygun video sunumunu gerçekleştirmeyen veya şartnamede
+   tanımlanan teknik gereklilikleri karşılamayan takımların yarışmaya katılım hakları
+   sona erecektir.
+2.5.2. Dinamik Sürüş Testi Videosu
+Dinamik Sürüş Testi Videosu, araç performansının ve manevra kabiliyetinin objektif
+değerlendirmesini sağlayan zorunlu bir dokümantasyondur.
+a) Video içeriği, Yarışma Resmi Kurallar Bölüm 2’de belirtilen teknik şartnamelere uygun
+   olarak hazırlanmalı ve teslim edilmelidir.
+b) Belirtilen kriterlere uygun video sunumunu gerçekleştirmeyen veya şartnamede
+   tanımlanan teknik gereklilikleri karşılamayan takımların yarışmaya katılım hakları
+   sona erecektir.
+2.5.3. Fren Testi Videosu
+Fren Testi Videosu, aracın frenleme performansının objektif değerlendirmesini sağlayan
+zorunlu bir dokümantasyondur.
+a) Video içeriği, Yarışma Resmi Kurallar Bölüm 2’de belirtilen teknik şartnamelere uygun
+   olarak hazırlanmalı ve teslim edilmelidir.
+b) Belirtilen kriterlere uygun video sunumunu gerçekleştirmeyen veya şartnamede
+   tanımlanan teknik gereklilikleri karşılamayan takımların yarışmaya katılım hakları
+   sona erecektir.
+3. İDARİ ve MALİ KURALLAR
+3.1. Destekler
+3.1.1. Finansal Destek
+a) TÜBİTAK, belirlenen kriterleri karşılayan takımlara araç üretimi, geliştirme ve gerekli
+   ekipman temini için maddi destek sağlamaktadır.
+b) Finansal desteğin üst limit tutarı 100.000 TL’dir.
+c) TÜBİTAK tarafından belirlenen kriterleri karşılamayan takımlara finansal destek
+   sağlanmayacaktır.
+d) Harcamaların gerçekleştirilmesi iletişim sorumlusunun yetki ve sorumluluğundadır.
+
+
+
+                                                                                       16
+e) İletişim sorumlusunun finansal desteği alabilmesi için vergi borcu 5.000 TL’yi
+   aşmamalıdır.
+f) Takımlar, yarışma kapsamında teknik rapor çalışmaları karşılığında elde edecekleri
+   puanlara istinaden belirlenen miktarda finansal destek ödemesine hak kazanırlar.
+g) Finansal desteğin üst limiti 100.000 TL olarak belirlenmiştir. Teknik Tasarım Raporu
+   sonuçlarına göre yapılan sıralamada, en yüksek puanı alan takıma bu desteğin
+   tamamı verilecektir. Belirlenen alt sınır puanını alan takıma ise destek tutarının
+   yalnızca %25’i aktarılacaktır. Diğer takımlara sağlanacak destek miktarı, sıralamadaki
+   yerleri ve aldıkları rapor puanlarıyla orantılı olarak belirlenecek ve TÜBİTAK tarafından
+   takımlarla paylaşılacaktır.
+h) Finansal destek, taahhütnamede belirtilen koşullar çerçevesinde aşağıdaki harcama
+   kalemlerini kapsar:
+   i. Araç üretimi ve geliştirme süreçlerinde kullanılacak “mal ve malzeme tedariki”
+   ii. Araç geliştirme ve üretim süreçlerine yönelik “hizmet alımları”
+         ▪   Aracın işlevlerini yerine getirebilmesi için gereken yazılımlar
+         ▪   Araç parçalarının bakımı, onarımı veya tamiri
+         ▪   Araçlarını yapabilmek/geliştirebilmek için alınan diğer hizmetler
+         ▪   Parça üretimi, tedariki, kaynak, montaj, boyama, kaplama, vb faaliyetler
+i) Taahhütname formatına www.teknofest.org resmî web sitesinden ulaşabilirsiniz.
+j) Hidromobil kategorisinde başvuru yapan takımlara, TENMAK (Türkiye Enerji, Nükleer
+   ve Maden Araştırma Kurumu) tarafından bir adet yakıt hücresi sistemi ve bir adet
+   metal hidrür hidrojen tankı temin edilmektedir. Destek kapsamında:
+   i. Destek verilen takımların yarışa katılması zorunludur.
+   ii. Yakıt hücresi sistemi ve metal hidrür hidrojen tankı, TENMAK’ın belirleyeceği bir
+       yöntemle takımların adreslerine teslim edilir veya TENMAK Temiz Enerji Araştırma
+       Enstitüsü Hidrojen Teknolojileri Laboratuvarı’ndan takımlar tarafından teslim
+       alınır.
+   iii. TENMAK’tan fuel cell sistemi tedarik eden takımlar, tedarik edilen sistem ile
+        birlikte sağlanan orijinal kontrolcü birimi kullanmak zorundadır.
+   iv. Metal hidrür hidrojen tankları, takımlara TENMAK tarafından hidrojen ile
+       doldurulmuş şekilde teslim edilir. Talep edilmesi durumunda, TENMAK tarafından
+       tekrar dolum için destek sağlanır.
+   v. Yakıt hücresi sistemi ve metal hidrür hidrojen tankı, ürünlerin kullanım
+      kılavuzlarına ve TENMAK tarafından belirtilen yönergelere uygun şekilde kullanılıp
+      ve muhafaza edilecektir.
+
+
+
+                                                                                         17
+   vi. Ekipmanların kullanımı sırasında alınması gereken güvenlik tedbirlerinden takım
+       kaptanı sorumludur, TENMAK ise sorumlu değildir.
+   vii. Takımlar, yarış sonrasında aldıkları ekipmanları eksiksiz ve çalışır durumda
+        TENMAK’a teslim etmekle yükümlüdürler.
+3.1.2. Destek Kullanımı
+a) Destek kullanımı, taahhütname şartları doğrultusunda gerçekleştirilecektir.
+b) Yarışma alanına ulaşım için yapılan harcamalar, sağlanan hazırlık desteği
+   kapsamında karşılanabilir. Bunun haricinde ulaşım desteği sağlanmayacaktır.
+c) Sağlanan destek tutarları kapsamında gerçekleştirilen tüm harcamalar
+   belgelendirilmeli ve ilgili mevzuata uygun şekilde faturalandırılmalıdır. TÜBİTAK,
+   yarışma takviminde belirtilen tarihlerde veya gerekli gördüğü hallerde söz konusu
+   harcamalara ait fatura ve belgelerin asıllarını veya onaylı suretlerini talep etme hakkını
+   saklı tutar. Belgelerin ibraz edilmemesi veya eksik ibraz edilmesi durumunda, ilgili
+   destek tutarına ilişkin yaptırım uygulanabilir.
+d) Finansal desteğin ödemesi için aşağıdaki adımlar takip edilmelidir:
+   i. İletişim sorumlusu tarafından ıslak imzalı “Taahhütname ve IBAN Bilgisi” belgesi,
+      yarış takviminde belirtilen tarihlerde https://www.t3kys.com sistemine
+      yüklenmelidir.
+   ii. Islak imzalı taahhütname belgesinin orijinali, yarışma takviminde belirtilen tarih
+       aralığında aşağıdaki adrese gönderilmelidir:
+       TÜBİTAK RUTE Barış Mah. Dr. Zeki Acar Cad. No:1 P.K. 5, 41470
+       Gebze/KOCAELİ
+   Not: Eksik, hatalı veya imzaları tamamlanmamış belge sunan takımlara destek
+   ödemesi yapılmayacaktır.
+   Not2: Yurt dışından katılan takımların, ıslak imzalı taahhütnameyi yarışma alanına
+   geldiklerinde ibraz etmeleri gerekmektedir. İlgili belge teslim edildikten sonra, takıma
+   destek aktarımı gerçekleştirilecektir.
+e) Aşağıdaki durumların tespiti halinde, TÜBİTAK; finansal destek tutarlarının tamamının
+   iadesini talep edebilir.
+   i. Takımın yarıştan çekildiğini bildirmesi.
+   ii. Takımın herhangi bir gerekçe göstermeden               yarışma haftasına katılım
+       sağlamaması.
+3.2. Ödüller
+a) Tabloda belirtilen ödül tutarları, yalnızca takım bazında dağıtılacak olup, bireysel
+   ödüllendirme yapılmayacaktır.
+
+
+
+                                                                                          18
+b) Ödül tutarı, danışman hariç olmak üzere tüm takım üyeleri arasında eşit olarak
+   paylaştırılacak ve üyelerin bildireceği banka hesaplarına aktarılacaktır.
+c) Eksik, hatalı veya T.C. kimlik numarası ile IBAN bilgisi uyuşmayan hesaplara ödül
+   aktarımı yapılamaz.
+d) Ödül aktarımı için bildirilen IBAN bilgisi, ticari veya dijital hesaplara (Tosla, Paycell,
+   İninal vb.) ait olmamalıdır. IBAN, bireysel bir vadesiz TL mevduat hesabına ait
+   olmalıdır.
+e) Ödül alabilmek için, Elektromobil kategorisinde yarışan takımların yarış parkurunu
+   tamamlaması gerekmektedir. Bu koşulun sağlanmaması halinde, takım hiçbir ödül
+   için başvuruda bulunamaz.
+    i. Hidromobil kategorisi için de bu hükümler uygulanır; ancak “3.2.2.” ve “3.2.3.”
+       başlıklarında belirtilen istisnai durumlar bu kapsamın dışındadır.
+f) "Performans Ödülleri" kategorisinde başarı gösteren takımların danışmanlarına ödül
+   verilmektedir. İlgili ödül detayları aşağıdaki tablolarda belirtilmiştir.
+                                      Tablo 4. Ödül Tablosu
+
+       ÖDÜL KATEGORİSİ                                SIRA                      ÖDÜL TUTARI
+
+                                                    Birincilik                     250.000 ₺
+
+       Performans Ödülleri                          İkincilik                      200.000 ₺
+
+                                                   Üçüncülük                       175.000 ₺
+
+       Görsel Tasarım Ödülü                             –                           60.000 ₺
+
+         Kurul Özel Ödülü                               –                           60.000 ₺
+
+                                                    Birincilik                      20.000 ₺
+
+         Danışman Ödülü                             İkincilik                       15.000 ₺
+
+                                                   Üçüncülük                        12.000 ₺
+
+
+Not: Danışman ödülleri, sadece final performans ödüllerinde derece elde eden takımların danışmanlarına
+verilir.
+
+3.2.1. Performans Ödülleri
+a) Performans ödülleri; “Final Yarışı” başlığı altında belirtilen kurallar çerçevesinde
+   gerçekleştirilen final yarışları sonucunda, yarış parkurunu en kısa sürede tamamlayan
+
+
+
+
+                                                                                                   19
+   takımlara verilen ödüllerdir. Yarış parkurunu tamamlayan takımlar performans ödülü
+   almaya hak kazanır.
+b) Uluslararası Elektromobil kategorisinde performans ödülünün alınabilmesi için yarış
+   parkurunu bitirmesi gerekmektedir. (Ayrıntılar için bkz. 4.1.3. Final Yarışı).
+c) Uluslararası Hidromobil kategorisinde performans ödülünün alınabilmesi için yarış
+   parkurunu bitirmesi ve hidrojen tüketimi toplam enerji tüketiminin en az %30’u olması
+   gerekmektedir. (Ayrıntılar için bkz. 4.1.3. Final Yarışı).
+d) TÜBİTAK, yarışma koşulları ve pist özelliklerinde meydana gelebilecek değişikliklere
+   bağlı olarak değerlendirme kriterlerinde düzenleme yapma hakkını saklı tutar.
+   i. TÜBİTAK’ın bu madde çerçevesinde sahip olduğu düzenleme yetkisi, aynı başlık
+      altında yer alan tüm alt maddeleri kapsar.
+3.2.2. Görsel Tasarım Ödülü
+a) Görsel tasarım ödülü, araç iç ve dış görünümü (kabuk, konsol, kokpit vb.), endüstriyel
+   üretim açısından özgün ve estetik bulunan ve/veya günlük hayatta kullanıma elverişli
+   değerlendirilen takıma verilen ödüldür.
+b) Yarışma Resmi Kurallar Bölüm 4’te belirtilen hususlar dikkate alınarak, Görsel
+   Tasarım Ödülü Başvuru Raporu’nun hazırlanması gerekmektedir.
+c) Ödül değerlendirmesinde, takımların sunduğu rapor ve yarış haftasında yapılan
+   incelemeler göz önünde bulundurulur.
+d) Görsel Tasarım ödülüne başvuruda bulunacak takımlar, Teknik Onay Videosu’na ek
+   olarak Görsel Tasarım Ödül Başvuru dosyası göndermeleri gerekmektedir. Bu başvuru
+   dosyası içinde aracın farklı açılardan çekilmiş çözünürlüğü yüksek fotoğrafları
+   olmalıdır. Takım başvuru gerekçesini ayrıntılı bir şekilde bu raporda ifade etmelidir.
+e) TÜBİTAK tarafından uygun görülmesi halinde, birden fazla takıma Görsel Tasarım
+   Ödülü verilebilir. Bu durumda, tabloda belirtilen ödül tutarı her bir takıma aktarılır.
+f) Elektromobil kategorisinde yarışan takımların, ilgili ödüle aday olabilmeleri için teknik
+   kontrol sürecini başarıyla tamamlamış olmaları, gerekli teknik kontrol etiketlerini
+   almaları ve Final Yarışına fiilen katılmaları zorunludur. Bu şartları sağlamayan
+   takımlar ödül değerlendirmesine alınmaz.
+g) Hidromobil kategorisinde yarışan takımlar için ödüle adaylık şartı; Final Yarışı
+   haftasında yarışma alanında hazır bulunmaları ve kendilerine tanımlanan tüm teknik
+   kontrol haklarını kullanarak teknik kontroller sürecine girmeleridir. Teknik kontrollerin
+   başarılı veya başarısız tamamlanması ödül adaylığı açısından belirleyici olmayıp,
+   teknik kontrol sürecine katılım sağlanması yeterlidir.
+h) Kriterlerin sağlanmaması durumunda ödül verilmez.
+
+
+
+
+                                                                                         20
+3.2.3. Kurul Özel Ödülü
+a) Kurul özel ödülü, yarışmalarda performans ve tasarım kriterlerinin ötesinde yenilikçi
+   yaklaşımlar sergileyen, etkinliğin vizyonuna katkıda bulunan takımlara verilen prestijli
+   bir değerlendirme ödülüdür.
+b) TÜBİTAK yetkilileri tarafından yarış haftası süresince yapılan değerlendirmeler, ödül
+   kararlarının temelini oluşturmaktadır.
+c) TÜBİTAK tarafından uygun görülmesi halinde, birden fazla takıma Kurul Özel Ödülü
+   verilebilir. Bu durumda, tabloda belirtilen ödül tutarı her bir takıma aktarılır.
+d) Elektromobil kategorisinde yarışan takımların, ilgili ödüle aday olabilmeleri için teknik
+   kontrol sürecini başarıyla tamamlamış olmaları, gerekli teknik kontrol etiketlerini
+   almaları ve Final Yarışına fiilen katılmaları zorunludur. Bu şartları sağlamayan
+   takımlar ödül değerlendirmesine alınmaz.
+e) Hidromobil kategorisinde yarışan takımlar için ödüle adaylık şartı; Final Yarışı
+   haftasında yarışma alanında hazır bulunmaları ve kendilerine tanımlanan tüm teknik
+   kontrol haklarını kullanarak teknik kontroller sürecine girmeleridir. Teknik kontrollerin
+   başarılı veya başarısız tamamlanması ödül adaylığı açısından belirleyici olmayıp,
+   teknik kontrol sürecine katılım sağlanması yeterlidir.
+f) Kriterlerin sağlanmaması durumunda ödül verilmez.
+3.2.4. Ödül Aktarımı
+a) Yarış alanında ödül alan tüm takımların danışmanı ve takım kaptanı dâhil, tüm
+   üyelerinin güncel IBAN bilgileri, on işgünü içerisinde eculuslararasi@tubitak.gov.tr
+   adresine bildirilmelidir.
+b) Ödüller, belirtilen IBAN numaralarına eşit oranda aktarılacaktır. Eksik, yanlış veya
+   başkasına ait hesaplara ödül tutarı aktarılmayacaktır.
+c) Ödül aktarımları TEKNOFEST sonrası gerçekleştirilir.
+d) Yarış haftasında, başvuru sisteminde güncel kayıtlı üyelerin hesabına aktarılır. Ancak
+   süreç içinde sistem hatası veya diğer hatalar nedeniyle takımdan çıkarılamayan
+   üyeler varsa, bu üyelerden www.teknofest.org sayfasında yayımlanan feragat formu
+   istenir. Feragat formu gönderilmeden ilgili takıma ödül aktarımı yapılamaz.
+e) 18 yaşını doldurmamış üyelerin IBAN numarasının olmaması durumunda,
+   www.teknofest.org sayfasında yayımlanan veli/vasi hesabına aktarım için bulunan
+   dilekçenin doldurulması ve gönderilmesi gerekmektedir.
+  i.   İlgili durumu açıklar dilekçe (veli/vasi dilekçesi), ek olarak kimlik fotokopileri ve
+       vukuatlı nüfus kayıt örneği ile birlikte tüm belgeler; eculuslararasi@tubitak.gov.tr
+       adresine gönderilir.
+
+
+
+
+                                                                                         21
+3.3. Diğer Hükümler
+a) Yarış süresince tüm ilgililerin www.teknofest.org sayfasındaki duyuruları ve
+   https://www.t3kys.com sistemine kayıtlı e-postalarını takip etmeleri gerekir.
+b) TÜBİTAK tarafından gerekli görülmesi durumunda bu Yarışma Resmi Kurallar
+   kitapçığında değişiklik yapılabilir.
+c) Yarışta, en son ilan edilen güncel Yarışma Resmi Kurallar Kitapçıkları geçerlidir.
+d) Teknik kurallarda anlaşmazlık olması durumunda TÜBİTAK’ın kararı geçerlidir. Hüküm
+   bulunmayan durumlarda ise TÜBİTAK kararı uygulanır.
+4. YARIŞMA ve SONUÇ SÜRECİ
+4.1. Yarışma ve Etkinlik
+4.1.1. Pist Bilgileri: TÜBİTAK Gebze Yerleşkesi
+a) Uluslararası    Elektrikli   Araç     Yarışları,   TÜBİTAK        Gebze   Yerleşkesinde
+   gerçekleştirilecektir.
+b) Yarış pisti, yerleşke içerisinde konumlandırılmış olup toplam 9 virajdan oluşmaktadır.
+   Bu virajların 3’ü sağ, 6’sı sol yönlüdür.
+c) Yarış pisti üzerinde, sürüş kabiliyetini ve araç dayanımını değerlendirmeye yönelik
+   kasis (hız kontrol edici tümsek), zemin farklılıkları veya benzeri fiziksel engeller
+   bulunabilir. Bu unsurların sayısı, konumu ve teknik özellikleri yarışma organizasyonu
+   tarafından belirlenir ve gerekli görülmesi halinde değiştirilebilir.
+
+
+
+
+                          Şekil 2. Yarış Pistinde Kullanılan Kasis
+
+d) Pistin teknik özellikleri (uzunluk, eğim ve diğer detaylar) Şekil 3 ve Şekil 4’de detaylı
+   olarak sunulmuştur. Yarış rotası, saat yönünün tersine olacak şekilde belirlenmiştir.
+
+
+
+
+                                                                                         22
+                           Şekil 3. Yarış Pisti Uydu Görüntüsü
+
+
+
+
+                             Şekil 4. Yarış Pisti Eğim Bilgisi
+
+
+e) Pistin uydu görüntüsü Şekil 3’te yer almaktadır. GPS koordinat bilgileri, talep eden
+   takımların kullanımına sunulacaktır.
+f) Teknik kontrol sürecini tamamlayarak gerekli etiketi almış olan takımlar final yarışına
+   katılmaya hak kazanacaktır.
+g) Final yarışmasına katılım, Uluslararası Elektromobil ve Hidromobil kategorilerinde,
+   aşağıdaki kriteri karşılayan takımlarla sınırlıdır:
+   i. Teknik kontrolleri başarıyla tamamlayıp gerekli etiketi almış olmak.
+h) Elektrikli Araç Yarışları kapsamında, araçların kent içi kullanım koşullarını simüle
+   etmek amacıyla, yarışmacılardan aşağıdaki performans kriterlerini karşılamaları
+   beklenmektedir.
+4.1.2. Görev Tanımı
+a) Yarış, araçların belirlenen süre içinde kalacak şekilde yarış pistini en kısa sürede
+   tamamlamasını gerektirir.
+
+
+
+
+                                                                                       23
+b) Araçlar, yolcu koltuğunda 75 kg ağırlık taşıma kapasitesine sahip olmalıdır. Bu, yük
+   taşıma yeteneğini test etmek için yapılacaktır. Yarışma haftasında belirtilecek olan
+   konumda, araca TÜBİTAK tarafından yolcu olarak görevlendirilmiş kişi yolcu
+   koltuğuna binecek ve sonraki tur aynı konumda inecektir.
+c) Eğer koltuk ekip tarafından yerli olarak tasarlanacak ise uygun ergonomide ve
+   dayanıklılıkta olması beklenmektedir. Yolcu olarak binecek TÜBİTAK görevlisinin
+   giyeceği güvenlik ekipmanları, TÜBİTAK tarafından temin edilecektir.
+d) Kurallara uymayan takımlara saniye cinsinden veya turun geçersiz sayılması gibi
+   cezalar verilebilecek, yarışma haklarından eksiltme yapılabilecek veya yarışmadan
+   men edilebilecektir.
+e) TÜBİTAK, kuralların yorumlanması ve uygulanması konusunda nihai karar alma
+   yetkisine sahiptir. Herhangi bir anlaşmazlık durumunda TÜBİTAK’ın aldığı kararlar
+   kesindir ve değiştirilemez.
+4.1.3. Final Yarışı
+a) Her takım, yarış parkurunda 3 turu tamamlamak zorundadır. Eksik tur atan takımlar
+   yarış klasmanına dahil edilmez. Tur sayısının takibi tamamen takımın
+   sorumluluğundadır. Takım, üçüncü turun tamamlanmasının ardından aracı güvenli
+   şekilde yarış dışına alması gerekmektedir.
+b) Takımlara yarışı tamamlayabilmek için TÜBİTAK tarafından belirlenecek sayıda hak
+   verilecektir. Takımın en başarılı yarışı geçerli sonuç olarak kaydedilir.
+c) Antrenman sürüşü sırasında pistte maksimum hız limiti 50 km/saat olarak
+   belirlenmiştir. Tüm takımlar, sürücü bölmesinde hız göstergesiyle doğru hız bilgisini
+   sağlaması gerekmektedir.
+d) Takımlar aynı anda değil, belirlenen zaman aralıklarıyla piste çıkabilir. Değerlendirme
+   amacıyla süre ölçümü TÜBİTAK tarafından yapılacaktır. Güvenlik ve organizasyon
+   düzeni kapsamında pistte aynı anda bulunabilecek araç sayısı, yarış organizasyonu
+   tarafından belirlenir.
+e) Yarış sonu takımların sıralaması, takımların pisti tamamladığı süreden varsa ceza
+   süreleri çıkarılarak ve varsa ek süreleri eklenerek hesaplanır.
+f) Yarışın gerçekleştirileceği pistin durumuna göre ceza parametre değerleri değişebilir.
+g) Yarışmanın kategorileri (Elektromobil & Hidromobil) arasında değerlendirmeler farklı
+   tutulacaktır.
+h) Final yarışına katılacak takımların toplam motor gücü (maksimum) en fazla 5 kW
+   olmalı ve bu değeri geçmemelidir.
+i) Yarış sırasında takımların pit-stop yapmalarına izin verilmeyecektir.
+
+
+
+
+                                                                                       24
+j) Yarış sonunda takımların sıralaması, takımların 3 turu tamamlama süreleri üzerinden
+   oluşturulur.
+4.2. Yarış Haftası
+İlgili başlıkla alakalı detayları anlatacak ayrı bir kılavuzun zaman içerisinde yayınlanması
+planlanmaktadır.
+
+
+
+
+                                                                                         25
+       5. GENEL KURALLAR
+       Yarışma kapsamında geçerli olan Genel Kurallar kitapçığına ulaşmak için tıklayınız.
+       6. ETİK KURALLAR
+       Yarışma kapsamında geçerli olan Etik Kurallar kitapçığına ulaşmak için tıklayınız.
+       7. YARIŞ TAKVİMİ
+       a) Bu yıl düzenlenecek yarışma ile ilgili faaliyetlerin tarih süreçleri Tablo 5’te verilmiştir.
+       b) TÜBİTAK, faaliyet takviminde değişiklik yapma hakkını saklı tutar.
+
+
+                                          Tablo 5. Yarış Takvimi
+
+                                 FAALİYET                                                   TARİH
+
+
+Başvuru Son Tarihi                                                                   23.03.2026 – 23:59
+
+
+Takım Gelişim ve Teknolojik Olgunluk Değerlendirme Videosu Gönderimi                 03.05.2026 –17:00
+
+
+Teknik Tasarım Raporunun Teslim Edilmesi                                             12.05.2026 –17:00
+
+Takım Gelişim ve Teknolojik Olgunluk Değerlendirme Videosu Sonucu
+                                                                                         05.06.2026
+İlanı
+
+Teknik Tasarım Rapor Sonuçlarının İlanı                                                  05.06.2026
+
+
+Muvafakatname ve Taahhütname Yüklenmesi ve Gönderimi                              08.06.2026 – 12.06.2026
+
+
+Takımın Geri Çekildiğini Bildirmesi ve Üye Değişiklikleri için Son Gün                   12.06.2026
+
+
+Finansal Destek Aktarımı                                                                Haziran 2026
+
+
+Teknik Onay Videolarının Son Gönderim Tarihi                                         07.08.2026 –17:00
+
+
+Teknik Onay Videolarının Sonuç İlanı                                                     14.08.2026
+
+
+Yarış Haftası                                                                       Ağustos – Eylül 2026
+
+
+TEKNOFEST 2026 Şanlıurfa                                                          30.09.2026 – 04.10.2026
+
+
+
+
+                                                                                                    26
+8. SORUMLULUK BEYANI
+a) TÜBİTAK, T3 Vakfı ve TEKNOFEST, yarışmacıların teslim etmiş olduğu herhangi bir
+   üründen veya yarışmacıdan kaynaklanan herhangi bir yaralanma veya hasardan hiçbir
+   şekilde sorumlu değildir.
+b) Yarışmacıların 3. kişilere verdiği zararlardan TÜBİTAK, T3 Vakfı ve organizasyon
+   yetkilileri sorumlu değildir. TÜBİTAK, T3 Vakfı ve TEKNOFEST, takımların kendi
+   sistemlerini Türkiye Cumhuriyeti yasaları çerçevesinde hazırlamalarını ve
+   uygulamalarını sağlamaktan sorumlu değildir.
+Türkiye Teknoloji Takımı Vakfı işbu şartnamede her türlü değişiklik yapma hakkını
+saklı tutar.
+9. İLETİŞİM
+a) Yarışmaya başvuru ve rapor yükleme işlemleri Kurumsal Yönetim Sistemi (KYS)
+   üzerinden gerçekleştirilmektedir:
+       •   https://www.t3kys.com
+b) Yarışmaya ilişkin güncel duyurular ve bilgilendirmeler aşağıdaki kanallar üzerinden
+   yapılmaktadır:
+       •   Resmi web sitesi : www.teknofest.org
+       •   E-posta : iletisim@teknofest.org
+c) Yarışmaya ilişkin soru, görüş ve teknik destek talepleri için aşağıdaki çevrim içi
+   platform kullanılmaktadır:
+       •   Uluslararası Elektrikli Araç Yarışları Google Groups
+
+
+
+
+                                                                                   27
+28
+

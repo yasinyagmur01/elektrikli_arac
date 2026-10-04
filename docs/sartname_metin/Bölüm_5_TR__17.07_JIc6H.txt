@@ -1,0 +1,883 @@
+     ULUSLARARASI
+ELEKTRİKLİ ARAÇ YARIŞLARI
+
+
+            BÖLÜM 5
+  Teknik Kontrol ve Final Etkinlik
+            Kuralları
+
+
+
+                2026
+
+
+
+
+               2024
+
+                 I
+                              VERSİYONLAR
+
+Versiyon     Tarih      Açıklama                    Değişiklikler
+                                                 TEKNOFEST 2026
+Y22.V1.0   17.07.2026   İlk Yayın
+                                         Uluslararası Elektrikli Araç Yarışları
+
+
+
+
+                                    II
+İÇİNDEKİLER
+KISALTMALAR ...................................................................................................... V
+TANIMLAR .......................................................................................................... VI
+1. GENEL PRENSİPLER ......................................................................................... 1
+  1.1. Teknik Kontrol ve Final Etkinliğinin Uygulaması ............................................................................1
+  1.2. Sorumluluk ...............................................................................................................................2
+  1.3. Yorum .......................................................................................................................................2
+  1.4. Organizasyon ............................................................................................................................2
+
+2. KATILABİLİR ARAÇLAR ...................................................................................... 3
+  2.1. Geçerli Olan Genel Kurallar ........................................................................................................3
+  2.2. Katılabilir Sürücüler ...................................................................................................................4
+
+3. ETKİNLİK PUANLAMASI..................................................................................... 4
+  3.1. Elektromobil Final Etkinliği .........................................................................................................4
+  3.2. Hidromobil Final Etkinliği ...........................................................................................................4
+
+4. ETKİNLİKTE EŞİTLİK HALİ .................................................................................. 4
+  4.1. Elektromobil Kategorisi ..............................................................................................................5
+  4.2. Hidromobil Kategorisi ................................................................................................................5
+
+5. ZAMAN ÇİZELGESİ İLE İLGİLİ PROSEDÜR ........................................................... 5
+6. YARIŞMA SÜRESİ ............................................................................................. 5
+7. YARIŞMA NUMARALARI VE REKLAMLAR ............................................................ 5
+  7.1. Genel ........................................................................................................................................5
+  7.2. Reklam Sınırlamaları ..................................................................................................................6
+
+8. DAVRANIŞ ....................................................................................................... 6
+  8.1. Genel Kurallar ...........................................................................................................................6
+
+9. İDARİ KONTOL ................................................................................................. 6
+10. TEKNİK KONTROL ........................................................................................... 7
+11. YARIŞMA SIRASINDA TEKNİK KONTROL ........................................................... 7
+  11.1. Ek Kontroller ............................................................................................................................7
+  11.2. Ekiplerin Sorumluluğu ..............................................................................................................7
+
+12. ETKİNLİK SONRASI TEKNİK KONTROL .............................................................. 8
+  12.1. Kapalı Park ..............................................................................................................................8
+  12.2. Araçların Seçilmesi ..................................................................................................................8
+
+13. KONTROLLER VE GENEL GEREKSİNİMLER ....................................................... 8
+  13.1. BAYRAKLAR VE TABELALAR ......................................................................................................8
+    13.1.1. Genel ................................................................................................................................................. 8
+    13.1.2. Etkinlik Direktörünün Talimatıyla Gösterilen Bayraklar / Tabelalar ............................................. 8
+    13.1.3. Gözetmenler Tarafından Gösterilen Bayraklar .............................................................................. 9
+  13.2. Bilgilendirme Toplantısı .......................................................................................................... 10
+
+
+
+
+                                                                               III
+    13.2.1. Görevliler ile Bilgilendirme Toplantısı ........................................................................................... 10
+    13.2.2. Yarışmacılar ile Bilgilendirme Toplantısı ...................................................................................... 10
+  13.3. Servis Alanı ve Tamirat ........................................................................................................... 10
+  13.4. İdari ve Teknik Kontrol ............................................................................................................ 11
+  13.5. Start ...................................................................................................................................... 11
+  13.6. Finiş, Finiş Kapalı Parkı ve Teknik Kontrol ................................................................................. 12
+
+14. İTİRAZ .......................................................................................................... 12
+  14.1. İtiraz Başvurusunun Yapılması ................................................................................................ 12
+    14.1.1. İtiraz Hakkı ...................................................................................................................................... 12
+    14.1.2. İtirazların Muhatabı ........................................................................................................................ 12
+    14.1.3. İtirazların Süresi ............................................................................................................................. 13
+    14.1.4. Kabul Edilmeyen İtirazlar ............................................................................................................... 13
+    14.1.5. İtirazların Değerlendirilmesi .......................................................................................................... 13
+  14.2. İtiraz Harcı ............................................................................................................................. 13
+
+15. CEZALAR...................................................................................................... 13
+  15.1. OLAY ..................................................................................................................................... 13
+  15.2. Kurallara Aykırı Tehlikeli Sürüş ................................................................................................ 14
+  15.3. Sportmenliğe Aykırı Davranışlar/Yarışmacı-Sürücülerin Sorumlulukları ..................................... 14
+  15.4. Görevlilerin Talimatlarına Uymamak ....................................................................................... 15
+  15.5. Ceza Tablosu ......................................................................................................................... 15
+    15.5.1. Pitten Geçme Cezası ..................................................................................................................... 16
+    15.5.2. 10 Saniye Dur/Kalk Cezası ............................................................................................................ 16
+
+EK-1 İHLAL CEZALARI TABLOSU .......................................................................... 17
+EK-2 ETİKET CEZALARI TABLOSU ........................................................................ 18
+
+
+
+
+                                                                              IV
+KISALTMALAR
+
+
+DDK       :   Danışma ve Değerlendirme Kurulu
+KYS       :   Kurumsal Yönetim Sistemi
+RUTE      :   Raylı Ulaşım Teknolojileri Enstitüsü
+T3        :   Türkiye Teknoloji Takımı
+TENMAK    :   Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu
+TTR       :   Teknik Tasarım Raporu
+TÜBİTAK   :   Türkiye Bilimsel ve Teknolojik Araştırma Kurumu
+EKK       :   Etkinlik Koordinasyon Kurulu
+
+
+
+
+                                        V
+TANIMLAR
+Danışma ve Değerlendirme Kurulu (DDK): Elektrikli Araç Yarışları ile ilgili konularda
+görüşlerinden yararlanılmak üzere TÜBİTAK tarafından görevlendirilen kurulu,
+Danışman: Ulusal ve uluslararası düzeyde ön lisans ve lisans öğrencilerinden oluşan
+takımlara danışmanlık yapan, elektrikli araçlar alanında bilgi ve tecrübeye sahip
+akademik personel ile; yarışma kapsamında takıma danışmanlık yapan ve takımın idari
+ve mali süreçlerinden sorumlu olan lise ve dengi okullarda görev yapan öğretmenler ile
+Türkiye’deki BİLSEM’lerde görevli öğretmenler, Deneyap Teknoloji Atölyeleri, Gençlik
+Merkezleri, Bilim Merkezleri ve Bilim Atölyelerinde görev yapan eğitmenleri,
+Duyuru: TÜBİTAK ve TEKNOFEST tarafından belirlenen yarışma konusu, kapsamı,
+başvuru koşulları ve yarışma takvimleri ile yarışmalara ilişkin özel hususları tanımlayan
+ilan metinlerini,
+Etik İhlali: Kopyalama, intihal vb. gibi etiğe aykırı durumları (örneğin başka bir takımın
+raporundan/videosundan alıntı yapılması veya raporun/videonun aynı/çok benzer
+olması),
+Etkinlik Koordinasyon Kurulu (EKK): Yarışma süresince teknik, idari ve organizasyonel
+süreçlerin yürütülmesi amacıyla TÜBİTAK tarafından görevlendirilen yetkili kişilerden
+oluşan kuruldur. Kurul, yarışmanın güvenli, adil ve düzenli şekilde yürütülmesini
+sağlamak amacıyla gerekli değerlendirmeleri yapmaya, karar almaya ve bu kurallar
+kapsamında nihai kararları vermeye yetkilidir.
+İletişim Sorumlusu: Takım kaptanı; 18 yaşını doldurduğu takdirde takım kaptanını, 18
+yaşını doldurmadığı takdirde danışmanını,
+KYS: Başvuru dâhil tüm süreçlerin yönetildiği Kurumsal Yönetim Sistemini,
+Muvafakatname: 18 yaşını doldurmamış tüm takım üyelerinin yarışmalara katılımları için
+veli/vasileri tarafından imzalanan izin ve kurallar kabul belgesini,
+Müdürlük: TÜBİTAK Raylı Ulaşım Teknolojileri Enstitüsünü,
+Taahhütname: Destek aktarımı yapılabilmesi için takım kaptanı tarafından imzalanan
+şartname ve eklerini,
+Takım: Takım Kaptanı, Danışman ve üyelerden oluşan grubu,
+Takım Kaptanı: Takımın tüm sorumluluğunu alan kişiyi,
+Takım Üyesi: Takımı oluşturan her bir kişiyi,
+Taşınır İşlem Fişi: Yarışmada satın alınan taşınırların hibe edilmesi (devredilmesi)
+aşamasında; taşınır mal yönetmeliği gereğince taşınırın hibe edildiği kamu kurumu
+tarafından düzenlenen belgeyi,
+
+
+
+
+                                            VI
+TEKNOFEST: Ülkemizin millî teknoloji geliştirme süreçlerinde kritik rol oynayan kurum ve
+kuruluşları tarafından düzenlenen Türkiye’nin ilk ve tek havacılık, uzay ve teknoloji
+festivalini,
+TÜBİTAK: Türkiye Bilimsel ve Teknolojik Araştırma Kurumunu ifade eder.
+
+
+
+
+                                          VII
+1. GENEL PRENSİPLER
+1.1. Teknik Kontrol ve Final Etkinliğinin Uygulaması
+a) Teknik Kontrol ve Final Etkinlik Kuralları, takımlar tarafından eksiksiz ve aynen
+   uygulanmak zorundadır.
+b) Teknik Kontrol ve Final Etkinlik Kuralları maddelerinin yorumlanması ile bu kurallar
+   kapsamında açıkça belirtilmemiş hususlara ilişkin karar alma yetkisi, yarışma ve
+   etkinlik süresince Etkinlik Koordinasyon Kurulu’na aittir.
+c) Bu kurallarda takdir yetkisinin tamamen Etkinlik Koordinasyon Kurulu’na bırakıldığı
+   durumlar ile sportmenlik dışı davranışlar ve yarış güvenliğini tehlikeye atan eylemler
+   hakkında nihai karar Etkinlik Koordinasyon Kurulu tarafından verilir.
+d) Etkinlik Koordinasyon Kurulu ceza verilmesini gerekli gördüğü hallerde, bu durumlar
+   için kurallarda ayrıca belirtilmesine ihtiyaç duyulmadan aşağıdaki cezaları da
+   uygulayabilir:
+     • Kınama
+     • Zaman/Süre Cezası
+     • Dur-Kalk Cezası
+     • Ekstra görev yükümlülüğü getirilmesi
+     • Sürücüye, start noktası dışında başka bir noktadan start alma yükümlülüğü
+     getirilmesi
+     • Diskalifiye
+     • İhraç
+e) Etkinlik Koordinasyon Kurulu; ilgili cezaların hemen uygulanmasına, ileri bir tarihte
+   uygulanmasına veya ertelenmesine karar verme yetkisine sahiptir.
+f) Etkinlik Direktörü, antrenman ve etkinliğin yürütülmesinin kontrolü konusunda en üst
+   yetkiye sahiptir. Etkinlik öncesinde ve etkinlik süresince bu kuralların ve yarışma ek
+   kurallarının uygulanmasından sorumludur. Etkinlik Direktörü, yarış esnasında
+   meydana gelen ve bu kuralların veya pist ek kurallarının uygulanmasını gerektiren
+   durumları Etkinlik Koordinasyon Kurulu’na bildirmekle yükümlüdür.
+g) Etkinlik Direktörü, etkinliğin programa uygun şekilde yürütülmesinden ve tüm etkinlik
+   görevlilerinin koordinasyonunun sağlanmasından sorumludur.
+h) Bu kurallarda açıkça izin verilmeyen tüm hususlar yasaktır.
+i) Etkinliğin akışına ilişkin (örneğin parkur ve zamanlama gibi) değişiklikler, Etkinlik
+   Koordinasyon Kurulu’nun onayı ile resmi ilan yerlerinde duyurularak ve/veya çevrim
+   içi olarak yayımlanan bültenler aracılığıyla yapılır.
+
+
+
+
+                                           1
+j) Takımlar ve sürücüler, etkinliğe kayıt yaptırmakla bu kurallar ile ilgili diğer tüm
+   düzenlemeleri okumuş, anlamış ve uygulayacaklarını kabul etmiş sayılırlar.
+k) Gerekli hallerde, işbu Teknik Kontrol ve Final Etkinlik Kuralları üzerinde değişiklik,
+   yorum veya açıklama yapma yetkisi yalnızca TÜBİTAK’a aittir.
+1.2. Sorumluluk
+TÜBİTAK ile TEKNOFEST tarafından; Türkiye Bilimsel ve Teknolojik Araştırma Kurumu
+Bilim ve Toplum Etkinliklerine İlişkin Yönerge ile Elektrikli Araç Yarışları Resmî Kural
+Kitapçıkları’nda yer alan hükümler çerçevesinde organize edilen yarışma ve etkinliklerde,
+gerekli güvenlik tedbirlerinin alınmış olması kaydıyla; yarışma ve etkinliklerden önce,
+yarışma ve etkinlikler sırasında veya sonrasında meydana gelebilecek herhangi bir kaza
+sonucunda ortaya çıkabilecek ölüm, yaralanma, sakatlık veya her türlü maddi ve manevi
+zarardan dolayı, anılan kurumlar hiçbir şekilde sorumlu tutulamaz.
+Takımlar ve sürücüler, yarışma ve etkinliğe kayıt yaptırmakla, işbu talimat ile ilgili diğer
+tüm kuralları okumuş, anlamış ve bunlara uygun hareket edeceklerini kabul ve taahhüt
+etmiş sayılırlar.
+1.3. Yorum
+Bu kuralların yorumlanmasıyla ilgili bir anlaşmazlık yaşanması halinde, söz konusu
+durumda karar verme yetkisi TÜBİTAK’a aittir.
+1.4. Organizasyon
+a) Takımlar etkinlik kuralları için sırasıyla, Elektrikli Araç Yarışları Kural Kitapçıklarına ve
+   Teknik Kontrol ve Final Etkinlik Kurallarına başvuracaklardır.
+b) Yarışma alanına giriş yapacak tüm kişilerin KYS üzerinde kayıtlı ve onaylı olması
+   zorunludur. KYS kaydı bulunmayan veya kaydı onaylanmamış kişilerin yarışma
+   alanına girişine izin verilmeyecektir. Bu kişilerin yarışma alanında bulunduğunun
+   tespit edilmesi hâlinde yarışma alanından çıkarılmaları sağlanacak olup, ilgili takım
+   hakkında Etkinlik Koordinasyon Kurulu tarafından gerekli idari yaptırımlar ve/veya
+   cezalar uygulanabilecektir.
+c) Takım kayıt işlemleri yalnızca Birinci Gün gerçekleştirilecektir. Birinci Gün kayıt
+   işlemlerini tamamlamayan takımların sonraki günlerde kayıt işlemleri yapılmayacak
+   olup, bu takımlar yarışma faaliyetlerine katılım sağlayamayacaktır.
+d) Yarışma alanına her takım adına en az 5, en fazla 15 kişinin girişine izin verilecektir. Bu
+   sayının üzerinde takım üyesinin yarışma alanına girişine izin verilmeyecektir.
+e) Takım kaptanının 18 yaşını doldurmuş olması durumunda, yarışma alanında
+   aşağıdaki rollere sahip takım üyelerinin bulunması zorunludur:
+   •   Takım Kaptanı
+   •   Sürücü
+
+
+
+
+                                               2
+   •   Yedek Sürücü
+   •   Üyeler
+f) Takım kaptanının 18 yaşını doldurmamış olması durumunda, yarışma alanında
+   aşağıdaki rollere sahip takım üyelerinin bulunması zorunludur:
+   •   Takım Kaptanı
+   •   Danışman
+   •   Sürücü
+   •   Yedek Sürücü
+   •   Üyeler
+g) Yarışma alanına, Bölüm 1 Kural Kitapçığında tanımlanmayan rollerde kayıtlı kişiler ile
+   KYS kaydı bulunmayan kişilerin girişine izin verilmeyecektir. Ayrıca, Danışman rolü
+   dışında ikinci akademisyen, ikinci danışman veya benzeri unvanlarla ilave kişi kabul
+   edilmeyecektir.
+h) Yarışma alanına giriş yapacak takım üyelerinin, Bölüm 1 Kural Kitapçığında belirtilen
+   takım oluşumu ve rol dağılımına uygun olması zorunludur. Bu kurallara aykırı şekilde
+   oluşturulan takım yapıları yarışma alanına kabul edilmeyecektir.
+i) Yarışma süresince, takımın yarışma faaliyetlerine katılım sağlayabilmesi için zorunlu
+   rollerde bulunan kişilerin etkinlik alanında hazır bulunması gerekmektedir. Zorunlu
+   rollerde eksiklik bulunan takımların ilgili faaliyetlere katılımına TÜBİTAK tarafından izin
+   verilmeyebilir.
+j) Takım üyelerinin yakınları ve ziyaretçileri, yalnızca TÜBİTAK tarafından belirlenen
+   ziyaret gün ve saatlerinde, TÜBİTAK'ın uygun görmesi ve gerekli güvenlik kontrollerinin
+   sağlanması şartıyla yarışma alanını ziyaret edebilecektir. TÜBİTAK; ziyaret gün ve
+   saatlerini belirleme, değiştirme, ziyaretleri sınırlandırma veya iptal etme hakkını saklı
+   tutar.
+
+2. KATILABİLİR ARAÇLAR
+2.1. Geçerli Olan Genel Kurallar
+a) Araçlar, Yarışma Kural Kitapçıklarında belirtilen teknik özelliklere uygun olmalı ve ilgili
+   tüm koşulları sağlamalıdır.
+b) Bir takım, teknik kontrol sürecini tamamlayarak “yarışa/etkinliğe katılabilir” etiketi
+   aldıktan sonra; araç üzerindeki elektriksel ve mekanik bileşenlerde değişiklik
+   yapamaz.
+c) Güvenlik şartlarına uyulması zorunludur. Teknik kontrol sorumlusu tarafından uygun
+   bulunmayan araçların etkinliğe katılmasına izin verilmez.
+d) Araçlar etkinliğin herhangi bir anında incelemeye alınabilirler.
+
+
+
+
+                                              3
+2.2. Katılabilir Sürücüler
+Geçerli Sporcu Lisans Belgesi’ne sahip yarışmacılar final etkinliğine katılabilirler.
+
+3. ETKİNLİK PUANLAMASI
+3.1. Elektromobil Final Etkinliği
+a) Takımlara etkinliği tamamlayabilmek için TÜBİTAK tarafından belirlenecek sayıda hak
+   verilecektir. Takımın en başarılı yarışı geçerli sonuç olarak kaydedilir.
+b) Antrenman sırasında pistte maksimum hız limiti 50 km/saat olarak belirlenmiştir. Tüm
+   takımlar, sürücü bölmesinde hız göstergesiyle doğru hız bilgisini sağlaması
+   gerekmektedir.
+c) Etkinlik sonu sıralaması, takımların aldığı puanlar üzerinden aşağıdaki formülle
+   hesaplanır:
+                        X = En İyi Süre + Ceza Süresi − Ödül Süresi
+3.2. Hidromobil Final Etkinliği
+a) Takımlara etkinliği tamamlayabilmek için TÜBİTAK tarafından belirlenecek sayıda hak
+   verilecektir. Takımın en başarılı yarışı geçerli sonuç olarak kaydedilir.
+b) Antrenman sırasında pistte maksimum hız limiti 50 km/saat olarak belirlenmiştir. Tüm
+   takımlar, sürücü bölmesinde hız göstergesiyle doğru hız bilgisini sağlaması
+   gerekmektedir.
+c) Etkinlik sonu sıralaması, takımların aldığı puanlar üzerinden aşağıdaki formülle
+   hesaplanır:
+                        X = En İyi Süre + Ceza Süresi − Ödül Süresi
+          Etkinliğin gerçekleştirileceği pistin durumuna göre formül değişebilir.
+Final etkinliğine ait performans ödülü alabilmek için Hidromobil kategorisinde; hidrojen
+tüketiminin toplam enerji tüketimine oranı en az %30 olmalı ve aracın yarış parkurunu
+bitirmesi gerekmektedir.
+Hidrojen tüketiminin toplam enerji tüketimine oranı (Y), takımların yarış sırasında
+tükettikleri enerji değerleri üzerinden aşağıdaki formül ile hesaplanır.
+
+                                 3 × Hidrojen Tüketim Değeri
+                 Y=
+                      Enerji Ölçer Değeri + 3 × Hidrojen Tüketim Değeri
+
+
+4. ETKİNLİKTE EŞİTLİK HALİ
+Aynı süreye sahip takımlar arasındaki eşitlik halinde yapılacak uygulama aşağıdaki
+gibidir:
+
+
+
+
+                                             4
+4.1. Elektromobil Kategorisi
+a) Daha fazla ödül süresi alan, sonra daha az ceza süresi alan takımlar ;
+b) Eşitlik yine bozulmazsa kazananı, Teknik Tasarım Raporu’ndan daha yüksek puan
+   alan takıma göre ilan edilir.
+4.2. Hidromobil Kategorisi
+a) Hidrojen tüketiminin toplam enerji tüketimine oranı daha fazla olan, sonra daha fazla
+   ödül süresi alan, sonra daha az ceza süresi alan takımlar ;
+b) Eşitlik yine bozulmazsa kazananı, Teknik Tasarım Raporu’ndan daha yüksek puan
+   alan takıma göre ilan edilir.
+
+5. ZAMAN ÇİZELGESİ İLE İLGİLİ PROSEDÜR
+a) Etkinlik süresince, mücbir sebep (force majeure) niteliğinde kontrol edilemeyen ve
+   öngörülemeyen bir durum meydana gelmediği sürece, Etkinlik Direktörü etkinliğin
+   belirlenen zaman çizelgesine uygun şekilde yürütülmesini sağlamakla sorumludur.
+b) Ekinlikten hemen önce veya etkinlik akışı esnasında yapılan itirazlar, Etkinlik Direktörü
+   tarafından değerlendirilir ve Etkinlik Koordinatörü tarafından onaylanarak ilan edilir.
+
+6. YARIŞMA SÜRESİ
+a) Etkinlikte her aracın, 3 turu 20 dakika içerisinde tamamlaması beklenecektir. Eksik tur
+   atan takımların sonucu geçersiz sayılır. Araçların değerlendirilmesi sırasında fazla tur
+   atan araçlar, aldığı yol olarak 3 tur değerlendirilir.
+b) Takımlara etkinliği tamamlayabilmek için TÜBİTAK tarafından belirlenecek sayıda hak
+   verilecektir. Takımın en başarılı hakkı geçerli sonuç olarak kaydedilir.
+
+7. YARIŞMA NUMARALARI VE REKLAMLAR
+7.1. Genel
+a) Etkinlik yarışma numaraları ve diğer ilgili etiketler kayıt işlemleri esnasında TÜBİTAK
+   tarafından takımlara verilecektir.
+b) Her araç, kendisine tahsis edilen etkinlik yarışma numarası ile diğer ilgili etiketleri
+   eksiksiz şekilde taşımak zorundadır.
+c) Etkinlik yarışma numaraları ve diğer ilgili etiketler, teknik kontrol süreci boyunca araç
+   üzerinde bulundurulmalıdır.
+d) Etkinlik yarışma numaraları ve diğer ilgili etiketler üzerinde herhangi bir değişiklik veya
+   modifikasyon yapılamaz.
+e) Tanımlanan yarışma numarası ve benzeri etiketlerin eksik olması durumunda, Etkinlik
+   Direktörü tarafından ilgili takımın diskalifiye edilmesine karar verilebilir.
+
+
+
+
+                                              5
+7.2. Reklam Sınırlamaları
+a) Takımlar, aşağıda belirtilen şartlara uymak kaydıyla araçları üzerinde farklı türde
+   reklam ve tanıtım unsurlarına yer verebilirler:
+   •   T.C. mevzuatına ve ilgili branşın ulusal kurallarına uygun olmalıdır,
+   •   Hakaret, aşağılayıcı veya uygunsuz içerik içermemelidir,
+   •   Politik veya dini nitelik taşımamalıdır,
+   •   Etkinlik yetkilileri tarafından sağlanan etiketlerin yerleştirileceği alanlara ve bu
+       alanların çevresine, yetkililer tarafından izin verilmedikçe herhangi bir işaret, logo
+       veya reklam unsuru yerleştirilemez.
+
+8. DAVRANIŞ
+8.1. Genel Kurallar
+a) Takımlar, etkinlik süresince her zaman sportmenlik kurallarına uygun davranmak
+   zorundadır.
+b) Araçlar, kapalı park kurallarına tabi olduğu süre boyunca yalnızca takım üyeleri ve
+   yetkili görevliler tarafından hareket ettirilebilir. Bu süreler dışında araçlar, herhangi bir
+   kişi tarafından yalnızca el ile itilerek hareket ettirilebilir.
+c) Araçların, kendi tahrik sistemi (motor gücü) veya el ile itme dışında herhangi bir
+   yöntemle hareket ettirilmesi yasaktır. Ancak gerekli görülen durumlarda bu kurala
+   ilişkin istisnalar Etkinlik Direktörü tarafından belirlenebilir.
+d) Çadır yerleşkesi içinde araçlar enerjisiz olarak hareket ettirilebilir.
+e) Sadece aracı döndürmek için zorunlu olan haller dışında, takımlar sadece pistin akış
+   yönünde araç kullanabilir.
+f) Bu hususlarda yapılacak ihlaller, ihraca kadar ceza verebilecek olan Etkinlik
+   Koordinasyon Kuruluna rapor edilir.
+g) Kayıt formunu imzalayan takımlar, kayıt yaptıranlar ve bütün takım mensupları,
+   Türkiye Bilimsel ve Teknolojik Araştırma Kurumu Bilim ve Toplum Etkinliklerine İlişkin
+   Yönergesini, Elektrikli Araç Yarışları Kural Kitapçıklarını, Teknik Kontrol ve Final
+   Etkinlik Kurallarını, işbu kurallarına ve ek kuralların tüm hükümlerine uymayı kabul ve
+   taahhüt etmiş olurlar.
+
+9. İDARİ KONTOL
+a) Etkinliğin başlangıcında; takımların kayıt esnasında, idari kontroller gerçekleştirilir.
+   Takım, üyelerinin e-devletten alınmış öğrenci belgelerini, imzalı taahhütnamelerini ve
+   muvafakatnamelerini, sürücü ve yedek sürücü sporcu lisans belgelerini, sigorta, vb.
+   dokümanları sunmalıdır.
+
+
+
+
+                                               6
+10. TEKNİK KONTROL
+a) Araçlar teknik kontrole araç sürücüsü ve teknik kontrol aşaması başlamadan önce
+   belirtilecek sayı kadar takım üyesi tarafından getirilebilir. Aksi durumda ilgili aracın
+   teknik kontrol süreci sonlandırılır ve ilgili durum etkinlik koordinasyon kuruluna rapor
+   edilir.
+b) Takım danışmanının teknik kontrol alanına girmesi yasaktır. Aksi durumda ilgili aracın
+   teknik kontrol süreci sonlandırılır ve ilgili durum Etkinlik Koordinasyon Kuruluna rapor
+   edilir.
+c) Bu hususlarda yapılacak ihlaller, ihraca kadar ceza verebilecek olan etkinlik
+   koordinasyon kuruluna rapor edilir.
+d) Elektrikli Araç Yarışlarına katılacak bütün araçlarda, Elektrikli Araç Yarışları Kural
+   Kitapçıklarında yer alan kurallar aranır.
+e) Teknik kontrollerini tamamlayamayıp etiketini alamayan takımların araçlarının start
+   almasına izin verilmez.
+f) Elektrikli Araç Yarışları Kural Kitapçıklarında belirtilen ve Teknik Tasarım Raporunda
+   ifade edilen unsurlar teknik kontrol sırasında takım üyelerine sorulacaktır.
+g) Teknik kontrole getirilen bir araç, kurallara uygun olarak beyan edilmiş kabul edilir.
+h) Teknik kontrol sonrasında bir aracın teknik ve güvenlik kurallarına uymadığı tespit
+   edilirse, Etkinlik Koordinasyon Kurulu tarafından etkinliğin kayıt zamanı takımlara
+   bildirilecek Teknik Kontrol hakkı sayısı kadar tekrar Teknik Kontrol sürecinden
+   faydalanır. (Bununla ilgili ayrıntılı bilgi için Yarış Haftası programına bakınız.)
+
+11. YARIŞMA SIRASINDA TEKNİK KONTROL
+11.1. Ek Kontroller
+a) Aracın teknik kontrolleri ve ekibin güvenlik ekipmanları ile kıyafetleri etkinlik sırasında
+   antrenman da dâhil olmak üzere, her an kontrol edilebilir.
+11.2. Ekiplerin Sorumluluğu
+a) Takımlar, araçlarının teknik yönden uygunluğunu tüm etkinlik boyunca sağlamaktan
+   sorumludurlar.
+b) Tanımlama için yapılan işaretlerin (mühürlerin) takılması halinde; bu işaretlerin
+   takıldıkları yerlerinde etkinlik sonuna kadar korunması, sadece takımın
+   sorumluluğundadır. İşaretlerin kaybı eksikliği durumunda konu Etkinlik
+   Koordinatörüne rapor edilir.
+c) Tespit edilen uygunsuzluklar, hileler, kontrol işaretleri eksiklikleri veya ibraz edilen
+   orijinalinden farklı olması durumunda konu Etkinlik Koordinatörüne rapor edilir.
+
+
+
+
+                                              7
+12. ETKİNLİK SONRASI TEKNİK KONTROL
+12.1. Kapalı Park
+a) Etkinliğin tamamlanmasının ardından, araçlar kapalı parka alınacak ve Etkinlik
+   Koordinatörü talimatı ile kapalı park açılana kadar burada kalacaklardır.
+12.2. Araçların Seçilmesi
+a) Etkinlik sonrası tüm araçlar, kapalı park yerine teknik kontrol sorumlusunun eşliğinde
+   teknik kontrole tabi tutulurlar.
+b) Bu teknik kontrol sırasında, aracın belli bazı kısımlarının sökülmesi işlemi, etkinlik
+   koordinatörünün kararı veya itiraz üzerine veya etkinlik direktörünün tavsiyesi üzerine
+   etkinlik koordinatörünün onayı ile uygulanabilir.
+
+13. KONTROLLER VE GENEL GEREKSİNİMLER
+13.1. BAYRAKLAR VE TABELALAR
+13.1.1. Genel
+a) Tüm takımlar gösterilen bayraklar ve tabelalara uymak zorundadır. Pistlerde, bayrak
+   gösterilen gözetmen noktaları sabittir.
+b) Bayraklar, gösterildikleri kulenin hizasındaki hayali çizgiden itibaren geçerlidir.
+13.1.2. Etkinlik Direktörünün Talimatıyla Gösterilen Bayraklar / Tabelalar
+a) Kırmızı Bayrak: Etkinlik direktörünün talimatıyla, tüm gözetmen kulelerinden aynı
+   anda gösterilir. Etkinliğin ya da ilgili seansın durdurulduğu anlamındadır.
+   Yarışın hali hazırda verilmiş ilk startı geçersiz sayılır.
+b) Siyah – Beyaz Damalı Bayrak: Etkinliğin veya seansın sona erdiğini gösterir. Finiş
+   çizgisinin Pitten de geçilmesi halinde bayrak görmüş sayılır.
+c) Siyah Bayrak: Etkinlik koordinasyon kurulunun kararı üzerine, etkinlik direktörü
+   talimatı ile, yarışma numarası ile birlikte, start düzlüğündeki gözetmen kulesinden
+   hareketsiz olarak (sallanmadan) gösterilir. İlgili takımın, etkinlikten diskalifiye
+   edildiğini gösteren bu bayrağı gören sürücü, bu tabelayı gördükten sonra pit alanına
+   girmek ve yarışmayı bırakmak zorundadır.
+   En fazla bir tur içinde pite girmeyen sürücü etkinlik koordinatörü tarafından
+   cezalandırılır ve etkinlik koordinasyon kuruluna rapor edilir ve ilgili takıma etkinliğin
+   tümünden ihracına kadar varan cezalar uygulanabilir.
+d) Üzerinde 40 cm çapında Turuncu Daire Bulunan Siyah Bayrak: Etkinlik Direktörü
+   talimatı ile yarışma numarası ile start düzlüğündeki gözetmen kulesinden hareketsiz
+   olarak (sallanmadan) gösterilir. Teknik arıza nedeni ile pit alanına çağırma anlamını
+   taşır. Sürücü bu bayrağı gördükten en geç bir tur sonra pite girmek mecburiyetindedir.
+
+
+
+
+                                               8
+   Aksi takdirde, Etkinlik Koordinasyon Kurulu tarafından ihraca kadar varan cezalar
+   verilebilir.
+   Sürücü bu noktadan sonra etkinliğe devam edemez.
+e) Siyah - Beyaz Diyagonal Bayrak: Etkinlik direktörü talimatı ile yarışma numarası ile
+   birlikte start düzlüğündeki gözetmen kulesinden hareketsiz olarak (sallanmadan) en
+   fazla 2 tur boyunca gösterilir ve ilgili sürücünün uyarılması anlamını taşır.
+   Sportmenliğe aykırı, tehlikeli veya kontrolsüz sürüş hareketlerinden dolayı gösterilen
+   bu bayrak, Etkinlik Koordinasyon Kurulu tarafından ilgili sürücünün incelendiği
+   anlamını da taşımaktadır.
+f) Pitten Geçme Tabelası: Etkinlik direktörü talimatı ile yarışma numarası ile birlikte start
+   düzlüğündeki gözetmen kulesinden, en fazla 2 tur boyunca gösterilir. Madde
+   15.5.1’de belirtilen pitten geçme cezasının verildiğini gösterir.
+g) Dur/Kalk Tabelası ve Numara: Etkinlik direktörü talimatı ile yarışma numarası ile
+   birlikte start düzlüğündeki gözetmen kulesinden, en fazla 2 tur boyunca gösterilir.
+   Madde 15.5.2’de belirtilen Dur/ Kalk (Stop & Go) cezasının verildiğini gösterir.
+13.1.3. Gözetmenler Tarafından Gösterilen Bayraklar
+h) Kırmızı Bayrak: Etkinlik direktörünün talimatıyla, tüm gözetmen kulelerinde aynı anda
+   gösterilir. Etkinliğin ya da ilgili seansın durdurulduğu anlamındadır.
+   Yarışın hali hazırda verilmiş ilk startı geçersiz sayılır.
+i) Sarı Bayrak: Sürücülere tehlike olduğunu gösteren bu bayrak, aşağıdaki anlamları
+   içerecek şekilde iki türlü kullanılır:
+   •   Tek Sarı Bayrak: Hızını düşür, geçiş yapma ve yön değiştirmeye hazır ol. Pistin
+       kenarında veya kısmen pist üstünde bir tehlike var.
+   •   Çift Sarı Bayrak: Sarı bayraklar, tehlikenin olduğu bölgeden hemen önceki
+       gözetmen kulesinden sallanmalıdır. Ancak bazı durumlarda etkinlik direktörü,
+       tehlikenin olduğu bölgenin birkaç kule öncesinden itibaren sarı bayrak
+       sallanmasını isteyebilir.
+   Geçme yasağı sarı bayrağın gösterildiği kulenin hizasından başlar ve yeşil bayrağın
+   gösterildiği kulenin hizasında biter.
+j) Pit yolunda sürücülerin güvenliğini tehdit edecek bir durum yaşanmadığı sürece, sarı
+   bayrak gösterilmemelidir.
+k) Sarı-Kırmızı Çizgili Bayrak: Sabit olarak gösterilen bu bayrak, gösterildiği noktanın
+   ilerisinde yağ, su, toz veya çakıl gibi etkenlerden dolayı zeminde kayganlık oluştuğunu
+   ve yol tutuşun azaldığını gösterir.
+
+
+
+
+                                               9
+   Normal şartlarda bu bayrak, pist yüzeyinin durumu daha önce normale dönmezse, en
+   az 2 tur boyunca sabit olarak gösterilir. Ancak bu bayrağın gösterildiği gözetmen
+   kulesinden sonra gelen kulede, yeşil bayrak gösterilmesine gerek yoktur.
+l) Mavi Bayrak: Bu bayrak, geçilmek üzere olan sürücülere sallanarak gösterilir.
+   Antrenman ve yarışta, farklı anlamları vardır:
+   •   Antrenmanda: Seni geçmek üzere olan daha hızlı sürücüye yol ver.
+   •   Etkinlikte: Normalde tur yemek üzere olan araçlara gösterilir. Bu bayrağı gören
+       sürücü, etkinliğin güvenliğini tehlikeye atmayacak şekilde kendisine tur bindirecek
+       olan sürücüye en kısa süre içerisinde yol vermelidir.
+m) Beyaz Bayrak: Sallanarak gösterilen bu bayrak, gösterildiği noktanın ilerisinde çok
+   yavaş seyreden bir aracın varlığını bildirmek için kullanılır.
+n) Yeşil Bayrak: Pistin açık olduğunu gösteren bu bayrak, sarı bayrağın gösterilmesine
+   neden olan tehlikeli bölgeden hemen sonra gelen gözetmen kulesinde, sallanmalıdır.
+   Yarışma direktörünün istemesi durumunda, antrenman veya ısınma seanslarının
+   başlangıcında da kullanılabilir.
+13.2. Bilgilendirme Toplantısı
+13.2.1. Görevliler ile Bilgilendirme Toplantısı
+a) Etkinlik direktörü veya vekili tarafından yarışma hakkında bilgi vermek amacıyla
+   yapılır. Gözetmenler, Güvenlik sorumlusu, Teknik kontrol görevlileri, Yarışma doktoru,
+   Yarışmacılarla ilişkiler sorumlusu ve pit alanı sorumlularının katılması gerekir.
+13.2.2. Yarışmacılar ile Bilgilendirme Toplantısı
+a) Etkinlik direktörünün gerekli gördüğü hallerde veya etkinlik ek kurallarda yazması
+   durumunda bir veya birden fazla bilgilendirme toplantı yapılabilir. Tüm sürücülerin
+   isim listesini imzalamaları ve katılmaları mecburidir.
+b) İsim listesini imzalayıp ve/veya yoklama ile bilgilendirme toplantısında bulunduğunu
+   ispat edemeyen sürücülere süre cezası uygulanacaktır. Bilgilendirme toplantısına
+   katılmama halinde ekstra süre cezası Etkinlik Koordinasyon Kurulu tarafından
+   uygulanacaktır.
+13.3. Servis Alanı ve Tamirat
+a) Yarış startı ile araçlara müdahale edilmesi yasaktır.
+b) Her bir takımın araçların etkinliğin start kısmına varıncaya kadar iş yeleği giymiş 2 (iki)
+   takım üyesi bulundurma hakkı vardır.
+c) Takım üyelerinin yarışmanın akışını veya güvenliğini aksatacak davranışlarda
+   bulunmaları (parkur üzerinde dolaşmak, karşıdan karşıya geçmek, alkol almak ve spor
+   ahlakıyla bağdaşmayan davranışlarda bulunmaları vs.) araçlarının diskalifiye
+   edilmesine neden olur.
+
+
+
+
+                                             10
+d) Start düzlüğünde veya start alanında meydana gelebilecek arızalar sonunda start
+   alamayan sürücüler ilgili hakkını kaybetmiş sayılır.
+e) Start prosedürü başladığında takım üyelerinin hala araca müdahale ettiği tespit
+   edilirse, o sürücü ilgili hakkını kaybetmiş sayılacaktır.
+f) Takımlar, yarış sonuna kadar yetecek elektrik enerjisini araçlarında bulundurmak
+   zorundadırlar.
+13.4. İdari ve Teknik Kontrol
+a) Tüm etkinlik boyunca araçlar; idari kontrol ve teknik kontrole araç sürücüsü ve takım
+   tarafından seçilmiş ve iş yeleği giymiş 2 (iki) takım üyesi tarafından getirilecektir. İdari
+   kontrolde Sporcu Lisans Belgesi ve ehliyeti, teknik kontrolde ise tulum ile kask ibrazı
+   şarttır. Teknik kontrolde aracın teknik kontrol etiketinin ve şartnamelerin
+   gerekliliklerini yerine getirip getirmediği kontrol edilir.
+b) Sürücü ve takım tarafından seçilmiş ve iş yeleği giymiş 2 (iki) takım üyesi, programda
+   belirtilecek yer ve saatte araçlarının teknik kontrolünü yaptırmalıdır.
+c) Teknik kontrol yapan görevlilerce geçerli kabul edilmeyen sebeplerle teknik kontrole
+   geç gelen araçlar, geç kalınan her dakika için süre cezası uygulanacaktır.
+d) Bilgilendirme toplantısı başlangıç saatinden sonra teknik kontrol yapılamaz.
+e) İlk teknik kontrolden sonra etkinlik direktör izni olmaksızın belirtilecek alan dışına
+   çıkan araçlara start verilmez ve etkinlikten diskalifiye edilirler.
+f) Teknik kontrolde yanıltıcı bilgi veren şartnamelerin ve etkinliğin gerekliliğini yerine
+   getirmeyen takımlar diskalifiye edilir.
+g) Teknik kontrol sırasında mecburi olan tulum, kask ve yangın söndürücülerin ibrazı
+   zorunludur.
+h) Yarışma Şartnamesinde özellikleri belirtilen lastikler ile teknik kontrole girmek
+   zorundadırlar.
+i) Teknik kontrolden sonra mücbir sebepler dışında lastik değişimine izin verilmez.
+   Gerekli izinler Etkinlik Direktörü tarafından verilmektedir.
+13.5. Start
+a) Yarışma sırasında araç start düzlüğüne etkinliğe katılacağı sıraya göre çağırılırlar.
+   Sırası gelen takımlar, anonsları takiben 5 dk. içerisinde start düzlüğü öncesindeki
+   alana gelmelidir. Start düzlüğü alanında bekleyen aracın yarışma numarası anons
+   edildikten sonra 20 sn. içerisinde start noktasına gelemeyen sürücüler, etkinlikten
+   diskalifiye edilir.
+b) Araçlar, start noktasına elektrik motorları çalıştırılmadan elle itilerek getirilmelidir.
+
+
+
+
+                                              11
+c) Sürücüler, koltuklarında oturmuş, tulum giyilmiş, emniyet kemerleri ve kaskları takılı
+   olarak; elektrik motorlarını kendileri çalıştırmalıdır.
+d) Sürücüler araçlarını parkur boyunca itemezler. Herhangi bir sebeple motoru duran
+   araç ancak kendi imkânları ile tekrar çalıştırılabilir. Her iki durumun ihlali de
+   etkinlikten diskalifiye sebebidir.
+e) Etkinlik esnasında aracını durdurmak zorunda kalan sürücü, gerekirse görevlilerden
+   yardım alarak aracını güvenli bir yere çekebilir.
+13.6. Finiş, Finiş Kapalı Parkı ve Teknik Kontrol
+a) Etkinliği tamamlayan araçlar finişten sonra kapalı parka alınacaklardır. Bu araçlar
+   teknik kontrol sorumlusu veya yardımcısı ile beraber son teknik kontrole tabi
+   tutulabilirler. Diğer katılımcı araçlar servis mahallinde bekleyeceklerdir.
+b) Sürücüler araçlarını kapalı park sahasına bıraktıktan sonra bu sahayı hemen terk
+   edecekler ve takımdan hiç kimse herhangi bir nedenle tekrar içeriye giremeyecektir.
+c) Kapalı park kurallarının ihlali diskalifiye nedenidir.
+
+14. İTİRAZ
+14.1. İtiraz Başvurusunun Yapılması
+14.1.1. İtiraz Hakkı
+a) İtiraz hakkı yalnızca takımlara aittir. Ancak atanmış görevliler bir itiraza maruz
+   kalmadıkları durumda bile, her zaman resen müdahale haklarını kullanabilirler.
+b) Birden fazla takıma itiraz eden takım, ilgili takım sayısı kadar itiraz beyan etmelidir.
+c) İtiraz, yalnızca iletişim sorumlusu tarafından yapılabilir.
+d) Bir itiraz dilekçesi sadece bir konu ile ilgili olmalıdır.
+e) Etkinlik haftası boyunca (Teknik Kontrol ve Final dahil) takımların takım kaptanı imzalı
+   en fazla 3 itiraz dilekçesi verme hakkı vardır. Aynı konuda ikinci bir dilekçe kabul
+   edilmez.
+   •   Her takımın toplam 3 itiraz hakkı vardır.
+   •   Bir takım, etkinlik sürecinde herhangi bir konuda itirazda bulunabilir. (bkz. Madde
+       14.1.d)
+   •   İtiraz doğru bulunursa, takıma itiraz hakkı iade edilir.
+   •   İtiraz doğru bulunmazsa, takım o itiraz hakkını kaybeder.
+14.1.2. İtirazların Muhatabı
+Bu etkinlik ile ilgili itirazlar Yarışmacılarla İlişkiler Sorumlusuna yapılmalıdır.
+
+
+
+
+                                               12
+14.1.3. İtirazların Süresi
+a) İtiraz süresi, teknik kontrol aşamasında ilgili aracın teknik kontrol randevusu saat
+   diliminden itibaren 30 dakikadır.
+b) İtiraz süresi, final etkinliğinde geçici neticelerin açıklanmasından itibaren 10
+   dakikadır.
+14.1.4. Kabul Edilmeyen İtirazlar
+a) Finiş ve kontrol gözetmenlerinin görevleri sırasındaki verdikleri kararlara karşı
+   yapılacak itirazlar kabul edilmez.
+b) Birden fazla takıma karşı tek bir itiraz kabul edilmez.
+14.1.5. İtirazların Değerlendirilmesi
+a) Tüm itirazlar FIA ve CSI- Uluslararası Spor Yasası’na göre yapılır ve değerlendirilirler.
+   Ayrıca şikâyet edenin kötü niyetli olduğu anlaşılırsa Etkinlik Koordinasyon Kurulu,
+   Teknik Kontrol ve Final Etkinlik Kuralları, Türkiye Bilimsel ve Teknolojik Araştırma
+   Kurumu Bilim ve Toplum Etkinliklerine İlişkin Yönergesi, Elektrikli Araç Yarışları ve
+   Yarışma Kural Kitapçıklarında yer alan kurallar çerçevesinde yaptırım ve ceza
+   uygulama yetkisine sahiptir.
+14.2. İtiraz Harcı
+a) Teknik Kontrol ve Final Etkinliği itiraz ücreti yoktur.
+
+15. CEZALAR
+a) Teknik Kontrol ve Final Etkinlik Kurallarında bahsedilmeyen diğer cezalar için Elektrikli
+   Araç Yarışları Etkinlik Kuralları geçerli olacaktır.
+15.1. OLAY
+a) “Olay” etkinlik direktörü tarafından etkinlik koordinasyon kuruluna rapor edilen veya
+   Etkinlik Koordinasyon Kurulu tarafından fark edilip etkinlik direktörüne bildirilen, bir ya
+   da birden çok takım üyesinin (sürücü dahil) karıştığı ya da sadece bir takım üyesinin
+   (sürücü dahil) hareketlerini içeren ve aşağıdaki şekilde tanımlanan durumlardır:
+   •   Koşulan seansın veya etkinliğin durdurulmasına neden olan durumlar,
+   •   Bu talimatın, ek kuralların veya FIA Uluslararası Spor Yasası hükümlerinin ihlal
+       edilmesi,
+   •   Bir ya da birden fazla sürücünün hatalı start (fodepar) alması,
+   •   Bir çarpışmaya neden olunması,
+   •   Bir sürücüyü pist dışına çıkmaya zorlamak,
+   •   Bir sürücünün kurallara uygun şekilde yapmaya çalıştığı geçiş manevrasını
+       engellemek,
+
+
+
+
+                                              13
+   •   Geçiş manevrası esnasında bir sürücüyü engellemek,
+   •   Yarışmanın veya diğer sürücülerin güvenliğini tehdit edecek şekilde tehlikeli sürüş
+       yapmak,
+   •   Yarış sırasında kişisel koruyucu donanımlardan herhangi birinin çıkarılması/
+       sökülmesi, (tulum, kask, kemer, eldiven, ayakkabı, vb),
+   •   Takım üyeleri tarafından pist alanına girilmesi ve araca müdahale edilmesi,
+   •   Yarışmada tanımlanacak görev içeriğinin gerekliliği haricinde aracın kapısının
+       açılması,
+   •   Sürücünün yarış esnasında aracı terk etmesi,
+   •   Sportmenliğe aykırı davranışlar,
+b) Etkinlik direktörü veya etkinlik koordinasyon kurulunun bir takım üyesinin (sürücü
+   dahil) yukarıdaki ihlallerden birisini yaptığını net olarak kanaat getirdiği durumlar
+   haricinde, normal olarak birden fazla aracın karıştığı olaylar inceleme altına alınır.
+c) Gelen bir rapor veya etkinlik direktörü tarafından yapılan talep üzerine bir olaya
+   karışmış olan takım üyesine (sürücü dahil) ceza verilip verilmemesi, etkinlik
+   koordinasyon kurulunun inisiyatifindedir.
+d) Bir sürücü bir kaza durumuna neden olursa (karışır, maruz kalır ya da sebebiyet verir
+   ise) etkinlik koordinasyon kurulunun izni olmadan pisti terk edemez.
+15.2. Kurallara Aykırı Tehlikeli Sürüş
+a) Pist sınırları içinde nerede olursa olsun temel sürüş kurallarına aykırı hareketler
+   tehlikeli sürüş kabul edilir. Etkinlik direktörü tarafından ilgili sürücü diskalifiye edilir.
+b) Kurallara aykırı ve tehlikeli sürüş davranışlara örnekler: Pist Dışına Çıkmak, Yanlış
+   Start Almak, Kontrolsüz Hızlanma, Yan Yatma veya Spin Atma, Kasti Çarpışma,
+   Tehlikeli Geçişler, vb.
+15.3. Sportmenliğe Aykırı Davranışlar/Yarışmacı-Sürücülerin Sorumlulukları
+a) Elektrikli Araç Yarışları kapsamında organize edilen her türlü yarışma ve faaliyete
+   katılan Sürücü, Yarışmacı ve Takım üyelerinin aşağıda bahsedilen sportmenliğe aykırı
+   hareketlerde bulunduklarının tespit edilmesi halinde, Etkinlik Koordinasyon Kurulu
+   yarışmadan ihraca kadar cezalar verebilir ve ayrıca ilgili kişiyi TÜBİTAK’a rapor edebilir.
+b) Sportmenliğe veya spor ahlakına aykırı hareket etmek, bunlara aykırı tutum, davranış
+   içerisinde olmak veya bunlara teşebbüsler etmek ile TÜBİTAK’ın ve bu etkinliklerin
+   saygınlığını zedelemek, sosyal medya dahil olmak üzere, medyada hakaret içeren
+   beyanda bulunmak, yarışmanın/etkinliğin adil şekilde yapılmasına veya
+   yarışmanın/etkinliğin çıkarlarına zarar vermek ya da yarışmanın/etkinliğin değerini
+   düşürmek,
+
+
+
+
+                                              14
+c) TÜBİTAK ve TEKNOFEST’in kurumsal kimliğine; ilgili kurumların yöneticileri ve bunlarla
+   sınırlı kalmamak kaydıyla TÜBİTAK ve TEKNOFEST’in herhangi bir organına,
+   komisyonuna, komitesine, Elektrikli Araç Yarışları kapsamında atanan görevliler ile
+   çalışanlarına, bu yarış/etkinlik organizasyonlarında görev yapan tüm resmi ve gönüllü
+   görevliler ile diğer sporculara sosyal medya dahil olmak üzere hakaret etmek,
+   sövmek, tehdit etmek veya herhangi bir şekilde bahsedilen bu kişilerin kişilik haklarına
+   saldırıda bulunmak,
+d) TÜBİTAK ve TEKNOFEST’in kurumsal kimliğine; ilgili kurumların yöneticileri ve bunlarla
+   sınırlı kalmamak kaydıyla TÜBİTAK ve TEKNOFEST’in herhangi bir organına,
+   komisyonuna, komitesine, Elektrikli Araç Yarışları kapsamında atanan görevliler ile
+   çalışanlarına, bu yarış/etkinlik organizasyonlarında görev yapan tüm resmi ve gönüllü
+   görevliler ile diğer sporculara fiili saldırıda bulunmak,
+e) Katılımcılar, Yarışmacılar veya Sürücüler, kendi takımlarında görev alan diğer takım
+   üyelerimin davranışlarından sorumludur. Dolayısıyla bu kişilerin yapabilecekleri
+   hatalar, sorumsuz davranışlar, görevlilerin talimatlarına uymamak ve yukarıda
+   bahsedilen sportmenlik dışı hareketlerde bulunmaları gibi durumlarda, Etkinlik
+   Koordinasyon Kurulu tarafından takım, katılımcı, yarışmacı veya sürücüye dönük ceza
+   uygulanabilir.
+f) Kınama Cezası: Aynı etkinlikte, Etkinlik Koordinasyon Kurulu tarafından 2 (iki) kınama
+   cezası alan sürücüler/katılımcılar/takım üyeleri ilgili etkinlikten ihraç edilirler.
+g) Cezanın oluşmasına sebep olan olayın veya durumun içeriğine ve gerçekleştiği yere
+   bağlı olarak, cezanın hangi noktada, hangi seviyede ve ne kadar süreyle takıma,
+   katılımcıya, yarışmacıya veya sürücüye uygulanacağı farklılık gösterebilir.
+15.4. Görevlilerin Talimatlarına Uymamak
+a) İhraca kadar varabilecek cezalar ve süre cezaları, Etkinlik Direktörü tarafından
+   uygulanacaktır. Servis elemanları dâhil, bütün takım mensuplarının sorumluluğu
+   takımlara aittir.
+15.5. Ceza Tablosu
+a) Ceza tablosu, talimatın sonundaki Ek 1’de verilmiştir. Bu tablo, etkinlik koordinasyon
+   kuruluna ve etkinlik direktörüne rehberlik yapar. Bu tabloda belirtilmeyen konular
+   hakkında veya ihlallerin tekrarlanması durumunda verilecek cezalar Etkinlik
+   Koordinasyon Kurulunun yetkisi dâhilindedir.
+b) Etkinlik Koordinasyon Kurulu ve Etkinlik Direktörü, bir olaya karışmış olan sürücüye
+   aşağıda ve Ek 1’de yer alan tablodaki cezaları, uygun gördükleri diğer cezalar ile
+   birlikte aynı anda verebilir veya bu cezalara ek olarak birlikte uygulayabilirler.
+   Cezalar tablosunda belirtilen cezalar, şu şekilde uygulanır:
+
+
+
+
+                                            15
+15.5.1. Pitten Geçme Cezası
+a) Bu cezayı alan sürücü, pit yoluna girmeli ve durmadan pit yolu hız limiti dâhilinde pit
+   yolunu geçtikten sonra, yarışa geri dönmelidir.
+b) Sürücü, yarışma numarası ile beraber “Pitten Geçme” tabelasını gördükten sonra en
+   fazla bir tur içinde pit alanına girmelidir. Aksi takdirde ilgili sürücü, etkinlikte diskalifiye
+   edilir.
+c) Bu ceza yarışın son bir turu içinde verildiyse, yarışmacı pite girmeyebilir. Bu durumda
+   Etkinlik Direktörü söz konusu yarışmacıya, süre cezası uygulayacaktır.
+15.5.2. 10 Saniye Dur/Kalk Cezası
+a) Bu cezayı alan sürücü, pit yoluna girmeli ve yarışma ek kurallarında belirtilen yerde,
+   gözetmenlerin kontrolü altında 10 saniye durduktan sonra yarışa geri dönmelidir.
+b) Sürücü, yarışma numarası ile Dur/Kalk (Stop & Go) tabelasını gördükten sonra en fazla
+   bir tur içinde pit alanına girmelidir. Aksi takdirde ilgili sürücü, yarışmadan diskalifiye
+   edilir.
+c) Ceza süresi beklenirken, araç üzerinde hiçbir çalışma yapılamaz. Sadece, aracın
+   motoru stop ederse, bahsedilen 10 saniyelik sürenin ardından, motor çalıştırılabilir.
+d) Bu ceza yarışın son bir turu içinde verildiyse, yarışmacı pite girmeyebilir. Bu durumda
+   Etkinlik Direktörü söz konusu yarışmacıya, süre cezası uygulayacaklardır.
+
+
+
+
+                                                16
+ EK-1 İHLAL CEZALARI TABLOSU
+
+İhlal                         İhlal Zamanı ve Yeri                            Ceza
+                                                       1nci Sefer          2.5 sn
+ 1      Bilgilendirme toplantısına katılmama
+                                                       2nci Sefer          7.5 sn
+                                                       Teknik Kontrolde    2.5 sn
+  2   Görevli talimatlarına uymama                     Antrenmanda         5.0 sn
+                                                       Etkinlikte          7.5 sn
+                                                       Antrenmanda         2.5 sn
+  3   Pitte geri vites kullanma
+                                                       Etkinlikte          Diskalifiye
+  4   Pistte hız limitini aşmak (50 km/s üstü)         Antrenmanda         Diskalifiye
+                                                       Antrenmanda         Diskalifiye
+  5   Pitte hız limitini aşmak (10 km/s üstü)
+                                                       Etkinlikte          Diskalifiye
+                                                       Antrenmanda         2.5 sn
+  6   Sarı bayrak ihlali
+                                                       Etkinlikte          Diskalifiye
+                                                       Antrenmanda         5.0 sn
+  7   Mavi bayrak ihlali
+                                                       Etkinlikte          Diskalifiye
+                                                       Antrenmanda         7.5 sn
+  8   Kırmızı bayrak ihlali
+                                                       Etkinlikte          Diskalifiye
+                                                       Teknik Kontrolde    2.5 sn
+  9   Kaçınılabilecek bir temasa neden olmak           Antrenmanda         Diskalifiye
+                                                       Etkinlikte          Diskalifiye
+                                                       Antrenmanda         2.5 sn
+ 10 Zig-zag yapmak
+                                                       Etkinlikte          Diskalifiye
+      Yan yana giden aracın kasti olarak diğerinin     Antrenmanda         2.5 sn
+ 11
+      üzerine direksiyon kırarak vurması               Etkinlikte          Diskalifiye
+                                                       Antrenmanda         2.5 sn
+ 12 Virajda yan yana gelen araçların temasları
+                                                       Etkinlikte          Diskalifiye
+      Viraj içinde avantaj sağlamak ya da öndeki       Antrenmanda         2.5 sn
+ 13
+      aracı yol dışına çıkartmak amacıyla vurmak       Etkinlikte          Diskalifiye
+                                                       Antrenmanda         Diskalifiye
+ 14 Kasıtlı çarpma
+                                                       Etkinlikte          Diskalifiye
+                                                       Teknik Kontrolde    7.5 sn
+ 15 Öndeki aracı arkadan itmek                         Antrenmanda         Diskalifiye
+                                                       Etkinlikte          Diskalifiye
+                                                       Antrenmanda         Diskalifiye
+ 16 İşaretsiz lastikle piste çıkmak
+                                                       Etkinlikte          Diskalifiye
+ 17 Startta hatalı çıkış (Fodepar)                                         7.5 sn
+                                                          Teknik Kontrol   Diskalifiye
+ 18 Kapalı Park kuralları ihlali
+                                                          Etkinlikte       Diskalifiye
+ Not: Gerek duyulması halinde belirtilen cezaların geçerlilik süresi ve içeriği Etkinlik
+ Koordinasyon Kurulu tarafından düzenlenebilir ve değiştirilebilir. Burada belirtilmeyen
+ hususlar ile ilgili ceza türü ve süresi içeriği Etkinlik Koordinasyon Kurulu tarafından
+ düzenlenebilir ve değiştirilebilir.
+
+
+
+
+                                               17
+     EK-2 ETİKET CEZALARI TABLOSU
+
+No        Etiket                                    Kural                               Ceza
+                       Aracın sağ ve sol kapılarının ve ön tarafının dış yüzeyinde
+1     Bayrak/Logo                                                                    Diskalifiye
+                       bulunmaması (toplam 3 adet, herbirinin boyutu 30 × 30 cm)
+      Yarış            Aracın sağ ve sol kapılarının ve ön tarafının dış yüzeyinde
+2     numarası         bulunmaması (toplam 3 adet, herbirinin boyutu 20 × 25 cm)     Diskalifiye
+      plakası
+      Teknik kontrol   Aracın ön sağ kapısının dış yüzeyinde bulunmaması (20 x 25
+3                                                                                    Diskalifiye
+      plakası          cm)
+
+
+
+
+                                               18
+19
+

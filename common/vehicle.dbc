@@ -1,0 +1,95 @@
+VERSION "0.2 - taslak, [K-2] karar kapisina girdi"
+
+NS_ :
+	BA_
+	BA_DEF_
+	BA_DEF_DEF_
+	BO_TX_BU_
+	CM_
+	VAL_
+
+BS_:
+
+BU_: VCU BMS MCU IMD TLM HMI OBC
+
+BO_ 128 SYS_Emergency: 8 VCU
+ SG_ emergency_class : 0|8@1+ (1,0) [0|255] "" VCU,BMS,MCU,IMD,TLM,HMI,OBC
+ SG_ emergency_source : 8|8@1+ (1,0) [0|255] "" VCU,BMS,MCU,IMD,TLM,HMI,OBC
+ SG_ dtc_code : 16|16@1+ (1,0) [0|65535] "" TLM,HMI
+
+BO_ 256 BMS_Pack: 8 BMS
+ SG_ pack_voltage : 0|16@1+ (0.1,0) [0|200] "V" VCU,TLM,HMI
+ SG_ pack_current : 16|16@1- (0.1,0) [-400|400] "A" VCU,TLM,HMI
+ SG_ soc : 32|8@1+ (0.5,0) [0|100] "%" VCU,TLM,HMI
+ SG_ bms_state : 40|8@1+ (1,0) [0|255] "" VCU,TLM
+
+BO_ 257 BMS_Limits: 8 BMS
+ SG_ bms_dcl : 0|16@1+ (1,0) [0|6000] "W" VCU
+ SG_ bms_ccl : 16|16@1+ (1,0) [0|6000] "W" VCU,OBC
+
+BO_ 258 BMS_CellExtremes: 8 BMS
+ SG_ min_cell_voltage : 0|16@1+ (0.001,0) [0|5] "V" VCU,TLM
+ SG_ max_cell_voltage : 16|16@1+ (0.001,0) [0|5] "V" VCU,TLM
+ SG_ min_cell_temp : 32|16@1- (0.1,0) [-20|120] "degC" VCU,TLM,HMI
+ SG_ max_cell_temp : 48|16@1- (0.1,0) [-20|120] "degC" VCU,TLM,HMI
+
+BO_ 260 BMS_Diag: 8 BMS
+ SG_ bms_fault_flags : 0|16@1+ (1,0) [0|65535] "" VCU,TLM,HMI
+ SG_ contactor_feedback : 16|2@1+ (1,0) [0|3] "" VCU,TLM
+ SG_ balancing_active : 18|1@1+ (1,0) [0|1] "" TLM,HMI
+
+BO_ 272 BMS_ChargeCmd: 8 BMS
+ SG_ charge_permit : 0|1@1+ (1,0) [0|1] "" OBC,VCU
+ SG_ charge_target_voltage : 8|16@1+ (0.1,0) [0|200] "V" OBC
+ SG_ charge_target_current : 24|16@1+ (0.1,0) [0|100] "A" OBC
+
+BO_ 384 VCU_State: 8 VCU
+ SG_ vcu_state : 0|8@1+ (1,0) [0|255] "" TLM,HMI,BMS
+ SG_ fault_class : 8|8@1+ (1,0) [0|255] "" TLM,HMI
+
+BO_ 385 VCU_Motion: 8 VCU
+ SG_ wheel_speed : 0|16@1+ (0.1,0) [0|60] "km/h" TLM,HMI
+ SG_ distance : 16|16@1+ (1,0) [0|60000] "m" TLM,HMI
+ SG_ lap_count : 32|8@1+ (1,0) [0|255] "" TLM,HMI
+
+BO_ 386 VCU_Energy: 8 VCU
+ SG_ energy_used : 0|16@1+ (1,0) [0|65000] "Wh" TLM,HMI
+ SG_ energy_regen : 16|16@1+ (1,0) [0|65000] "Wh" TLM,HMI
+ SG_ power_now : 32|16@1- (1,0) [-6000|6000] "W" TLM,HMI
+
+BO_ 387 VCU_Pedals: 8 VCU
+ SG_ apps_a : 0|8@1+ (1,0) [0|100] "%" TLM
+ SG_ apps_b : 8|8@1+ (1,0) [0|100] "%" TLM
+ SG_ brake_switch : 16|1@1+ (1,0) [0|1] "" TLM,HMI
+ SG_ apps_valid : 17|1@1+ (1,0) [0|1] "" TLM,HMI
+
+BO_ 512 MCU_Status: 8 MCU
+ SG_ motor_speed : 0|16@1- (0.05,0) [-1000|1000] "rad/s" VCU,TLM
+ SG_ motor_torque_actual : 16|16@1- (0.1,0) [-200|200] "Nm" VCU,TLM
+ SG_ motor_temp : 32|16@1- (1,0) [-40|200] "degC" VCU,TLM,HMI
+ SG_ mcu_fault : 48|8@1+ (1,0) [0|255] "" VCU,TLM
+
+BO_ 513 MCU_Cmd: 8 VCU
+ SG_ torque_cmd : 0|16@1- (0.1,0) [-200|200] "Nm" MCU,TLM
+
+BO_ 768 IMD_Status: 8 IMD
+ SG_ iso_resistance : 0|16@1+ (1,0) [0|10000] "kohm" VCU,TLM,HMI
+ SG_ imd_state : 16|8@1+ (1,0) [0|255] "" VCU,TLM
+
+BO_ 1024 OBC_Status: 8 OBC
+ SG_ obc_voltage : 0|16@1+ (0.1,0) [0|200] "V" BMS,TLM
+ SG_ obc_current : 16|16@1+ (0.1,0) [0|100] "A" BMS,TLM
+ SG_ obc_fault : 32|8@1+ (1,0) [0|255] "" BMS,TLM
+
+BO_ 2016 NODE_Heartbeat: 8 VCU
+ SG_ node_id : 0|8@1+ (1,0) [0|255] "" VCU,BMS,MCU,IMD,TLM,HMI,OBC
+ SG_ uptime_s : 8|16@1+ (1,0) [0|65535] "s" TLM
+ SG_ fw_hash : 24|32@1+ (1,0) [0|4294967295] "" TLM
+ SG_ hb_error_count : 56|8@1+ (1,0) [0|255] "" TLM
+
+CM_ "Tek dogru kaynak bu dosyadir; mimari plan 4.3.2'deki tablo degil.";
+CM_ BO_ 128 "ID = oncelik: guvenlik mesaji 0x80, en yuksek oncelik.";
+CM_ BO_ 256 "100 ms periyot, guvenlik kritigi.";
+CM_ BO_ 257 "Tork sinirlayicinin girdisi; zaman asiminda guvenli varsayim 0 W.";
+CM_ BO_ 272 "YSB'nin TEK komut kaynagi (K21). Zaman asimi <=1 s.";
+CM_ BO_ 2016 "Her dugum yayar; 3 periyot duyulmazsa dugum kayip sayilir.";
