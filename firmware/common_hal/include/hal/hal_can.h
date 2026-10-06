@@ -9,8 +9,8 @@
 
 typedef struct {
     uint32_t id;
-    uint8_t  dlc;
-    uint8_t  data[8];
+    uint8_t dlc;
+    uint8_t data[8];
     uint32_t timestamp_ms;
 } hal_can_frame_t;
 

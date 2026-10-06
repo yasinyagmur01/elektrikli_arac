@@ -20,24 +20,24 @@
 
 typedef struct {
     uint32_t implausible_since_ms;
-    bool     implausible_latched;
+    bool implausible_latched;
 } tq_ctx_t;
 
 typedef struct {
     uint32_t now_ms;
-    uint8_t  apps_a_pct;     /**< 0..100 */
-    uint8_t  apps_b_pct;     /**< 0..100 */
-    bool     brake;          /**< fren basılı → gaz yok sayılır */
-    bool     torque_enable;  /**< durum makinesinden gelir */
-    int32_t  motor_speed_mrad_s;
-    int32_t  max_torque_mnm; /**< motorun/sürücünün tepe torku */
-    int32_t  bms_dcl_w;      /**< BYS'nin izin verdiği deşarj gücü (0 = bilinmiyor → sınırlama yok) */
+    uint8_t apps_a_pct; /**< 0..100 */
+    uint8_t apps_b_pct; /**< 0..100 */
+    bool brake;         /**< fren basılı → gaz yok sayılır */
+    bool torque_enable; /**< durum makinesinden gelir */
+    int32_t motor_speed_mrad_s;
+    int32_t max_torque_mnm; /**< motorun/sürücünün tepe torku */
+    int32_t bms_dcl_w; /**< BYS'nin izin verdiği deşarj gücü (0 = bilinmiyor → sınırlama yok) */
 } tq_inputs_t;
 
 typedef struct {
     int32_t torque_cmd_mnm;
-    bool    apps_implausible;
-    bool    power_limited;
+    bool apps_implausible;
+    bool power_limited;
 } tq_outputs_t;
 
 void tq_init(tq_ctx_t *ctx);

@@ -4,19 +4,19 @@
 
 #define MOCK_CAN_QUEUE 32
 
-static uint32_t        s_now_ms;
-static uint16_t        s_adc[HAL_ADC_CHANNEL_COUNT];
-static bool            s_in[HAL_GPIO_IN_COUNT];
-static bool            s_out[HAL_GPIO_OUT_COUNT];
+static uint32_t s_now_ms;
+static uint16_t s_adc[HAL_ADC_CHANNEL_COUNT];
+static bool s_in[HAL_GPIO_IN_COUNT];
+static bool s_out[HAL_GPIO_OUT_COUNT];
 static hal_can_frame_t s_rx[MOCK_CAN_QUEUE];
-static uint8_t         s_rx_count;
+static uint8_t s_rx_count;
 static hal_can_frame_t s_tx[MOCK_CAN_QUEUE];
-static uint8_t         s_tx_count;
+static uint8_t s_tx_count;
 
 /* ---- mock kontrol yüzeyi ---- */
 
 void hal_mock_reset(void) {
-    s_now_ms   = 0u;
+    s_now_ms = 0u;
     s_rx_count = 0u;
     s_tx_count = 0u;
     for (int i = 0; i < HAL_ADC_CHANNEL_COUNT; i++) {
@@ -91,7 +91,7 @@ bool hal_can_recv(hal_can_frame_t *frame) {
 }
 
 void hal_can_error_counters(uint8_t *tec, uint8_t *rec, uint32_t *bus_off_count) {
-    *tec           = 0u;
-    *rec           = 0u;
+    *tec = 0u;
+    *rec = 0u;
     *bus_off_count = 0u;
 }

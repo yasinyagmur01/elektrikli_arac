@@ -10,13 +10,32 @@ Mimari dayanak: [docs/yazilim_mimari_plani.md](docs/yazilim_mimari_plani.md)
 ## Hızlı başlangıç
 
 ```bash
+./em             # TERMİNAL KONSOLU — her şey buradan, menü ile
+```
+
+PATH'e eklerseniz her dizinden `em` ile açılır:
+
+```bash
+ln -s "$PWD/em" ~/.local/bin/em
+```
+
+Konsol altı başlık altında toplar: araç başlangıcı (gerçek firmware'i
+koşturan durum makinesi izleyicisi), telemetri (canlı akış, 60 saniye
+kuralı testi, kayıt doğrulama), simülasyon, kural panosu, proje durumu
+ve testler.
+
+### Tek tek komutlar
+
+```bash
 make test        # PC'de birim testler (95 kontrol)
 make sim         # simülasyon fizik + regresyon testleri (25 kontrol)
 make check       # katman sınırı + üretilmiş dosya tazeliği + DBC denetimi
 make generate    # signals.yaml -> C başlığı + ICD tablosu
 make report      # boyutlandırma raporu: "ne alınmalı"
 make track       # pist eğim profilini şartname PDF'inden yeniden üret
-make all         # check + test + sim
+make tlm         # telemetri kural testleri (30 kontrol)
+make trace       # AKS durum makinesi izleyicisi
+make all         # check + test + sim + tlm
 ```
 
 ## Üretilen çıktılar
@@ -26,6 +45,9 @@ make all         # check + test + sim
 | [docs/generated/boyutlandirma_raporu.md](docs/generated/boyutlandirma_raporu.md) | motor/batarya/sigorta/kablo alt sınırları — mekanik ve EE ekibine götürülecek |
 | [docs/generated/icd_sinyal_tablosu.md](docs/generated/icd_sinyal_tablosu.md) | 56 sinyalin ICD tablosu — EE ekibiyle ortak sözleşme |
 | [sim/track/gebze_elevation.csv](sim/track/gebze_elevation.csv) | şartname Şekil 4'ten sayısallaştırılmış eğim profili |
+| [docs/generated/telemetri_karar_raporu.md](docs/generated/telemetri_karar_raporu.md) | `[K-RADYO]` ve `[K-KAYIT]` kararlarının hesabı |
+| [docs/generated/izlenebilirlik_matrisi.md](docs/generated/izlenebilirlik_matrisi.md) | kural ↔ uygulama ↔ test matrisi |
+| `kayitlar/*.csv` | telemetri kayıtları (şartname B3 md. 9.2-f biçiminde) |
 
 ## Altın kural
 
@@ -53,4 +75,7 @@ zorlar ve CI'da ihlal = kırmızı build.
 | `sim/track/` | pist profili + hız tavanı | python |
 | `sim/lap.py`, `sim/sizing.py` | tur çözücüsü, boyutlandırma raporu | python |
 | `tools/` | doğrulayıcılar, üreteçler, HIL senaryoları | python |
-| `ground_station/` | izleme merkezi (PySide6) | python |
+| `ground_station/record.py` | kayıt çekirdeği — soketsiz, test edilebilir | python |
+| `ground_station/station.py` | izleme merkezi: alıcı, kayıt, kural gözcüsü | python |
+| `common/protocol/csv_format.py` | **şartname kayıt biçimi — tek tanım noktası** | python |
+| `em` | terminal konsolu | python |

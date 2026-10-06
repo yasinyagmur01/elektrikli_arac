@@ -24,6 +24,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install pyyaml
+      - name: Kural izlenebilirlik matrisi güncel mi
+        run: python3 tools/gen_traceability.py --check
+      - name: Telemetri karar raporu güncel mi
+        run: python3 tools/link_budget.py --check
       - name: Katman sınırı (altın kural)
         run: python3 tools/check_layers.py
       - name: Denetleyicinin kendi testi
@@ -44,6 +48,8 @@ jobs:
       - run: pip install pyyaml
       - name: Derle ve koş (ASan + UBSan, -Werror)
         run: make test
+      - name: Telemetri kural testleri (B3 md. 9.2)
+        run: make tlm
 
   # --- Model sessizce bozulursa yanlış motor sipariş edilir.  (plan §6.7 `sim` işi)
   sim:
@@ -81,7 +87,7 @@ jobs:
         run: make static
       - name: clang-format (yalnızca kontrol, düzeltme yok)
         run: |
-          files=$(find common firmware tests -name '*.c' -o -name '*.h' | grep -v generated)
+          files=$(find common firmware tests tools -name '*.c' -o -name '*.h' | grep -v generated)
           clang-format --dry-run --Werror $files
 
   # --- Kod kapsama: hangi güvenlik dalı test edilmemiş?

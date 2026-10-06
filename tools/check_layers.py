@@ -32,6 +32,7 @@ LAYER_PATTERNS: list[tuple[str, str]] = [
     ("common/lib/*",                  "lib"),
     ("common/protocol/*",             "lib"),
     ("tests/*",                       "test"),
+    ("tools/*",                       "test"),  # geliştirici araçları: her katmana erişebilir
 ]
 
 # Bir katmanın dâhil edebileceği katmanlar. Burada OLMAYAN her şey yasaktır.
@@ -81,7 +82,7 @@ def layer_of(rel: pathlib.PurePath) -> str | None:
 
 def sources() -> list[pathlib.Path]:
     out: list[pathlib.Path] = []
-    for d in ("firmware", "common", "tests"):
+    for d in ("firmware", "common", "tests", "tools"):
         base = ROOT / d
         if base.is_dir():
             out += [p for p in base.rglob("*") if p.suffix in (".c", ".h")]

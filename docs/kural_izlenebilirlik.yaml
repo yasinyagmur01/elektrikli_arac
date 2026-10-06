@@ -1,0 +1,122 @@
+# ============================================================================
+#  KURAL İZLENEBİLİRLİK MATRİSİ  —  [R-A16]
+# ============================================================================
+#  Mimari plan §8.3'ün kaynağı. Her şartname maddesi için üç soruya cevap verir:
+#     Nerede uyguladık?   Nasıl kanıtlıyoruz?   Durum ne?
+#
+#  Teknik kontrolde "bu kuralı nasıl sağlıyorsunuz" sorusunun cevabı burada
+#  dosya adı ve test adıyla birlikte duruyor. Hafızadan cevap verilmez.
+#
+#  durum:  uygulandi | kismi | planlandi
+# ============================================================================
+
+maddeler:
+  - madde: "B3 9.2-a"
+    kural: "Haberleşme tek yönlü; merkezden araca yalnızca bağlantı teyidi"
+    uygulama: "common/protocol/telemetry_frame.h — protokolde komut tipi YOK"
+    kanit: "tests/test_telemetry.py::test_tek_yonluluk"
+    durum: uygulandi
+    risk: "R-A14"
+
+  - madde: "B3 9.2-c"
+    kural: "Hız, en yüksek batarya sıcaklığı, paket gerilimi + anlık zaman"
+    uygulama: "common/protocol/csv_format.py::Sample, telemetry_frame.pack_state"
+    kanit: "tests/test_telemetry.py::test_zorunlu_alanlar"
+    durum: uygulandi
+
+  - madde: "B3 9.2-d"
+    kural: "Bağlantı kesintisi en fazla 60 saniye"
+    uygulama: "ground_station/record.py::Recorder.link_lost/link_restored"
+    kanit: "tests/test_telemetry.py::test_60s_kesinti_ihlali"
+    durum: uygulandi
+
+  - madde: "B3 9.2-e"
+    kural: "Kesinti penceresi araçta en fazla 60 s tutulur, sonra geri doldurulur"
+    uygulama: "tools/can_simulator.py (dairesel tampon) + record.py geri doldurma"
+    kanit: "tests/test_telemetry.py::test_geri_doldurma_sirali"
+    durum: kismi
+    not: "Araç tarafı gerçek firmware'i [K-17] sonrası yazılacak; mantık doğrulandı"
+
+  - madde: "B3 9.2-f"
+    kural: "CSV: noktalı virgül, birimli başlık, sabit sütun sırası"
+    uygulama: "common/protocol/csv_format.py — biçim TEK yerde tanımlı"
+    kanit: "tests/test_telemetry.py::test_csv_bicimi, tools/csv_validator.py"
+    durum: uygulandi
+    risk: "R-A2"
+
+  - madde: "B3 9.2-g"
+    kural: "Kayıtlarını gösteremeyen takım sıralamaya katılamaz"
+    uygulama: "Writer her satırda fsync; tools/csv_validator.py her sürüşten sonra"
+    kanit: "tests/test_telemetry.py::test_bos_kayit_yakalanir"
+    durum: uygulandi
+    risk: "R-A4"
+
+  - madde: "B3 9.2-h"
+    kural: "ms zaman, kayıtlar arası en fazla 5 s, her açılışta eşsiz dosya adı"
+    uygulama: "csv_format.log_filename + validate_text zaman denetimi"
+    kanit: "tests/test_telemetry.py::test_5s_kurali, test_dosya_adi_essiz"
+    durum: uygulandi
+
+  - madde: "B3 9.2-i"
+    kural: "Araçta kişisel bilgisayar, dizüstü, telefon, switch, modem yok"
+    uygulama: "Mimari: araç içi tüm yazılım mikrodenetleyicide (plan §1 md.1)"
+    kanit: "tools/check_layers.py — uygulama katmanı işletim sistemi bile bilmez"
+    durum: uygulandi
+    risk: "R-A13"
+
+  - madde: "B3 9.2-k"
+    kural: "Menzil en az 1000 m önerilir; binalar ve ormanlık alan hesaba katılmalı"
+    uygulama: "tools/link_budget.py — engel kayıplarıyla link bütçesi"
+    kanit: "docs/generated/telemetri_karar_raporu.md §2"
+    durum: uygulandi
+
+  - madde: "B3 3-a"
+    kural: "Motorun anlık elektriksel gücü hiçbir koşulda 5 kW'ı aşamaz"
+    uygulama: "firmware/vcu/app/torque_limiter.c — yardımcı tüketim dâhil bütçe"
+    kanit: "tests/test_torque_limiter.c::test_power_cap, test_sim.py"
+    durum: uygulandi
+    risk: "R-A7"
+
+  - madde: "B2 9.2-k"
+    kural: "Batarya açık devre gerilimi 150 V'u aşamaz"
+    uygulama: "common/signals.yaml::pack_voltage max=200, 150 V alarm eşiği"
+    kanit: "sim/sizing.py §3 gerilim seçenekleri 48/72/96 V"
+    durum: kismi
+    not: "Gerçek alarm eşiği BYS firmware'ine girecek"
+
+  - madde: "B2 4-g / 4-k"
+    kural: "RMS akım <= 5 x kesit, sigorta <= 7 x kesit, min 4 mm2"
+    uygulama: "sim/sizing.py — kablo kesiti iki kuralın büyüğünden"
+    kanit: "docs/generated/boyutlandirma_raporu.md §3"
+    durum: uygulandi
+
+  - madde: "B2 7-a"
+    kural: "Gaz pedalı çift kanallı, otomatik geri dönen, frenin sağında"
+    uygulama: "firmware/vcu/app/torque_limiter.c — APPS makullük, 100 ms kesme"
+    kanit: "tests/test_torque_limiter.c::test_apps_plausibility_timing"
+    durum: uygulandi
+    risk: "R-C3"
+
+  - madde: "B2 4-d"
+    kural: "Elektrik donanımı en az IP44 (IP55 tavsiye)"
+    uygulama: "Mekanik/EE tarafı — devir dokümanı §5.3 ve §6.1"
+    kanit: "—"
+    durum: planlandi
+
+  - madde: "B1 4.1.3-a"
+    kural: "3 tur tamamlanmak zorunda"
+    uygulama: "sim/track/gebze.yaml::laps_required"
+    kanit: "tests/test_sim.py::test_track_matches_published_stats"
+    durum: uygulandi
+
+  - madde: "B1 4.1.3-c"
+    kural: "Pistte azami hız 50 km/h"
+    uygulama: "sim/track/track.py — hız tavanı profili"
+    kanit: "tests/test_sim.py::test_speed_limit_respected"
+    durum: uygulandi
+
+  - madde: "B5 3.1-c"
+    kural: "Sıralama: X = En İyi Süre + Ceza - Ödül (süre bazlı)"
+    uygulama: "sim/lap.py — 'enerji yeterken en hızlı' optimizasyonu"
+    kanit: "docs/generated/boyutlandirma_raporu.md §1"
+    durum: uygulandi

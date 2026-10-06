@@ -1,0 +1,72 @@
+# ============================================================================
+#  TELEMETRİ RADYOSU ADAYLARI  —  [K-RADYO] karar kapısının girdisi
+# ============================================================================
+#  Şartname B3 md. 9.2-k: "Kullanılacak kartların veri aktarım menzillerinin
+#  en az 1000 m olması önerilir. Tasarımlar gerçekleştirilirken yarış pisti
+#  içerisindeki BİNALAR ve ORMANLIK ALANIN varlığı göz önünde bulundurulmalıdır."
+#
+#  Md. 9.2-a hem RF hem GSM modülüne izin veriyor. Md. 9.2-i'nin yasakladığı
+#  "modem" ifadesi tüketici cihazlarını (telefon, dizüstü, router) kapsar;
+#  telemetri kartı üzerindeki GSM modülü 9.2-a ile açıkça serbesttir.
+#
+#  Değerler üretici veri sayfalarından alınmış TİPİK değerlerdir. Kart elimize
+#  geldiğinde ölçülecek ve buraya gerçek değer yazılacaktır.
+#  `mevzuat_dogrulanacak: true` olan alanlar, kullanım öncesi BTK/ETSI SRD
+#  bandı kurallarıyla teyit edilmelidir — güç ve görev döngüsü sınırları
+#  menzilden daha çok bağlayıcı olabiliyor.
+# ============================================================================
+
+ortam:
+  mesafe_m: 1000           # md. 9.2-k hedefi
+  anten_arac_dbi: 2.0      # küçük çubuk anten, araç kabuğu içinde
+  anten_merkez_dbi: 5.0    # yer istasyonunda direkli anten
+  bina_kaybi_db: 15.0      # pist kenarındaki yerleşke binaları
+  orman_kaybi_sub_ghz_db: 10.0   # ağaç örtüsü, <1 GHz
+  orman_kaybi_24ghz_db: 20.0     # 2,4 GHz'de yaprak sönümü belirgin artar
+  gerekli_sonma_payi_db: 10.0    # araç hareket hâlinde, çok yollu sönme payı
+
+adaylar:
+  - ad: "LoRa 433 MHz  SF7"
+    frekans_mhz: 433
+    tx_gucu_dbm: 20
+    hassasiyet_dbm: -123
+    bit_hizi_bps: 5469
+    gorev_dongusu_yuzde: 10
+    mevzuat_dogrulanacak: true
+    not: "SX1278 sınıfı. Alt-GHz, yaprak sönümü düşük."
+
+  - ad: "LoRa 433 MHz  SF9"
+    frekans_mhz: 433
+    tx_gucu_dbm: 20
+    hassasiyet_dbm: -129
+    bit_hizi_bps: 1758
+    gorev_dongusu_yuzde: 10
+    mevzuat_dogrulanacak: true
+    not: "Daha yüksek yayılma faktörü: menzil artar, hız düşer."
+
+  - ad: "LoRa 868 MHz  SF7"
+    frekans_mhz: 868
+    tx_gucu_dbm: 14
+    hassasiyet_dbm: -123
+    bit_hizi_bps: 5469
+    gorev_dongusu_yuzde: 1
+    mevzuat_dogrulanacak: true
+    not: "ETSI SRD bandında %1 görev döngüsü sınırı tipiktir — bağlayıcı olabilir."
+
+  - ad: "2,4 GHz nRF24L01+PA/LNA"
+    frekans_mhz: 2400
+    tx_gucu_dbm: 20
+    hassasiyet_dbm: -94
+    bit_hizi_bps: 250000
+    gorev_dongusu_yuzde: 100
+    mevzuat_dogrulanacak: true
+    not: "Yüksek hız, ama yaprak ve bina sönümü en kötü bandda."
+
+  - ad: "2,4 GHz ESP-NOW (ESP32)"
+    frekans_mhz: 2400
+    tx_gucu_dbm: 20
+    hassasiyet_dbm: -98
+    bit_hizi_bps: 1000000
+    gorev_dongusu_yuzde: 100
+    mevzuat_dogrulanacak: true
+    not: "Hazır yığın, kolay geliştirme. Menzil payı dar."

@@ -1,7 +1,7 @@
 #include "vcu_state.h"
 
 static void enter(vcu_ctx_t *ctx, vcu_state_t s, uint32_t now_ms) {
-    ctx->state          = s;
+    ctx->state = s;
     ctx->state_entry_ms = now_ms;
 }
 
@@ -50,7 +50,7 @@ static bool precharge_done(const vcu_inputs_t *in) {
 }
 
 void vcu_state_init(vcu_ctx_t *ctx, uint32_t now_ms) {
-    ctx->fault      = VCU_FAULT_NONE;
+    ctx->fault = VCU_FAULT_NONE;
     ctx->prev_estop = false;
     enter(ctx, VCU_INIT, now_ms);
 }
@@ -122,17 +122,17 @@ void vcu_state_step(vcu_ctx_t *ctx, const vcu_inputs_t *in, vcu_outputs_t *out) 
 
     /* 2) Çıktılar TEK yerde, durumdan türetilir. Hiçbir geçiş kendi çıktısını yazmaz;
      *    böylece "bir yolda kontaktörü kapatıp dönmeyi unutmak" sınıfı hata imkânsızlaşır. */
-    out->state         = ctx->state;
-    out->fault         = ctx->fault;
-    out->s1_close      = false;
-    out->s2_close      = false;
-    out->precharge     = false;
+    out->state = ctx->state;
+    out->fault = ctx->fault;
+    out->s1_close = false;
+    out->s2_close = false;
+    out->precharge = false;
     out->torque_enable = false;
-    out->buzzer        = false;
+    out->buzzer = false;
 
     switch (ctx->state) {
     case VCU_PRECHARGE:
-        out->s2_close  = true;
+        out->s2_close = true;
         out->precharge = true;
         break;
     case VCU_READY:
@@ -140,8 +140,8 @@ void vcu_state_step(vcu_ctx_t *ctx, const vcu_inputs_t *in, vcu_outputs_t *out) 
         out->s2_close = true;
         break;
     case VCU_DRIVE:
-        out->s1_close      = true;
-        out->s2_close      = true;
+        out->s1_close = true;
+        out->s2_close = true;
         out->torque_enable = true;
         break;
     case VCU_CHARGE:
@@ -164,13 +164,21 @@ void vcu_state_step(vcu_ctx_t *ctx, const vcu_inputs_t *in, vcu_outputs_t *out) 
 
 const char *vcu_state_name(vcu_state_t s) {
     switch (s) {
-    case VCU_INIT:      return "INIT";
-    case VCU_STANDBY:   return "STANDBY";
-    case VCU_PRECHARGE: return "PRECHARGE";
-    case VCU_READY:     return "READY";
-    case VCU_DRIVE:     return "DRIVE";
-    case VCU_CHARGE:    return "CHARGE";
-    case VCU_FAULT:     return "FAULT";
-    default:            return "?";
+    case VCU_INIT:
+        return "INIT";
+    case VCU_STANDBY:
+        return "STANDBY";
+    case VCU_PRECHARGE:
+        return "PRECHARGE";
+    case VCU_READY:
+        return "READY";
+    case VCU_DRIVE:
+        return "DRIVE";
+    case VCU_CHARGE:
+        return "CHARGE";
+    case VCU_FAULT:
+        return "FAULT";
+    default:
+        return "?";
     }
 }

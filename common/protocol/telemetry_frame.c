@@ -25,8 +25,8 @@ size_t tlm_encode(const tlm_frame_t *frame, uint8_t *out, size_t out_cap) {
     }
 
     const uint16_t crc = crc16_update(CRC16_INIT, out, total - TLM_CRC_BYTES);
-    out[total - 2u]    = (uint8_t)(crc & 0xFFu);
-    out[total - 1u]    = (uint8_t)(crc >> 8);
+    out[total - 2u] = (uint8_t)(crc & 0xFFu);
+    out[total - 1u] = (uint8_t)(crc >> 8);
     return total;
 }
 
@@ -54,10 +54,10 @@ int tlm_decode(const uint8_t *in, size_t len, tlm_frame_t *out) {
         return 0;
     }
 
-    out->type        = in[3];
-    out->seq         = (uint16_t)((uint16_t)in[4] | (uint16_t)((uint16_t)in[5] << 8));
+    out->type = in[3];
+    out->seq = (uint16_t)((uint16_t)in[4] | (uint16_t)((uint16_t)in[5] << 8));
     out->payload_len = plen;
-    out->flags       = in[7];
+    out->flags = in[7];
     for (uint8_t i = 0u; i < plen; i++) {
         out->payload[i] = in[TLM_HEADER_BYTES + i];
     }

@@ -43,10 +43,10 @@ typedef enum {
 typedef struct {
     uint32_t now_ms;
 
-    bool bms_alive;  /**< kalp atışı 3 periyot içinde duyuldu mu */
-    bool bms_ok;     /**< BYS hata bayrağı yok */
-    bool imd_ok;     /**< izolasyon direnci eşiğin üstünde */
-    bool mcu_alive;  /**< motor sürücüsü kalp atışı */
+    bool bms_alive; /**< kalp atışı 3 periyot içinde duyuldu mu */
+    bool bms_ok;    /**< BYS hata bayrağı yok */
+    bool imd_ok;    /**< izolasyon direnci eşiğin üstünde */
+    bool mcu_alive; /**< motor sürücüsü kalp atışı */
 
     bool estop;          /**< acil durdurma basılı */
     bool brake;          /**< fren anahtarı (yazılım kontağı) */
@@ -65,18 +65,18 @@ typedef struct {
 typedef struct {
     vcu_state_t state;
     vcu_fault_t fault;
-    bool        s1_close;      /**< ana kontaktör talebi (fail-safe NO) */
-    bool        s2_close;      /**< ikinci kontaktör talebi */
-    bool        precharge;     /**< preşarj rölesi */
-    bool        torque_enable; /**< YALNIZCA VCU_DRIVE'da true olabilir */
-    bool        buzzer;
+    bool s1_close;      /**< ana kontaktör talebi (fail-safe NO) */
+    bool s2_close;      /**< ikinci kontaktör talebi */
+    bool precharge;     /**< preşarj rölesi */
+    bool torque_enable; /**< YALNIZCA VCU_DRIVE'da true olabilir */
+    bool buzzer;
 } vcu_outputs_t;
 
 typedef struct {
     vcu_state_t state;
     vcu_fault_t fault;
-    uint32_t    state_entry_ms;
-    bool        prev_estop;
+    uint32_t state_entry_ms;
+    bool prev_estop;
 } vcu_ctx_t;
 
 /** Preşarj için izin verilen süre; aşılırsa kontaktör yapışması/kısa devre şüphesi. */

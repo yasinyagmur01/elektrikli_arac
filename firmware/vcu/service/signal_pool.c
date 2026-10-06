@@ -1,16 +1,16 @@
 #include "signal_pool.h"
 
 typedef struct {
-    int32_t  value;
+    int32_t value;
     uint32_t stamp_ms;
-    bool     ever_set;
+    bool ever_set;
 } sig_slot_t;
 
 static sig_slot_t s_slots[SIG_COUNT];
 
 void sigpool_init(void) {
     for (uint16_t i = 0u; i < (uint16_t)SIG_COUNT; i++) {
-        s_slots[i].value    = 0;
+        s_slots[i].value = 0;
         s_slots[i].stamp_ms = 0u;
         s_slots[i].ever_set = false;
     }
@@ -20,7 +20,7 @@ void sigpool_set(sig_id_t id, int32_t value, uint32_t now_ms) {
     if ((uint16_t)id >= (uint16_t)SIG_COUNT) {
         return;
     }
-    s_slots[id].value    = value;
+    s_slots[id].value = value;
     s_slots[id].stamp_ms = now_ms;
     s_slots[id].ever_set = true;
 }

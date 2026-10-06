@@ -30,21 +30,24 @@ HAL_SRC := firmware/common_hal/mock/hal_mock.c
 
 TESTS := test_vcu_state test_torque_limiter test_signal_pool test_protocol
 
-.PHONY: all test check generate sim track report handoff format static clean help
+.PHONY: all test check generate sim tlm track report handoff menu trace format static clean help
 
 help:
 	@echo "make generate  - signals.yaml -> C basligi + ICD tablosu"
 	@echo "make check     - katman siniri + uretilmis dosya tazeligi"
 	@echo "make test      - PC'de birim testler"
 	@echo "make sim       - simulasyon regresyon testleri"
+	@echo "make tlm       - telemetri kural testleri (B3 md. 9.2)"
 	@echo "make report    - boyutlandirma + duyarlilik raporlarini uret"
 	@echo "make handoff   - mekanik/EE devir dokumanini PDF olarak uret"
 	@echo "make track     - pist egim profilini sartname PDF'inden yeniden uret"
 	@echo "make format    - clang-format (yerinde duzeltir)"
 	@echo "make static    - cppcheck"
+	@echo "make menu      - terminal konsolunu ac"
+	@echo "make trace     - AKS durum makinesi izleyicisi\n"
 	@echo "make all       - check + test + sim"
 
-all: check test sim
+all: check test sim tlm
 
 generate:
 	$(PY) tools/gen_signals.py
@@ -52,7 +55,12 @@ generate:
 sim:
 	$(PY) tests/test_sim.py
 
+tlm:
+	$(PY) tests/test_telemetry.py
+
 report:
+	$(PY) tools/gen_traceability.py
+	$(PY) tools/link_budget.py
 	$(PY) sim/sizing.py
 	$(PY) sim/sensitivity.py
 	$(PY) sim/veri_degeri.py   # ~1 dk: 2500 x 11 simulasyon
@@ -79,6 +87,8 @@ check:
 	$(PY) tools/selftest_check_layers.py
 	$(PY) tools/gen_signals.py --check
 	$(PY) tools/dbc_lint.py
+	$(PY) tools/gen_traceability.py --check
+	$(PY) tools/link_budget.py --check
 
 test: $(addprefix $(BUILD)/,$(TESTS))
 	@echo "--- birim testler ---"
@@ -99,6 +109,9 @@ $(BUILD)/test_protocol: tests/test_protocol.c $(LIB_SRC) | $(BUILD)
 	$(CC) $(CFLAGS) $(INC) $^ -o $@ $(LDFLAGS)
 
 # HAL mock'u derlenir kalsın: port yazıldığında aynı arayüzü tutması gerekiyor.
+$(BUILD)/vcu_trace: tools/vcu_trace.c $(APP_SRC) | $(BUILD)
+	$(CC) $(CFLAGS) $(INC) $^ -o $@ $(LDFLAGS)
+
 $(BUILD)/hal_mock.o: $(HAL_SRC) | $(BUILD)
 	$(CC) $(CFLAGS) $(INC) -c $< -o $@
 
@@ -106,15 +119,25 @@ $(BUILD):
 	@mkdir -p $(BUILD)
 
 format:
-	@command -v clang-format >/dev/null || { echo "clang-format kurulu degil"; exit 1; }
-	clang-format -i $$(find common firmware tests -name '*.c' -o -name '*.h' | grep -v generated)
+	@command -v clang-format >/dev/null || { \
+	  echo "clang-format kurulu degil. CI ile ayni surum icin:"; \
+	  echo "  pip install clang-format==18.1.8"; exit 1; }
+	clang-format -i $$(find common firmware tests tools -name '*.c' -o -name '*.h' | grep -v generated)
 
 static:
-	@command -v cppcheck >/dev/null || { echo "cppcheck kurulu degil"; exit 1; }
+	@command -v cppcheck >/dev/null || { \
+	  echo "cppcheck kurulu degil:"; \
+	  echo "  conda install -c conda-forge cppcheck   (veya apt install cppcheck)"; exit 1; }
 	cppcheck --enable=warning,style,performance,portability --inline-suppr \
 	         --error-exitcode=1 --std=c11 --quiet \
 	         --suppress=missingIncludeSystem $(INC) \
-	         common firmware/vcu firmware/common_hal
+	         common firmware/vcu firmware/common_hal tools
+
+menu:
+	@./em
+
+trace: $(BUILD)/vcu_trace
+	@$(BUILD)/vcu_trace
 
 clean:
 	rm -rf $(BUILD)

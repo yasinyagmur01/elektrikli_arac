@@ -14,7 +14,7 @@ static int32_t torque_for_power(int32_t power_w, int32_t speed_mrad_s) {
 
 void tq_init(tq_ctx_t *ctx) {
     ctx->implausible_since_ms = 0u;
-    ctx->implausible_latched  = false;
+    ctx->implausible_latched = false;
 }
 
 void tq_step(tq_ctx_t *ctx, const tq_inputs_t *in, tq_outputs_t *out) {
@@ -40,7 +40,7 @@ void tq_step(tq_ctx_t *ctx, const tq_inputs_t *in, tq_outputs_t *out) {
     }
 
     out->apps_implausible = ctx->implausible_latched;
-    out->power_limited    = false;
+    out->power_limited = false;
 
     /* 2) Yetki kapıları. Herhangi biri kapalıysa tork sıfırdır — tartışma yok. */
     if (!in->torque_enable || ctx->implausible_latched || in->brake) {
@@ -59,7 +59,7 @@ void tq_step(tq_ctx_t *ctx, const tq_inputs_t *in, tq_outputs_t *out) {
     }
     const int32_t torque_cap = torque_for_power(power_cap_w, in->motor_speed_mrad_s);
     if (requested > torque_cap) {
-        requested          = torque_cap;
+        requested = torque_cap;
         out->power_limited = true;
     }
 

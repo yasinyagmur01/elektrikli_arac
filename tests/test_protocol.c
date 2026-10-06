@@ -12,15 +12,15 @@ static void test_crc_known_vector(void) {
 
 static void test_roundtrip(void) {
     tlm_frame_t in = {0};
-    in.type        = TLM_TYPE_STATE;
-    in.seq         = 1234u;
-    in.flags       = 0x01u;
+    in.type = TLM_TYPE_STATE;
+    in.seq = 1234u;
+    in.flags = 0x01u;
     in.payload_len = 4u;
     for (uint8_t i = 0u; i < 4u; i++) {
         in.payload[i] = (uint8_t)(i + 1u);
     }
 
-    uint8_t      buf[128];
+    uint8_t buf[128];
     const size_t n = tlm_encode(&in, buf, sizeof(buf));
     CHECK_EQ(n, (size_t)TLM_HEADER_BYTES + 4u + TLM_CRC_BYTES);
 
@@ -34,11 +34,11 @@ static void test_roundtrip(void) {
 
 static void test_single_bit_corruption_detected(void) {
     tlm_frame_t in = {0};
-    in.type        = TLM_TYPE_ENERGY;
-    in.seq         = 7u;
+    in.type = TLM_TYPE_ENERGY;
+    in.seq = 7u;
     in.payload_len = 8u;
 
-    uint8_t      buf[128];
+    uint8_t buf[128];
     const size_t n = tlm_encode(&in, buf, sizeof(buf));
 
     /* Her bayttaki her biti tek tek bozup hepsinin yakalandığını kanıtla. */
@@ -58,18 +58,18 @@ static void test_single_bit_corruption_detected(void) {
 
 static void test_truncated_frame_rejected(void) {
     tlm_frame_t in = {0};
-    in.type        = TLM_TYPE_HEARTBEAT;
+    in.type = TLM_TYPE_HEARTBEAT;
     in.payload_len = 6u;
-    uint8_t      buf[128];
-    const size_t n  = tlm_encode(&in, buf, sizeof(buf));
-    tlm_frame_t  out = {0};
+    uint8_t buf[128];
+    const size_t n = tlm_encode(&in, buf, sizeof(buf));
+    tlm_frame_t out = {0};
     for (size_t len = 0u; len < n; len++) {
         CHECK_EQ(tlm_decode(buf, len, &out), 0);
     }
 }
 
 static void test_ringbuf(void) {
-    uint8_t   storage[4];
+    uint8_t storage[4];
     ringbuf_t rb;
     ringbuf_init(&rb, storage, sizeof(storage));
 

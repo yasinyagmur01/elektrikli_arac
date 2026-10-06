@@ -12,7 +12,7 @@ typedef enum {
     HAL_ADC_CHANNEL_COUNT
 } hal_adc_channel_t;
 
-bool     hal_adc_init(void);
+bool hal_adc_init(void);
 uint16_t hal_adc_read_raw(hal_adc_channel_t ch);
 
 #endif /* HAL_ADC_H */
